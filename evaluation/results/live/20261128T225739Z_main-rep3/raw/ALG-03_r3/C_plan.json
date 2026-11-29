@@ -1,0 +1,448 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Spinach",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 140.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "spinach",
+       "grams": 25.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Add fresh spinach and saut\u00e9 until wilted.",
+      "3. Pour in beaten eggs and scramble until cooked to desired consistency."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein-packed breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 90.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "creamy"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek yogurt into a bowl.",
+      "2. Swirl in peanut_butter and mix well."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 75.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 255.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 200.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Cook white rice in a rice cooker with water.",
+      "2. Heat olive oil in a pan over medium-high heat.",
+      "3. Add diced chicken breast and cook until browned.",
+      "4. Stir in diced tomato and cook until soft.",
+      "5. Serve chicken over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple one-pan lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 95.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Boil water in a pot.",
+      "2. Add eggs and cook for 10 minutes.",
+      "3. Cool in cold water and peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Pan-Seared Chicken Thighs with Spinach",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 80.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a skillet over medium heat.",
+      "2. Cook chicken thighs until golden brown and fully cooked through.",
+      "3. Toss in spinach until wilted in the pan juices."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Low-carb dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Spinach",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 120.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "spinach",
+       "grams": 25.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Add fresh spinach and saut\u00e9 until wilted.",
+      "3. Pour in beaten eggs and scramble until cooked."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 90.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "creamy"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek yogurt into a bowl.",
+      "2. Mix in peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 75.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 255.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 200.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Cook white rice in the rice cooker.",
+      "2. Saut\u00e9 chicken and tomatoes in a pan with olive oil until done.",
+      "3. Serve together."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Batch meal repeat."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 85.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Boil eggs in water for 10 minutes.",
+      "2. Peel and serve."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Tomato Chicken Skillet",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 80.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "tomato",
+       "grams": 295.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 25.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a skillet.",
+      "2. Cook diced chicken until browned.",
+      "3. Add diced tomatoes and simmer until reduced.",
+      "4. Stir in spinach until wilted."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm skillet meal."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Omelet with Tomatoes",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 160.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan.",
+      "2. Saut\u00e9 diced tomatoes until soft.",
+      "3. Pour in beaten eggs and cook into an omelet."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Morning protein."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Plain Yogurt with Honey",
+     "ingredients": [
+      {
+       "name": "plain_yogurt",
+       "grams": 120.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Scoop plain yogurt into a bowl and serve."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Thighs with Rice",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 85.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "white_rice",
+       "grams": 260.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook white rice in the rice cooker.",
+      "2. Pan-sear chicken thighs in olive oil until cooked through.",
+      "3. Serve chicken with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Satisfying lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Microwave Scrambled Egg",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 105.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 30.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Whisk eggs and milk in a microwave-safe mug.",
+      "2. Microwave for 90 seconds, stirring halfway."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Tomato Chicken",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 95.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "tomato",
+       "grams": 405.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan.",
+      "2. Cook diced chicken until browned.",
+      "3. Add diced tomatoes and simmer until a sauce forms."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy dinner."
+    }
+   ]
+  }
+ ]
+}

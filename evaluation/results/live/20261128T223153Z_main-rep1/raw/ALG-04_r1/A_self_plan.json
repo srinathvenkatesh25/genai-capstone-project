@@ -1,0 +1,500 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 300.0,
+       "preparation": ""
+      },
+      {
+       "name": "paneer",
+       "grams": 100.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Place oats and milk in a pot.",
+      "2. Cook on the stove over medium heat for 5 minutes.",
+      "3. Stir in crumbled paneer and peanut butter.",
+      "4. Cook for another 2 minutes until thick."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein morning meal"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop yogurt into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": ""
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice on the stove with water.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Saut\u00e9 paneer cubes until golden.",
+      "4. Add tomato and spinach, cooking until wilted.",
+      "5. Serve over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced meal"
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Toast bread.",
+      "2. Spread peanut butter on top."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Simple energy boost"
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Lentil Soup",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Rinse masoor dal.",
+      "2. Heat olive oil in a pot and saut\u00e9 onion and tomato.",
+      "3. Add dal and 400ml water.",
+      "4. Simmer on the stove for 20 minutes until soft."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm and comforting"
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 300.0,
+       "preparation": ""
+      },
+      {
+       "name": "paneer",
+       "grams": 100.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Place oats and milk in a pot.",
+      "2. Cook on the stove over medium heat for 5 minutes.",
+      "3. Stir in crumbled paneer and peanut butter.",
+      "4. Cook for another 2 minutes until thick."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for simplicity"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop yogurt into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": ""
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Cook rice and dal together in a pot with water on the stove.",
+      "2. Heat olive oil in a pan and wilt spinach.",
+      "3. Mix everything together."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Plant protein lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Toast bread.",
+      "2. Spread peanut butter on top."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Simple energy boost"
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": ""
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan on the stove.",
+      "2. Add paneer and brown slightly.",
+      "3. Toss in tomato and spinach.",
+      "4. Cook until spinach is reduced."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Low carb high protein dinner"
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 350.0,
+       "preparation": ""
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Boil milk in a pot on the stove.",
+      "2. Stir in oats and cook for 5 minutes.",
+      "3. Stir in peanut butter before serving."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Energy breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop yogurt into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": ""
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice on the stove with water.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Saut\u00e9 paneer cubes until golden.",
+      "4. Add tomato and spinach, cooking until wilted.",
+      "5. Serve over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced meal repeat"
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Toast bread.",
+      "2. Spread peanut butter on top."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Simple snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Lentil Soup",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": ""
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Rinse masoor dal.",
+      "2. Heat olive oil in a pot and saut\u00e9 onion and tomato.",
+      "3. Add dal, spinach, and 450ml water.",
+      "4. Simmer on the stove for 20 minutes until soft."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nourishing dal bowl"
+    }
+   ]
+  }
+ ]
+}

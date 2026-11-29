@@ -1,0 +1,505 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Bowl with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "cold"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir in peanut butter until fully melted.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and high calorie breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot with water on the stove.",
+      "Bring to a boil and cook for 10 minutes.",
+      "Cool under cold water and peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with double water until tender.",
+      "Heat olive oil in a pan on the stove.",
+      "Add chopped onion and cook until soft.",
+      "Add cubed chicken breast and brown on all sides.",
+      "Add chopped tomato and cook until chicken is fully done.",
+      "Serve chicken over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Rice Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 120.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove until done.",
+      "Heat ghee in a pan on the stove.",
+      "Add cumin powder and paneer cubes, frying gently.",
+      "Add fresh spinach and cook until wilted.",
+      "Mix in cooked rice and combine well before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Vegetarian dinner with high protein."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Bowl with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "cold"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir in peanut butter until fully melted.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and high calorie breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot with water on the stove.",
+      "Bring to a boil and cook for 10 minutes.",
+      "Cool under cold water and peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Thigh and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with water until tender.",
+      "Heat olive oil in a pan on the stove.",
+      "Add chopped onion and cook until soft.",
+      "Add cubed chicken thigh and brown thoroughly.",
+      "Add chopped tomato and simmer until meat is tender.",
+      "Serve over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Flavorful lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 120.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove until done.",
+      "Heat ghee in a pan on the stove.",
+      "Add cumin powder and paneer cubes, saut\u00e9ing until golden.",
+      "Add fresh spinach and cook until wilted.",
+      "Toss in cooked rice and stir well."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Bowl with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "cold"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir in peanut butter until fully melted.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and high calorie breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot with water on the stove.",
+      "Bring to a boil and cook for 10 minutes.",
+      "Cool under cold water and peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with water until tender.",
+      "Heat olive oil in a pan on the stove.",
+      "Add chopped onion and cook until soft.",
+      "Add cubed chicken breast and brown on all sides.",
+      "Add chopped tomato and cook until chicken is fully done.",
+      "Serve chicken over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Rice Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 120.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove until done.",
+      "Heat ghee in a pan on the stove.",
+      "Add cumin powder and paneer cubes, frying gently.",
+      "Add fresh spinach and cook until wilted.",
+      "Mix in cooked rice and combine well before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Vegetarian dinner with high protein."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,418 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Put oats and milk into a microwave-safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir well and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and easy breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Combine rice, water, and oil in a microwave-safe bowl.",
+      "Microwave for 10 minutes until rice is tender.",
+      "Add diced chicken and spinach, mix well.",
+      "Microwave for another 4 minutes until chicken is cooked through."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "One-bowl lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Chickpea Curry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 120.0,
+       "preparation": "soaked"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 5.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Place soaked chickpeas, diced tomato, oil, and cumin in a microwave-safe bowl with water.",
+      "Cover and microwave for 12 minutes until tender.",
+      "Mash slightly and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Warm dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Put oats and milk into a microwave-safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir well and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated for consistency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Combine rice, water, and oil in a microwave-safe bowl.",
+      "Microwave for 10 minutes until rice is tender.",
+      "Add diced chicken and spinach, mix well.",
+      "Microwave for another 4 minutes until chicken is cooked through."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Chickpea Curry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 120.0,
+       "preparation": "soaked"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 5.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Place soaked chickpeas, diced tomato, oil, and cumin in a microwave-safe bowl with water.",
+      "Cover and microwave for 12 minutes until tender.",
+      "Mash slightly and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Put oats and milk into a microwave-safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir well and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Combine rice, water, and oil in a microwave-safe bowl.",
+      "Microwave for 10 minutes until rice is tender.",
+      "Add diced chicken and spinach, mix well.",
+      "Microwave for another 4 minutes until chicken is cooked through."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Consistent lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Chickpea Curry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 120.0,
+       "preparation": "soaked"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 5.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Place soaked chickpeas, diced tomato, oil, and cumin in a microwave-safe bowl with water.",
+      "Cover and microwave for 12 minutes until tender.",
+      "Mash slightly and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Consistent dinner."
+    }
+   ]
+  }
+ ]
+}

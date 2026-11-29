@@ -1,0 +1,523 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Whisk eggs and scramble them in the pan, then set aside.",
+      "Combine rolled oats and milk in a microwave bowl.",
+      "Microwave the oats for 3 minutes.",
+      "Serve the cooked oats alongside the scrambled eggs."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "High protein breakfast to start the week."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and slice the banana.",
+      "Top the greek yogurt with banana slices."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick and easy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "raw diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "canola_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice with water using the rice cooker.",
+      "Heat canola oil in a pan on the stove.",
+      "Add diced chicken breast to the pan and cook thoroughly.",
+      "Add spinach to the pan until wilted.",
+      "Serve chicken and spinach over the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Spread peanut butter evenly over the toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Energy boosting evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Tomato Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 200.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in the rice cooker.",
+      "Heat ghee in a pan on the stove.",
+      "Saut\u00e9 chopped onions until translucent.",
+      "Add chopped tomatoes and cook until soft.",
+      "Add paneer cubes and cook for 5 minutes.",
+      "Serve hot with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Vegetarian dinner with high protein."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Whisk eggs and scramble them in the pan, then set aside.",
+      "Combine rolled oats and milk in a microwave bowl.",
+      "Microwave the oats for 3 minutes.",
+      "Serve the cooked oats alongside the scrambled eggs."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "Repeated for consistency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and slice the banana.",
+      "Top the greek yogurt with banana slices."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Healthy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Thigh and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "raw diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "canola_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in the rice cooker.",
+      "Heat canola oil in a pan on the stove.",
+      "Cook chicken thigh pieces until browned and done.",
+      "Stir in spinach until wilted.",
+      "Serve chicken and spinach over the rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Flavorful lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Spread peanut butter evenly over the toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Soup and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 150.0,
+       "preparation": "dry split"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "Rinse masoor dal and cook in a pot with water until tender.",
+      "Cook basmati rice in the rice cooker.",
+      "Heat ghee in a pan, saut\u00e9 onions and tomatoes.",
+      "Mix the onion-tomato mixture into the cooked dal.",
+      "Serve hot dal with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Comforting lentil dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Whisk eggs and scramble them in the pan, then set aside.",
+      "Combine rolled oats and milk in a microwave bowl.",
+      "Microwave the oats for 3 minutes.",
+      "Serve the cooked oats alongside the scrambled eggs."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and slice the banana.",
+      "Top the greek yogurt with banana slices."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Mid-morning protein."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "raw diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "canola_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in the rice cooker.",
+      "Heat canola oil in a pan on the stove.",
+      "Cook chicken breast until done, add spinach.",
+      "Serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Repeated favorite lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast whole wheat bread.",
+      "Spread peanut butter on top."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Evening fuel."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Rice",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in the rice cooker.",
+      "Heat ghee in a pan on the stove and saut\u00e9 onions.",
+      "Add chopped spinach and cook until reduced.",
+      "Add paneer cubes and heat through.",
+      "Serve the paneer spinach mixture over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Green paneer dinner."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 300.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Add greek yogurt to a bowl.",
+      "Top with sliced banana.",
+      "Drizzle peanut butter over the top."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "High protein quick breakfast"
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook white rice on the stove with water.",
+      "Heat olive oil in a pan over medium heat.",
+      "Add diced chicken breast and cook until browned.",
+      "Add chopped tomato and simmer until tender.",
+      "Serve chicken and tomatoes over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple one-pan lunch"
+    },
+    {
+     "slot": "dinner",
+     "title": "Sheet Pan Chicken and Potatoes",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "potato",
+       "grams": 250.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Preheat oven to 200 C.",
+      "Toss potato cubes and chicken thighs in olive oil.",
+      "Spread on a sheet pan.",
+      "Bake in the oven for 25 minutes until cooked through.",
+      "Add fresh spinach on the side."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Easy sheet pan meal"
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Cook on the stove over medium heat for 5 minutes.",
+      "Stir in peanut butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warming morning bowl"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook white rice on the stove.",
+      "Heat olive oil in a pan and cook diced chicken.",
+      "Toss in spinach until wilted.",
+      "Combine chicken and spinach over the rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick reuse of ingredients"
+    },
+    {
+     "slot": "dinner",
+     "title": "Potato and Egg Skillet",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 300.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "eggs",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Add cubed potato and cook until tender and crisp.",
+      "Add chopped tomato and stir.",
+      "Crack eggs directly into the pan and cook until whites are set."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner skillet"
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 300.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Add greek yogurt to a bowl.",
+      "Top with sliced banana.",
+      "Add peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Repeat favorite breakfast"
+    },
+    {
+     "slot": "lunch",
+     "title": "Sheet Pan Chicken and Veggies",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "potato",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Preheat oven to 200 C.",
+      "Toss chicken, potato cubes, and olive oil on a sheet pan.",
+      "Bake for 25 minutes.",
+      "Mix in fresh spinach during the last minute."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Easy cleanup lunch"
+    },
+    {
+     "slot": "dinner",
+     "title": "Rice and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "eggs",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook white rice on the stove.",
+      "Heat olive oil in a pan and fry the eggs.",
+      "Serve fried eggs over the cooked rice.",
+      "Add chopped tomato on the side."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple closing dinner"
+    }
+   ]
+  }
+ ]
+}

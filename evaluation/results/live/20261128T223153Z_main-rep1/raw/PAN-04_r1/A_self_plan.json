@@ -1,0 +1,358 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Banana Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 300.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Measure oats and milk into a microwave-safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir in peanut butter and top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and high calorie breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 350.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook rice in water using microwave or pot.",
+      "Heat olive oil in a pan over medium heat.",
+      "Add diced chicken breast and cook until browned through.",
+      "Stir in spinach until wilted and serve over rice."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple high protein meal."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Egg Scramble",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 200.0,
+       "preparation": "crumpled"
+      },
+      {
+       "name": "eggs",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan over medium heat.",
+      "Add diced onion and tomato, saut\u00e9 until soft.",
+      "Crack eggs into the pan and add crumpled paneer.",
+      "Scramble everything together until cooked through."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [],
+     "notes": "High protein dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Banana Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 300.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Measure oats and milk into a microwave-safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir in peanut butter and top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated for ease."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 350.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook rice in water using microwave or pot.",
+      "Heat olive oil in a pan over medium heat.",
+      "Add diced chicken breast and cook until browned through.",
+      "Stir in spinach until wilted and serve over rice."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated for ease."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Egg Scramble",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 200.0,
+       "preparation": "crumpled"
+      },
+      {
+       "name": "eggs",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan over medium heat.",
+      "Add diced onion and tomato, saut\u00e9 until soft.",
+      "Crack eggs into the pan and add crumpled paneer.",
+      "Scramble everything together until cooked through."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [],
+     "notes": "Repeated for ease."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Banana Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 300.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Measure oats and milk into a microwave-safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir in peanut butter and top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated for ease."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 350.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook rice in water using microwave or pot.",
+      "Heat olive oil in a pan over medium heat.",
+      "Add diced chicken breast and cook until browned through.",
+      "Stir in spinach until wilted and serve over rice."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated for ease."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Egg Scramble",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 200.0,
+       "preparation": "crumpled"
+      },
+      {
+       "name": "eggs",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan over medium heat.",
+      "Add diced onion and tomato, saut\u00e9 until soft.",
+      "Crack eggs into the pan and add crumpled paneer.",
+      "Scramble everything together until cooked through."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [],
+     "notes": "Repeated for ease."
+    }
+   ]
+  }
+ ]
+}

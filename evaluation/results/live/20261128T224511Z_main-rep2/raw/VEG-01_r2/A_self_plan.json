@@ -1,0 +1,468 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Moong Dal Chilla",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 80.0,
+       "preparation": "soaked and ground"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "finely chopped"
+      }
+     ],
+     "steps": [
+      "Grind soaked moong dal into a smooth batter.",
+      "Mix in chopped onion and salt.",
+      "Heat ghee in a pan on the stove.",
+      "Pour batter and cook both sides until golden."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Serve hot."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Add greek yogurt to a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice using the rice cooker.",
+      "Heat ghee in a pan on the stove.",
+      "Saut\u00e9 paneer cubes and spinach until soft.",
+      "Mix cooked rice into the paneer and spinach."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple one-pan lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot of water on the stove for 10 minutes.",
+      "Shell and eat with a pinch of salt."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein."
+    },
+    {
+     "slot": "dinner",
+     "title": "Masoor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal and chopped tomato in a pot until tender.",
+      "Cook basmati rice using the rice cooker.",
+      "Temper dal with ghee.",
+      "Serve dal over rice."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Comforting dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a pot on the stove.",
+      "Simmer for 5 minutes until thick.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fast and warm."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "none"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Mix peanut butter into greek yogurt.",
+      "Enjoy immediately."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Energy dense."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Roti Wrap",
+     "ingredients": [
+      {
+       "name": "atta_whole_wheat",
+       "grams": 100.0,
+       "preparation": "flour"
+      },
+      {
+       "name": "paneer",
+       "grams": 120.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Knead atta with water to form a dough and roll into rotis.",
+      "Cook rotis on the stove.",
+      "Saut\u00e9 crumbled paneer and spinach with ghee in the pan.",
+      "Roll the paneer mixture inside the rotis."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Wrap style lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove.",
+      "Peel and season with salt."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook toor dal and chopped tomato in a pot until soft.",
+      "Cook basmati rice using the rice cooker.",
+      "Temper dal with ghee.",
+      "Serve hot over rice."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Classic comfort food."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Scramble eggs until set.",
+      "Toast whole wheat bread and serve with eggs."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Serve greek yogurt with sliced banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Refreshing snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 80.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice using the rice cooker.",
+      "Heat ghee in a pan on the stove and saut\u00e9 onion.",
+      "Add boiled chickpeas and cook for 5 minutes.",
+      "Combine with cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Filling vegetarian lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove.",
+      "Peel and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil moong dal and tomato in a pot until tender.",
+      "Cook basmati rice using the rice cooker.",
+      "Temper dal with ghee.",
+      "Serve hot over rice."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Light and digestible dinner."
+    }
+   ]
+  }
+ ]
+}

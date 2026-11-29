@@ -1,0 +1,464 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 210.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Bring to a simmer over medium heat on the stove.",
+      "Cook for 5 minutes stirring occasionally.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple and high protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 115.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Eat immediately."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 75.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 105.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a rice cooker with water.",
+      "Heat olive oil in a pan on the stove.",
+      "Season chicken breast and cook for 8 minutes per side until done.",
+      "Add spinach to the pan for the last 2 minutes until wilted.",
+      "Serve chicken and spinach over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove.",
+      "Bring to a boil and cook for 10 minutes.",
+      "Cool in cold water, peel, and eat."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "One-Pot Chicken and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 90.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 85.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pot on the stove.",
+      "Sear chicken thigh for 3 minutes each side.",
+      "Add diced tomato and dry white rice to the pot with water.",
+      "Cover and simmer on low heat for 20 minutes until rice is tender."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 220.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 130.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Bring to a simmer over medium heat on the stove.",
+      "Cook for 5 minutes stirring occasionally.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent morning meal."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 100.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Eat immediately."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 75.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 125.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a rice cooker with water.",
+      "Heat olive oil in a pan on the stove.",
+      "Season chicken breast and cook for 8 minutes per side until done.",
+      "Add spinach to the pan for the last 2 minutes until wilted.",
+      "Serve chicken and spinach over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Reused favorite lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove.",
+      "Bring to a boil and cook for 10 minutes.",
+      "Cool in cold water, peel, and eat."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Potato and Chicken",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 285.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 75.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Place cubed potato in a microwave-safe bowl with a splash of water, cover, and microwave for 6 minutes.",
+      "Heat olive oil in a pan on the stove.",
+      "Dice chicken breast and cook in the pan for 8 minutes until browned.",
+      "Mix cooked potatoes with the chicken and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Fast and hearty."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 225.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 95.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      }
+     ],
+     "steps": [
+      "Whisk eggs in a bowl.",
+      "Heat ghee in a pan on the stove.",
+      "Pour eggs into the pan and stir gently until scrambled.",
+      "Toast whole wheat bread and serve eggs on top."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 140.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Peel the banana and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Simple Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 85.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a rice cooker with water.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook chicken thigh for 7 minutes per side until fully cooked.",
+      "Slice chicken and serve over the rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Filling midday meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Apple and Peanut Butter Snack",
+     "ingredients": [
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 110.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Slice the banana.",
+      "Spread peanut butter on banana slices and eat."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Afternoon energy snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Potato and Chicken Hash",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 315.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 90.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 40.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Microwave cubed potato in a covered bowl with water for 6 minutes.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook diced chicken breast for 7 minutes.",
+      "Add cooked potatoes and spinach to the pan, stirring until spinach wilts."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Easy cleanup dinner."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+[
+ "Monday mid_morning ('Peanut Butter Toast'): needs toaster, which is not available \u2014 use only ['microwave', 'oven', 'rice_cooker', 'stove']",
+ "Monday lunch ('Tofu Chickpea Stir Fry'): takes 50 min, limit is 30 \u2014 simplify or swap it",
+ "Tuesday mid_morning ('Peanut Butter Toast'): needs toaster, which is not available \u2014 use only ['microwave', 'oven', 'rice_cooker', 'stove']",
+ "Tuesday lunch ('Chickpea Spinach Rice Bowl'): takes 50 min, limit is 30 \u2014 simplify or swap it",
+ "Wednesday mid_morning ('Whole Wheat Bread Snack'): needs toaster, which is not available \u2014 use only ['microwave', 'oven', 'rice_cooker', 'stove']",
+ "Wednesday lunch ('Spinach Chickpea Curry'): takes 50 min, limit is 30 \u2014 simplify or swap it"
+]

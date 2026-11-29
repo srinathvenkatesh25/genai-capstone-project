@@ -1,0 +1,429 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 55.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 10.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "canola_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat oil in a pan over medium heat.",
+      "Crack eggs into the pan and scramble until set.",
+      "Toast the whole wheat bread.",
+      "Serve scrambled eggs on top of toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and easy protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 10.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel the banana and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 1035.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "white_rice",
+       "grams": 10.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white rice in a rice cooker with water.",
+      "Heat olive oil in a pan over medium-high heat.",
+      "Add cubed chicken breast and cook until fully done.",
+      "Serve chicken over cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "High protein lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 20.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "white_rice",
+       "grams": 10.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "washed"
+      }
+     ],
+     "steps": [
+      "Cook white rice.",
+      "Heat olive oil in a pan and pan-fry paneer cubes until golden.",
+      "Add spinach and cook until wilted.",
+      "Mix in cooked rice and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 10.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 50.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 10.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a microwave-safe bowl.",
+      "Microwave for 2 minutes until thick.",
+      "Stir in peanut butter before eating."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Warm breakfast porridge."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Apple Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 10.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat the banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Thigh and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 1220.0,
+       "preparation": "cut"
+      },
+      {
+       "name": "white_rice",
+       "grams": 10.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white rice in the rice cooker.",
+      "Heat olive oil in a pan over medium heat.",
+      "Cook chicken thigh pieces until browned and fully cooked.",
+      "Serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Juicy chicken lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Egg",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 60.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot of water for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 40.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 200.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 25.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan over medium heat.",
+      "Add chopped tomatoes and cook until soft.",
+      "Add spinach and cook until wilted.",
+      "Add paneer cubes, stir, and simmer for 5 minutes."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Rich vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs with Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 55.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 10.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "canola_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat oil in a pan.",
+      "Scramble eggs until cooked.",
+      "Toast bread and serve together."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick morning meal."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 10.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat the banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 1035.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "white_rice",
+       "grams": 10.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook rice in the rice cooker.",
+      "Cook chicken in a pan with olive oil.",
+      "Serve chicken and rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple protein lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Eat yogurt from a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 20.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "white_rice",
+       "grams": 10.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 10.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook white rice in the rice cooker.",
+      "Heat olive oil in a pan, cook tomatoes until soft.",
+      "Add paneer cubes and saute for 5 minutes.",
+      "Serve paneer and tomatoes over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Flavorful paneer dinner."
+    }
+   ]
+  }
+ ]
+}

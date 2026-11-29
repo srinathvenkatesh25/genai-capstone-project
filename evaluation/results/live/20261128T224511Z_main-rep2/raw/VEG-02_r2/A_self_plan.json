@@ -1,0 +1,497 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter and top with banana slices."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High calorie vegan breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 70.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "chili_powder",
+       "grams": 3.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Preheat the oven.",
+      "Toss boiled chickpeas with olive oil and chili powder.",
+      "Bake in the oven for 15 minutes until crunchy."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Crunchy protein snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Dal with Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse basmati rice and cook in a pot with water.",
+      "In another pot, boil masoor_dal with water until soft.",
+      "Heat olive_oil in a pan, saut\u00e9 onion and tomato, then mix into the dal.",
+      "Serve hot with cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic dal chawal meal"
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Spread peanut butter evenly over the toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick evening snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Spinach Stir Fry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 90.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Heat olive_oil in a pan.",
+      "Saut\u00e9 onion until translucent.",
+      "Add boiled chickpeas and fresh spinach.",
+      "Cook until spinach is wilted."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious vegan dinner"
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Banana Oatmeal Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter and top with banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Energizing breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Dip banana slices into peanut butter for a snack."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Simple snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot.",
+      "Boil toor_dal with water until soft.",
+      "Heat olive_oil, saut\u00e9 tomato, and mix into the cooked dal.",
+      "Serve hot over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting vegan lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Spiced Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 60.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Toss boiled chickpeas with olive oil and cumin powder.",
+      "Bake in the oven until crispy."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Savory snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Spinach Lentil Soup",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 120.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor_dal in a pot until tender.",
+      "Heat olive_oil in a pan and saut\u00e9 onion.",
+      "Add spinach and cooked dal, simmering for 5 minutes."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm soup dinner"
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook rolled oats in boiling water for 5 minutes.",
+      "Stir in peanut butter and top with banana slices."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent healthy breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Whole Wheat Toast with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 50.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the bread and spread peanut butter on top."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick energy boost"
+    },
+    {
+     "slot": "lunch",
+     "title": "Basmati Rice with Toor Dal",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "onion",
+       "grams": 70.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil basmati rice until fluffy.",
+      "Boil toor_dal until soft.",
+      "Saut\u00e9 onion in olive_oil and mix into the dal before serving with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Filling vegetarian lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Spiced Chickpea Snack",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 60.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "coriander_powder",
+       "grams": 3.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Toss boiled chickpeas with olive oil and coriander powder.",
+      "Roast in the oven for 15 minutes."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Savory protein bite"
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea and Spinach Stew",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 90.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Heat olive_oil in a pan and saut\u00e9 tomato.",
+      "Add boiled chickpeas and fresh spinach.",
+      "Simmer until a rich stew forms."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty vegan dinner"
+    }
+   ]
+  }
+ ]
+}

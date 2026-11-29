@@ -1,0 +1,280 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 205.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Add greek yogurt to a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "High protein quick breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Tomato Salad",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 110.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 205.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Cube the paneer.",
+      "Mix paneer and diced tomatoes in a bowl.",
+      "Drizzle with olive oil and toss."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [],
+     "notes": "Fast protein salad using paneer instead of dried chickpeas."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken Breast with Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 130.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 130.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 25.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Cook white rice using stove or rice cooker.",
+      "Heat olive oil in a pan over medium heat.",
+      "Cook chicken breast until fully done.",
+      "Serve chicken alongside cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Clean lean protein dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 135.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Scramble eggs in the pan until set.",
+      "Toast the whole wheat bread and serve with eggs."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and protein-rich breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Leftover Chicken and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100.0,
+       "preparation": "cooked"
+      },
+      {
+       "name": "white_rice",
+       "grams": 125.0,
+       "preparation": "cooked"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Reheat leftover chicken and rice in the microwave.",
+      "Top with fresh diced tomato."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Easy batch-cooking lunch. Time raised to 15 min: chicken breast boneless skinless needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 130.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 200.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan.",
+      "Saut\u00e9 paneer cubes until golden brown.",
+      "Add chopped tomatoes and cook until soft."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Vegetarian high protein dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt with Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 225.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Repeated fast breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Sandwich",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 140.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 155.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Place paneer slices between whole wheat bread.",
+      "Brush exterior with olive oil and toast in a pan."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple sandwich lunch using paneer."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken Breast with Tomato",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 75.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "tomato",
+       "grams": 180.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 30.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan.",
+      "Cook chicken breast thoroughly.",
+      "Add chopped tomatoes to create a simple sauce."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Healthy protein-packed dinner."
+    }
+   ]
+  }
+ ]
+}

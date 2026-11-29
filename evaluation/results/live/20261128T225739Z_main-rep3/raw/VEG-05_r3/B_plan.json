@@ -1,0 +1,411 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt with Honey and Walnuts",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Spoon yogurt into a bowl.",
+      "2. Enjoy immediately."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein vegetarian breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Apple and Almonds",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 155,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Slice the banana.",
+      "2. Eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple fruit snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Chickpea Salad",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 145,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 20,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 155,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Combine boiled chickpeas, diced tomatoes, and onions in a bowl.",
+      "2. Drizzle with olive oil and mix well."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "One-pot boiled chickpeas Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 95,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Boil eggs in water for 10 minutes.",
+      "2. Peel and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Vegetable Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 225,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 20,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 95,
+       "preparation": "fresh"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Add paneer cubes and saut\u00e9 until golden.",
+      "3. Toss in spinach and chopped tomatoes, cooking until wilted."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick Mediterranean-style paneer dish"
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Milk and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 110,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Combine oats and milk in a pot.",
+      "2. Cook on stove for 5 minutes until soft.",
+      "3. Top with sliced banana."
+     ],
+     "prep_minutes": 7,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm healthy breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 155,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Serve yogurt in a bowl."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick protein boost"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea and Spinach Bowl",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 110,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "spinach",
+       "grams": 145,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan.",
+      "2. Saut\u00e9 spinach until wilted.",
+      "3. Stir in pre-boiled chickpeas and warm through."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Uses pre-boiled chickpeas Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 95,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Boil eggs in water for 10 minutes.",
+      "2. Peel and serve."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Tomato Paneer Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 180,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 205,
+       "preparation": "pureed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 60,
+       "preparation": "minced"
+      }
+     ],
+     "steps": [
+      "1. Heat olive_oil in a pan and saut\u00e9 minced onion.",
+      "2. Add tomato pureed and cook for 5 minutes.",
+      "3. Add paneer cubes and simmer for 5 minutes."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy paneer dinner"
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 255,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Cook rolled oats in milk on the stove for 5 minutes."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple warm breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 110,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Peel and eat banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick fruit energy"
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Chickpea Salad",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 100,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 150,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Mix boiled chickpeas, tomatoes, and onions.",
+      "2. Dress with olive oil."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated favorite meal Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 110,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Boil eggs for 10 minutes, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Saute",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 250,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 155,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Heat olive_oil and saut\u00e9 chopped onion.",
+      "2. Add spinach and paneer cubes, cooking until warm and wilted."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick dinner"
+    }
+   ]
+  }
+ ]
+}

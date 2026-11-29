@@ -1,0 +1,456 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter until melted.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein plant-based breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot with water on the stove.",
+      "Boil for 8 minutes.",
+      "Shell and eat."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Basmati Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with water.",
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 chopped onion until soft.",
+      "Add diced chicken breast and cook thoroughly.",
+      "Serve chicken over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Whole Wheat Bread with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread.",
+      "Spread peanut butter evenly over slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Masoor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse masoor dal and cook in a pot on the stove with water and chopped tomato.",
+      "Cook basmati rice in a separate pot on the stove.",
+      "Temper dal with olive oil.",
+      "Serve hot dal with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter.",
+      "Top with banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Energizing breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove for 8 minutes.",
+      "Peel and consume."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Mid morning protein."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Basmati Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook diced chicken breast with chopped tomato until done.",
+      "Serve together."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Sustained energy."
+    },
+    {
+     "slot": "evening",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moog Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook moong dal and chopped spinach in a pot on the stove.",
+      "Cook basmati rice in a separate pot.",
+      "Temper dal with olive oil.",
+      "Serve hot."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and nutritious."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Whole Wheat Bread Toast with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast whole wheat bread.",
+      "Spread peanut butter and top with banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove for 8 minutes.",
+      "Peel and eat."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove.",
+      "Heat olive oil in a pan, cook chicken and spinach until tender.",
+      "Combine and serve."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Iron and protein rich."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanur Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 50.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast bread and spread peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Masoor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook masoor dal in a pot on the stove.",
+      "Cook basmati rice separately.",
+      "Saut\u00e9 onion in olive oil and mix into dal.",
+      "Serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm hearty dinner."
+    }
+   ]
+  }
+ ]
+}

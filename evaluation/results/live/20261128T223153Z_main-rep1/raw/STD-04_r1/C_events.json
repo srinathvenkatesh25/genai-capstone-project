@@ -1,0 +1,50 @@
+[
+ {
+  "at": "2026-11-28T22:43:42.156+00:00",
+  "t_s": 0.002,
+  "type": "run.progress",
+  "run_id": "run_2fe0608ced1e",
+  "node": "plan",
+  "message": "Planning 1 days\u2026"
+ },
+ {
+  "at": "2026-11-28T22:43:42.163+00:00",
+  "t_s": 0.008,
+  "type": "run.progress",
+  "run_id": "run_2fe0608ced1e",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:43:42.164+00:00",
+  "t_s": 0.009,
+  "type": "run.progress",
+  "run_id": "run_2fe0608ced1e",
+  "node": "validate",
+  "message": "Plan passed every check"
+ },
+ {
+  "at": "2026-11-28T22:43:42.168+00:00",
+  "t_s": 0.013,
+  "type": "run.progress",
+  "run_id": "run_2fe0608ced1e",
+  "node": "consolidate",
+  "message": "Grocery list ready: 10 items"
+ },
+ {
+  "at": "2026-11-28T22:43:42.168+00:00",
+  "t_s": 0.013,
+  "type": "plan.ready",
+  "run_id": "run_2fe0608ced1e",
+  "per_day": {
+   "Monday": {
+    "calories": 2494.3,
+    "protein_g": 120.1,
+    "carbs_g": 335.8,
+    "fat_g": 72.4,
+    "calories_delta": -5.7,
+    "protein_g_delta": 0.1
+   }
+  }
+ }
+]

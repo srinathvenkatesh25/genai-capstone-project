@@ -1,0 +1,421 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 40.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 65.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Place oats in a bowl with water or plant milk and microwave for 3 minutes.",
+      "2. Stir in peanut butter until melted.",
+      "3. Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and energizing plant-based breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Almonds and Apple",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 55.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Wash and eat the banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Spinach Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice using stove or rice cooker.",
+      "2. Heat olive oil in a pot and saut\u00e9 spinach until wilted.",
+      "3. Mix well with rice and serve warm."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "High fiber quick vegan lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Peanuts",
+     "ingredients": [
+      {
+       "name": "peanut_butter",
+       "grams": 15.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Enjoy a quick spoonful of peanut butter."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Soup with Whole Wheat Bread",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 235.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 85.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "onion",
+       "grams": 45.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pot on the stove.",
+      "2. Saut\u00e9 onion and tomato until soft.",
+      "3. Add rinsed masoor dal and water, then boil until tender.",
+      "4. Serve hot with whole wheat bread slices."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty vegan dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 35.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 65.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Place oats in a bowl with water and microwave for 3 minutes.",
+      "2. Stir in peanut butter and top with banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated breakfast for efficiency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 55.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Easy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Spinach Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Warm pre-cooked rice in a pot.",
+      "2. Stir in fresh spinach until wilted with a drizzle of olive_oil."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Leftover style quick lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Snack",
+     "ingredients": [
+      {
+       "name": "peanut_butter",
+       "grams": 15.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Consume directly."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Red Lentil Dal with Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 270.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 35.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "onion",
+       "grams": 40.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Boil masoor dal and onion in a pot until soft.",
+      "2. Cook basmati rice separately.",
+      "3. Combine dal and rice with olive oil."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Comforting vegan meal."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Whole Wheat Bread Toast with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 75.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 110.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Toast whole wheat bread.",
+      "2. Spread peanut butter on top.",
+      "3. Add sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 95.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Eat raw fruit."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Mid morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Soup with Bread",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 200.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 90.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Boil masoor dal and tomato in a pot until soft.",
+      "2. Serve with whole_wheat_bread."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm and filling lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Boost",
+     "ingredients": [
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Eat a small portion of peanut butter."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick energy."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Spinach Rice Pilaf",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 55.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "onion",
+       "grams": 55.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Saut\u00e9 onion in olive_oil on the stove.",
+      "2. Add cooked rice and spinach.",
+      "3. Toss well and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Flavorful vegan dinner."
+    }
+   ]
+  }
+ ]
+}

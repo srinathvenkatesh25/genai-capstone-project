@@ -1,0 +1,132 @@
+[
+ {
+  "at": "2026-11-28T22:47:34.097+00:00",
+  "t_s": 0.002,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "plan",
+  "message": "Planning 3 days\u2026"
+ },
+ {
+  "at": "2026-11-28T22:47:34.105+00:00",
+  "t_s": 0.01,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:47:34.109+00:00",
+  "t_s": 0.014,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "validate",
+  "message": "3 problem(s) found"
+ },
+ {
+  "at": "2026-11-28T22:47:34.109+00:00",
+  "t_s": 0.014,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "repair",
+  "message": "Repair round 1/3"
+ },
+ {
+  "at": "2026-11-28T22:47:37.575+00:00",
+  "t_s": 3.48,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:47:37.575+00:00",
+  "t_s": 3.48,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "solve",
+  "message": "Raised 1 meal time(s) to realistic cooking times"
+ },
+ {
+  "at": "2026-11-28T22:47:37.584+00:00",
+  "t_s": 3.489,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "validate",
+  "message": "2 problem(s) found"
+ },
+ {
+  "at": "2026-11-28T22:47:37.585+00:00",
+  "t_s": 3.49,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "repair",
+  "message": "Repair round 2/3"
+ },
+ {
+  "at": "2026-11-28T22:47:44.607+00:00",
+  "t_s": 10.512,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:47:44.607+00:00",
+  "t_s": 10.512,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "solve",
+  "message": "Raised 1 meal time(s) to realistic cooking times"
+ },
+ {
+  "at": "2026-11-28T22:47:44.616+00:00",
+  "t_s": 10.521,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "validate",
+  "message": "1 problem(s) found"
+ },
+ {
+  "at": "2026-11-28T22:47:44.617+00:00",
+  "t_s": 10.522,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "repair",
+  "message": "Repair round 3/3"
+ },
+ {
+  "at": "2026-11-28T22:47:50.578+00:00",
+  "t_s": 16.484,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:47:50.578+00:00",
+  "t_s": 16.484,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "solve",
+  "message": "Raised 1 meal time(s) to realistic cooking times"
+ },
+ {
+  "at": "2026-11-28T22:47:50.589+00:00",
+  "t_s": 16.494,
+  "type": "run.progress",
+  "run_id": "run_78cb4ee43089",
+  "node": "validate",
+  "message": "1 problem(s) found"
+ },
+ {
+  "at": "2026-11-28T22:47:50.591+00:00",
+  "t_s": 16.497,
+  "type": "run.failed",
+  "run_id": "run_78cb4ee43089",
+  "error": "plan_failed_validation",
+  "detail": [
+   "Wednesday lunch ('Quick Chickpea Rice Bowl'): takes 50 min, limit is 30 \u2014 simplify or swap it"
+  ]
+ }
+]

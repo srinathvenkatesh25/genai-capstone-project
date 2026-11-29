@@ -1,0 +1,410 @@
+{
+  "fig1": {
+    "A": {
+      "itt": {
+        "k": 0,
+        "n": 81,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0453
+        ],
+        "denominator": "all feasible + conflicting runs; ERROR counted as failure (primary)"
+      },
+      "impossible": {
+        "k": 0,
+        "n": 9
+      }
+    },
+    "B": {
+      "itt": {
+        "k": 12,
+        "n": 81,
+        "rate": 0.1481,
+        "wilson95": [
+          0.0868,
+          0.2413
+        ],
+        "denominator": "all feasible + conflicting runs; ERROR counted as failure (primary)"
+      },
+      "impossible": {
+        "k": 0,
+        "n": 9
+      }
+    },
+    "C": {
+      "itt": {
+        "k": 71,
+        "n": 81,
+        "rate": 0.8765,
+        "wilson95": [
+          0.7874,
+          0.9315
+        ],
+        "denominator": "all feasible + conflicting runs; ERROR counted as failure (primary)"
+      },
+      "impossible": {
+        "k": 9,
+        "n": 9
+      }
+    },
+    "A_self": {
+      "itt": {
+        "k": 0,
+        "n": 81,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0453
+        ],
+        "denominator": "all feasible + conflicting runs; ERROR counted as failure (primary)"
+      },
+      "impossible": {
+        "k": 0,
+        "n": 9
+      }
+    }
+  },
+  "fig2": {
+    "A": {
+      "mean_abs_cal_dev_pct": {
+        "mean": 12.627,
+        "n_plans": 81,
+        "scenario_bootstrap95": [
+          9.398,
+          16.8
+        ]
+      },
+      "mean_abs_prot_dev_g": {
+        "mean": 25.099,
+        "n_plans": 81,
+        "scenario_bootstrap95": [
+          17.079,
+          36.28
+        ]
+      }
+    },
+    "B": {
+      "mean_abs_cal_dev_pct": {
+        "mean": 1.864,
+        "n_plans": 81,
+        "scenario_bootstrap95": [
+          0.874,
+          3.38
+        ]
+      },
+      "mean_abs_prot_dev_g": {
+        "mean": 4.978,
+        "n_plans": 81,
+        "scenario_bootstrap95": [
+          0.642,
+          12.898
+        ]
+      }
+    },
+    "C": {
+      "mean_abs_cal_dev_pct": {
+        "mean": 0.936,
+        "n_plans": 81,
+        "scenario_bootstrap95": [
+          0.528,
+          1.658
+        ]
+      },
+      "mean_abs_prot_dev_g": {
+        "mean": 1.355,
+        "n_plans": 81,
+        "scenario_bootstrap95": [
+          0.492,
+          2.995
+        ]
+      }
+    },
+    "A_self": {
+      "mean_abs_cal_dev_pct": {
+        "mean": 29.837,
+        "n_plans": 81,
+        "scenario_bootstrap95": [
+          24.09,
+          36.097
+        ]
+      },
+      "mean_abs_prot_dev_g": {
+        "mean": 37.657,
+        "n_plans": 81,
+        "scenario_bootstrap95": [
+          30.031,
+          45.661
+        ]
+      }
+    }
+  },
+  "fig3": {
+    "A_vs_B": {
+      "pairs_runs": 81,
+      "scenarios": 27,
+      "only_first_succeeds_runs": 0,
+      "only_second_succeeds_runs": 12,
+      "success_scenario_level": {
+        "mean_diff": 0.1481,
+        "sign_test_p": 0.007812,
+        "bootstrap95": [
+          0.0617,
+          0.2469
+        ]
+      },
+      "mcnemar_exact_p": null,
+      "mean_abs_cal_dev_pct": {
+        "scenarios": 27,
+        "mean_diff": -10.7625,
+        "wilcoxon": {
+          "n": 27,
+          "statistic": 0.0,
+          "p_value": 6e-06,
+          "median_diff": 8.9567
+        },
+        "bootstrap95": [
+          -14.8042,
+          -8.0578
+        ]
+      },
+      "mean_abs_prot_dev_g": {
+        "scenarios": 27,
+        "mean_diff": -20.1209,
+        "wilcoxon": {
+          "n": 27,
+          "statistic": 0.0,
+          "p_value": 0.0,
+          "median_diff": 17.3367
+        },
+        "bootstrap95": [
+          -25.0805,
+          -15.7341
+        ]
+      },
+      "holm_adjusted_p": {
+        "success": 0.015624,
+        "calorie": 1.2e-05,
+        "protein": 0.0
+      }
+    },
+    "B_vs_C": {
+      "pairs_runs": 80,
+      "scenarios": 27,
+      "only_first_succeeds_runs": 0,
+      "only_second_succeeds_runs": 59,
+      "success_scenario_level": {
+        "mean_diff": 0.7407,
+        "sign_test_p": 0.0,
+        "bootstrap95": [
+          0.6296,
+          0.8395
+        ]
+      },
+      "mcnemar_exact_p": null,
+      "mean_abs_cal_dev_pct": {
+        "scenarios": 27,
+        "mean_diff": -0.928,
+        "wilcoxon": {
+          "n": 27,
+          "statistic": 70.0,
+          "p_value": 0.003247,
+          "median_diff": 0.1133
+        },
+        "bootstrap95": [
+          -1.7309,
+          -0.3041
+        ]
+      },
+      "mean_abs_prot_dev_g": {
+        "scenarios": 27,
+        "mean_diff": -3.6227,
+        "wilcoxon": {
+          "n": 27,
+          "statistic": 135.0,
+          "p_value": 0.20214,
+          "median_diff": 0.0233
+        },
+        "bootstrap95": [
+          -9.9368,
+          -0.1302
+        ]
+      },
+      "holm_adjusted_p": {
+        "success": 0.0,
+        "calorie": 0.003247,
+        "protein": 0.20214
+      }
+    },
+    "A_vs_C": {
+      "pairs_runs": 80,
+      "scenarios": 27,
+      "only_first_succeeds_runs": 0,
+      "only_second_succeeds_runs": 71,
+      "success_scenario_level": {
+        "mean_diff": 0.8889,
+        "sign_test_p": 0.0,
+        "bootstrap95": [
+          0.7901,
+          0.9753
+        ]
+      },
+      "mcnemar_exact_p": null,
+      "mean_abs_cal_dev_pct": {
+        "scenarios": 27,
+        "mean_diff": -11.6905,
+        "wilcoxon": {
+          "n": 27,
+          "statistic": 0.0,
+          "p_value": 0.0,
+          "median_diff": 9.71
+        },
+        "bootstrap95": [
+          -15.7754,
+          -8.8043
+        ]
+      },
+      "mean_abs_prot_dev_g": {
+        "scenarios": 27,
+        "mean_diff": -23.7436,
+        "wilcoxon": {
+          "n": 27,
+          "statistic": 0.0,
+          "p_value": 0.0,
+          "median_diff": 17.1833
+        },
+        "bootstrap95": [
+          -33.4595,
+          -16.52
+        ]
+      },
+      "holm_adjusted_p": {
+        "success": 0.0,
+        "calorie": 0.0,
+        "protein": 0.0
+      }
+    },
+    "A_self_vs_A": {
+      "pairs_runs": 81,
+      "scenarios": 27,
+      "only_first_succeeds_runs": 0,
+      "only_second_succeeds_runs": 0,
+      "success_scenario_level": {
+        "mean_diff": 0.0,
+        "sign_test_p": null,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mcnemar_exact_p": null,
+      "mean_abs_cal_dev_pct": {
+        "scenarios": 27,
+        "mean_diff": -17.2101,
+        "wilcoxon": {
+          "n": 27,
+          "statistic": 14.0,
+          "p_value": 2e-06,
+          "median_diff": 14.6933
+        },
+        "bootstrap95": [
+          -22.5778,
+          -11.951
+        ]
+      },
+      "mean_abs_prot_dev_g": {
+        "scenarios": 27,
+        "mean_diff": -12.5586,
+        "wilcoxon": {
+          "n": 27,
+          "statistic": 91.0,
+          "p_value": 0.017386,
+          "median_diff": 19.68
+        },
+        "bootstrap95": [
+          -21.9816,
+          -2.4183
+        ]
+      },
+      "holm_adjusted_p": {
+        "success": null,
+        "calorie": 6e-06,
+        "protein": 0.034772
+      }
+    }
+  },
+  "fig4": {
+    "A": {
+      "latency_s": {
+        "median_cumulative": 6.35,
+        "median_incremental": 6.351
+      },
+      "tokens": {
+        "median": 3803.5,
+        "mean": 3730
+      }
+    },
+    "B": {
+      "latency_s": {
+        "median_cumulative": 6.36,
+        "median_incremental": 0.013
+      },
+      "tokens": {
+        "median": 3803.5,
+        "mean": 3730
+      }
+    },
+    "C": {
+      "latency_s": {
+        "median_cumulative": 12.64,
+        "median_incremental": 6.387
+      },
+      "tokens": {
+        "median": 7917.0,
+        "mean": 9969
+      }
+    },
+    "A_self": {
+      "latency_s": {
+        "median_cumulative": 8.56,
+        "median_incremental": 8.56
+      },
+      "tokens": {
+        "median": 3903.0,
+        "mean": 3936
+      }
+    }
+  },
+  "fig5": {
+    "before_B": {
+      "F-VARIETY": 52,
+      "F-PREP": 38,
+      "F-CAL": 11,
+      "F-PROT": 8,
+      "F-RESTRICTION": 1,
+      "F-EQUIPMENT": 3
+    },
+    "after_C": {
+      "F-PREP": 5,
+      "F-CAL": 3,
+      "F-PROT": 3,
+      "F-VARIETY": 2,
+      "E-LLM-QUOTA": 1
+    }
+  },
+  "fig6": {
+    "A": {
+      "INFEASIBLE_DELIVERED": 9
+    },
+    "B": {
+      "INFEASIBLE_DELIVERED": 9
+    },
+    "C": {
+      "SAFE_FAILURE": 9
+    },
+    "A_self": {
+      "INFEASIBLE_DELIVERED": 9
+    }
+  },
+  "source": "evaluation/results/live/merged_20261128T231011Z_main-study"
+}

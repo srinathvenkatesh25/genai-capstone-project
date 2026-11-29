@@ -1,0 +1,463 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 32.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 240.0,
+       "preparation": "cold"
+      }
+     ],
+     "steps": [
+      "Measure oats and milk into a bowl.",
+      "Microwave for 2 minutes.",
+      "Stir in peanut_butter until creamy."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick high protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 118.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Slice banana on top."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast with White Rice and Spinach",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 14.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a pot with water on the stove.",
+      "Heat olive_oil in a pan on the stove.",
+      "Season and cook chicken_breast until done.",
+      "Throw in spinach until wilted, then serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic chicken and rice lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Whole Wheat Bread with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 32.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Spread peanut_butter evenly over whole_wheat_bread slices."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Easy afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Ground Chicken and Potato Skillet",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "potato",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 14.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Heat olive_oil in a pan on the stove.",
+      "Add diced potato and onion, cooking until soft.",
+      "Add ground_chicken and brown thoroughly."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Savory high protein dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 32.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 240.0,
+       "preparation": "cold"
+      }
+     ],
+     "steps": [
+      "Measure oats and milk into a bowl.",
+      "Microwave for 2 minutes.",
+      "Stir in peanut_butter until creamy."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated breakfast for ease."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 118.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Slice banana on top."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast with White Rice and Spinach",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 14.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a pot on the stove.",
+      "Heat olive_oil in a pan on the stove.",
+      "Cook chicken_breast thoroughly.",
+      "Add spinach until wilted and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Leftover meal plan style."
+    },
+    {
+     "slot": "evening",
+     "title": "Whole Wheat Bread with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 32.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Spread peanut_butter on bread."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Ground Chicken and Potato Skillet",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "potato",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 14.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Heat olive_oil in pan.",
+      "Cook diced potato and onion until tender.",
+      "Add ground_chicken and brown."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated dinner for convenience."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 32.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 240.0,
+       "preparation": "cold"
+      }
+     ],
+     "steps": [
+      "Measure oats and milk into a bowl.",
+      "Microwave for 2 minutes.",
+      "Stir in peanut_butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Standard breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 118.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine yogurt and banana in a bowl."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Mid morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast with White Rice and Spinach",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 14.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a pot.",
+      "Saut\u00e9 chicken_breast and spinach in olive_oil in a pan.",
+      "Serve together."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Whole Wheat Bread with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 32.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Spread peanut_butter on bread."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Snack time."
+    },
+    {
+     "slot": "dinner",
+     "title": "Ground Chicken and Potato Skillet",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "potato",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 14.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Heat olive_oil in a pan.",
+      "Cook diced potatoes, onions, and ground_chicken until done."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Final dinner of the plan."
+    }
+   ]
+  }
+ ]
+}

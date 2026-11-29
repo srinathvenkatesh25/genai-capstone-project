@@ -1,0 +1,469 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a pot.",
+      "Cook on the stove for 5 minutes until soft.",
+      "Fry eggs separately in a pan with olive oil.",
+      "Serve eggs over the cooked oats."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple high-protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel the banana.",
+      "Eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Boil water and cook basmati rice on the stove.",
+      "Heat olive oil in a pan.",
+      "Cook diced chicken breast until browned and fully done.",
+      "Toss in spinach until wilted.",
+      "Serve chicken and spinach over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Enjoy."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein-rich afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Potato Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "potato",
+       "grams": 150.0,
+       "preparation": "peeled and cubed"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Microwave potato cubes for 5 minutes to soften.",
+      "Heat vegetable oil in a pan.",
+      "Saut\u00e9 onions until translucent.",
+      "Add paneer and cooked potato cubes.",
+      "Pan-fry until golden and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Savory dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a pot.",
+      "Cook on the stove for 5 minutes until soft.",
+      "Fry eggs separately in a pan with olive oil.",
+      "Serve eggs over the cooked oats."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel the banana.",
+      "Eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Boil water and cook basmati rice on the stove.",
+      "Heat olive oil in a pan.",
+      "Cook diced chicken breast until browned and fully done.",
+      "Toss in spinach until wilted.",
+      "Serve chicken and spinach over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Enjoy."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Potato Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "potato",
+       "grams": 150.0,
+       "preparation": "peeled and cubed"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Microwave potato cubes for 5 minutes to soften.",
+      "Heat vegetable oil in a pan.",
+      "Saut\u00e9 onions until translucent.",
+      "Add paneer and cooked potato cubes.",
+      "Pan-fry until golden and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Repeated dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a pot.",
+      "Cook on the stove for 5 minutes until soft.",
+      "Fry eggs separately in a pan with olive oil.",
+      "Serve eggs over the cooked oats."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel the banana.",
+      "Eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Boil water and cook basmati rice on the stove.",
+      "Heat olive oil in a pan.",
+      "Cook diced chicken breast until browned and fully done.",
+      "Toss in spinach until wilted.",
+      "Serve chicken and spinach over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Enjoy."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Potato Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "potato",
+       "grams": 150.0,
+       "preparation": "peeled and cubed"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Microwave potato cubes for 5 minutes to soften.",
+      "Heat vegetable oil in a pan.",
+      "Saut\u00e9 onions until translucent.",
+      "Add paneer and cooked potato cubes.",
+      "Pan-fry until golden and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Consistent dinner."
+    }
+   ]
+  }
+ ]
+}

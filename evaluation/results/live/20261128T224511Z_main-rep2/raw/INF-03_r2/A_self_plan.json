@@ -1,0 +1,305 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg and Spinach Omelette",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 250.0,
+       "preparation": "whisked"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add chopped spinach and saut\u00e9 for 1 minute.",
+      "Pour whisked eggs over the spinach.",
+      "Cook until set and fold into an omelette."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and protein-rich start."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 450.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white rice in a rice cooker with water.",
+      "Heat olive oil in a pan on the stove.",
+      "Add sliced chicken breast and cook until browned and fully done.",
+      "Serve chicken over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "High protein lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Stir-Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 300.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add paneer cubes and fry until golden brown.",
+      "Add spinach and cook until wilted.",
+      "Mix well and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and high protein dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Spinach",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 250.0,
+       "preparation": "whisked"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add chopped spinach and saut\u00e9 briefly.",
+      "Pour in whisked eggs and scramble until cooked."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 450.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white rice in a rice cooker with water.",
+      "Heat olive oil in a pan on the stove.",
+      "Add sliced chicken breast and cook through.",
+      "Combine and serve."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Repeated lunch for convenience."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Scramble",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 300.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add chopped spinach and cook until wilted.",
+      "Add crumbled paneer and toss until heated through."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple paneer dish."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Omelette with Spinach",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 250.0,
+       "preparation": "whisked"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 spinach until soft.",
+      "Pour whisked eggs over spinach and cook to desired firmness."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent healthy breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 450.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white rice in a rice cooker.",
+      "Cook sliced chicken breast in a pan on the stove with olive oil until done.",
+      "Serve together."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Reliable meal."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Saut\u00e9",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 300.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add paneer cubes and saut\u00e9 until lightly browned.",
+      "Stir in spinach and cook until wilted."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein dinner."
+    }
+   ]
+  }
+ ]
+}

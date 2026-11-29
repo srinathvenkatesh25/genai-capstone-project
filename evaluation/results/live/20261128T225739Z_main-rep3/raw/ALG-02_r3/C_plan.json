@@ -1,0 +1,485 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Jasmine Rice Porridge with Chicken",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 95.0,
+       "preparation": "minced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil 500ml water in a pot.",
+      "Add white rice and simmer until soft.",
+      "Heat vegetable_oil in a pan on the stove and cook minced chicken and onion.",
+      "Stir the cooked chicken into the rice porridge and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm and comforting Thai breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Thai Chicken Stir-Fry with Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 140.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a rice cooker with water.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Stir-fry chicken slices and onion until fully cooked.",
+      "Serve the stir-fry over the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Simple weeknight style Thai lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add eggs and cook for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Thai Style Fried Rice with Egg and Chicken",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 115.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "egg",
+       "grams": 50.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in the rice cooker and let it cool slightly.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Cook diced chicken and onion until browned.",
+      "Push ingredients to the side, pour in egg and scramble.",
+      "Add cooked rice to the pan and toss everything together."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Classic Thai fried rice."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Jasmine Rice Porridge with Chicken",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 95.0,
+       "preparation": "minced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil 500ml water in a pot.",
+      "Add white rice and simmer until soft.",
+      "Heat vegetable_oil in a pan on the stove and cook minced chicken and onion.",
+      "Stir the cooked chicken into the rice porridge and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Thai Chicken Stir-Fry with Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 140.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a rice cooker with water.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Stir-fry chicken slices and onion until fully cooked.",
+      "Serve the stir-fry over the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Repeated lunch for meal prep ease."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add eggs and cook for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Thai Style Fried Rice with Egg and Chicken",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 115.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "egg",
+       "grams": 50.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in the rice cooker and let it cool slightly.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Cook diced chicken and onion until browned.",
+      "Push ingredients to the side, pour in egg and scramble.",
+      "Add cooked rice to the pan and toss everything together."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Repeated dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs with Rice",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 95.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "white_rice",
+       "grams": 65.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in the rice cooker.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Scramble the eggs until just set.",
+      "Serve eggs over the warm rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Simple breakfast option."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 135.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop greek_yogurt_nonfat into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein-rich mid-morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Thai Chicken and Onion Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 125.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 115.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in the rice cooker.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Cook diced chicken and sliced onion until golden.",
+      "Serve mixture over the rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Easy lunch bowl."
+    },
+    {
+     "slot": "evening",
+     "title": "Microwave Scrambled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 95.0,
+       "preparation": "beaten"
+      }
+     ],
+     "steps": [
+      "Place beaten eggs in a microwave-safe bowl.",
+      "Microwave on high for 90 seconds, stirring halfway through."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Chicken Fried Rice",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 115.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 110.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "egg",
+       "grams": 50.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in the rice cooker.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Saute chicken and onion until cooked through.",
+      "Add beaten egg and scramble in the pan.",
+      "Toss in the cooked rice and mix well before serving."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Final hearty Thai dinner."
+    }
+   ]
+  }
+ ]
+}

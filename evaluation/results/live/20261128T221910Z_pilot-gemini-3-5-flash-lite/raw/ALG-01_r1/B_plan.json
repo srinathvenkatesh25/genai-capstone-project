@@ -1,0 +1,508 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg Bhurji with Whole Wheat Bread",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 135,
+       "preparation": "whole"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "finely chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add chopped onion and saut\u00e9 until translucent.",
+      "Add chopped tomato and cook until soft.",
+      "Crack eggs into the pan, scramble and cook until done.",
+      "Serve hot with whole wheat bread."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegetarian morning meal."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 115,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Peel the banana.",
+      "Dip banana slices into peanut butter or spread on top."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick energy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Basmati Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 70,
+       "preparation": "dry split"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 70,
+       "preparation": "dry raw"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "powder"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse moong dal and basmati rice together.",
+      "Add water, olive oil, onion, and cumin powder to a pot.",
+      "Place pot on the stove and simmer until rice and dal are tender.",
+      "Mix well and serve warm."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting khichdi style meal. Time raised to 20 min: moong dal needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs and Fruit",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 95,
+       "preparation": "whole"
+      },
+      {
+       "name": "banana",
+       "grams": 95,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot of water on the stove for 10 minutes.",
+      "Cool, peel, and eat with a banana."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Post workout snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken Breast and Potato Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 160,
+       "preparation": "cubed"
+      },
+      {
+       "name": "potato",
+       "grams": 145,
+       "preparation": "peeled and cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "chili_powder",
+       "grams": 3.0,
+       "preparation": "powder"
+      },
+      {
+       "name": "tomato",
+       "grams": 80,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add potato cubes and cook until partially tender.",
+      "Add cubed chicken breast and brown on all sides.",
+      "Add chopped tomato and chili powder, stir well.",
+      "Cover and cook until chicken and potatoes are fully done."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple high protein dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 95,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter until melted.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty plant-powered breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove for 10 minutes.",
+      "Cool, peel, and consume."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein top up."
+    },
+    {
+     "slot": "lunch",
+     "title": "Basmati Rice and Chicken",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 70,
+       "preparation": "dry raw"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 170,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil basmati rice in a pot with water on the stove until cooked.",
+      "In a separate pan, heat olive oil and saut\u00e9 onion and tomato.",
+      "Add cubed chicken and cook thoroughly.",
+      "Serve chicken over cooked basmati rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic protein and carb lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread.",
+      "Spread peanut butter evenly over the slices."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple evening bite."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal Soup with Potato",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 90,
+       "preparation": "dry split"
+      },
+      {
+       "name": "potato",
+       "grams": 115,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Rinse moong dal and place in a pot with water.",
+      "Add potato cubes, olive oil, and cumin powder.",
+      "Simmer on the stove until dal and potatoes are soft.",
+      "Mash slightly and serve warm."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and nourishing dinner. Time raised to 20 min: moong dal needs at least that long."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Whisk eggs and pour into the pan.",
+      "Scramble until set.",
+      "Serve over toasted whole wheat bread."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 115,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Basmati Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 170,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 70,
+       "preparation": "dry raw"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 60,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot on the stove.",
+      "In a pan, heat olive oil, saut\u00e9 onion and tomato.",
+      "Add chicken cubes and cook until done.",
+      "Combine chicken with rice in a bowl and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Satisfying midday meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 80,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast whole wheat bread.",
+      "Spread peanut butter and top with banana slices."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Energy boosting snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal and Potato Stew",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 85,
+       "preparation": "dry split"
+      },
+      {
+       "name": "potato",
+       "grams": 115,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Combine moong dal, potato cubes, water, olive oil, and cumin powder in a pot.",
+      "Simmer on the stove until soft and stew-like.",
+      "Serve warm."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy digestion dinner. Time raised to 20 min: moong dal needs at least that long."
+    }
+   ]
+  }
+ ]
+}

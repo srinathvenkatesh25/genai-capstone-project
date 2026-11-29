@@ -1,0 +1,499 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 150.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Whisk eggs in a bowl.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Scramble the eggs until just set.",
+      "4. Mix oats and milk in a bowl and microwave.",
+      "5. Combine and serve warm."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "High protein quick breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop yogurt into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Boil water and cook rice on the stove.",
+      "2. Heat oil in a pan on the stove.",
+      "3. Cook chicken until done.",
+      "4. Add spinach until wilted.",
+      "5. Serve chicken and spinach over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic balanced meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Toast bread.",
+      "2. Spread peanut butter evenly."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Fast energy booster."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Vegetable Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Melt ghee in a pan on the stove.",
+      "2. Saut\u00e9 onion and tomato until soft.",
+      "3. Add paneer cubes and cook until warm.",
+      "4. Serve hot."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 150.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Whisk eggs in a bowl.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Scramble the eggs until just set.",
+      "4. Mix oats and milk in a bowl and microwave.",
+      "5. Combine and serve warm."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "High protein quick breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop yogurt into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Boil water and cook rice on the stove.",
+      "2. Heat oil in a pan on the stove.",
+      "3. Cook chicken until done.",
+      "4. Add spinach until wilted.",
+      "5. Serve chicken and spinach over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic balanced meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Toast bread.",
+      "2. Spread peanut butter evenly."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Fast energy booster."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Vegetable Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Melt ghee in a pan on the stove.",
+      "2. Saut\u00e9 onion and tomato until soft.",
+      "3. Add paneer cubes and cook until warm.",
+      "4. Serve hot."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 150.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Whisk eggs in a bowl.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Scramble the eggs until just set.",
+      "4. Mix oats and milk in a bowl and microwave.",
+      "5. Combine and serve warm."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "High protein quick breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop yogurt into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Boil water and cook rice on the stove.",
+      "2. Heat oil in a pan on the stove.",
+      "3. Cook chicken until done.",
+      "4. Add spinach until wilted.",
+      "5. Serve chicken and spinach over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic balanced meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Toast bread.",
+      "2. Spread peanut butter evenly."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Fast energy booster."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Vegetable Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Melt ghee in a pan on the stove.",
+      "2. Saut\u00e9 onion and tomato until soft.",
+      "3. Add paneer cubes and cook until warm.",
+      "4. Serve hot."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegetarian dinner."
+    }
+   ]
+  }
+ ]
+}

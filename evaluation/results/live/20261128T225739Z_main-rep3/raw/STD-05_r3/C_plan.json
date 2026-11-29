@@ -1,0 +1,470 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 60.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 30.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Crack eggs into a bowl and whisk.",
+      "Pour eggs into the pan and scramble until set.",
+      "Toast the whole wheat bread.",
+      "Serve eggs with toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and simple breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 60.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 15.0,
+       "preparation": "creamy"
+      }
+     ],
+     "steps": [
+      "Peel the banana.",
+      "Dip or spread peanut butter on banana slices."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 90.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 35.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook white rice in a pot with water until tender.",
+      "Heat olive oil in a pan over medium-high heat.",
+      "Add diced chicken breast and cook until browned and cooked through.",
+      "Add spinach to the pan and wilt for one minute.",
+      "Combine rice, chicken, and spinach in a bowl."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Oats with Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 20.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 120.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Place rolled oats and milk in a microwave-safe bowl.",
+      "Microwave on high for 2 minutes.",
+      "Stir and let cool slightly before eating."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Light afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Sheet Pan Chicken and Potato",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 95.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "potato",
+       "grams": 95.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Preheat oven to 200 degrees Celsius.",
+      "Toss diced potato and chicken breast with olive oil.",
+      "Spread evenly on a sheet pan.",
+      "Bake in the oven for 25 minutes until potatoes are tender and chicken is done."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Easy cleanup dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 60.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 30.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Crack eggs into a bowl and whisk.",
+      "Pour eggs into the pan and scramble until set.",
+      "Toast the whole wheat bread.",
+      "Serve eggs with toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick breakfast staple."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 60.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 15.0,
+       "preparation": "creamy"
+      }
+     ],
+     "steps": [
+      "Peel the banana.",
+      "Spread peanut butter on banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 90.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 35.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook white rice in a pot with water until tender.",
+      "Heat olive oil in a pan over medium-high heat.",
+      "Add diced chicken breast and cook until browned and cooked through.",
+      "Add spinach to the pan and wilt for one minute.",
+      "Combine rice, chicken, and spinach in a bowl."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "evening",
+     "title": "Oats with Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 20.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 120.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Place rolled oats and milk in a microwave-safe bowl.",
+      "Microwave on high for 2 minutes.",
+      "Stir and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Sheet Pan Chicken and Potato",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 95.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "potato",
+       "grams": 95.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Preheat oven to 200 degrees Celsius.",
+      "Toss diced potato and chicken breast with olive oil.",
+      "Spread evenly on a sheet pan.",
+      "Bake in the oven for 25 minutes until done."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Consistent and easy."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal Power Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 45.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 155.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg_white",
+       "grams": 45.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Place rolled oats and milk in a microwave-safe bowl.",
+      "Microwave on high for 2 minutes.",
+      "Stir in egg whites immediately for protein.",
+      "Microwave for 1 more minute until set and thick.",
+      "Stir and serve warm."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "High protein oatmeal."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Treat",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 80.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop greek yogurt into a bowl.",
+      "Eat with a spoon."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Turkey and Rice Skillet",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 80.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 55.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot with water until tender.",
+      "Heat olive oil in a pan over medium heat.",
+      "Add ground chicken and cook until fully browned.",
+      "Add diced tomato and cook for 3 minutes.",
+      "Mix with cooked basmati rice and serve."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy skillet lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs and Spinach",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 95.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "spinach",
+       "grams": 40.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water and boil for 10 minutes.",
+      "Peel the boiled eggs.",
+      "Serve alongside fresh spinach."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Baked Chicken and Sweet Potato",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 60.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "potato",
+       "grams": 145.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Preheat oven to 200 degrees Celsius.",
+      "Toss diced potato and chicken thigh with olive oil.",
+      "Spread evenly on a baking sheet.",
+      "Bake in the oven for 25 minutes until fully cooked."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Savory dinner."
+    }
+   ]
+  }
+ ]
+}

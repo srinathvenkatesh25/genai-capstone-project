@@ -1,0 +1,168 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs with Tomato and Tortilla",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Add diced tomato and saut\u00e9 for 3 minutes until soft.",
+      "3. Pour in beaten eggs and stir continuously until soft scrambled.",
+      "4. Serve warm with whole wheat bread on the side."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and protein-rich breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Peel the banana and slice it onto a plate.",
+      "2. Spread peanut butter or dip slices directly."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Fast energy booster."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Cook white rice in a rice cooker with appropriate water.",
+      "2. Heat olive oil in a pan over medium-high heat.",
+      "3. Add chopped onion and cubed chicken breast.",
+      "4. Cook for 10 minutes until chicken is fully done and browned.",
+      "5. Serve the cooked chicken and onion over the warm white rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple one-pan lunch with rice cooker staple."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt with Honey",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek yogurt into a bowl.",
+      "2. Mix well and enjoy."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Turkey Chili",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 250.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "chili_powder",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 200.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Heat olive_oil in a pot over medium heat.",
+      "2. Add chopped onion and ground_chicken, cooking until meat is browned.",
+      "3. Stir in chopped tomato and chili_powder.",
+      "4. Simmer for 15 minutes until thickened and hot."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner with lean protein."
+    }
+   ]
+  }
+ ]
+}

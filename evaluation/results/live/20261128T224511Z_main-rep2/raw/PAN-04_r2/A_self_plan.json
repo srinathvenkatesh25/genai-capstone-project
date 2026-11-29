@@ -1,0 +1,358 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Place rolled oats and milk in a microwave-safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir in peanut butter.",
+      "Crack eggs into a separate microwave-safe mug and microwave for 90 seconds.",
+      "Mix cooked eggs into the oatmeal bowl."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "High protein quick breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Place basmati rice and double water in a microwave-safe bowl and microwave for 10 minutes until done.",
+      "Toss diced chicken breast with olive oil in a separate microwave-safe dish.",
+      "Microwave chicken for 4 minutes until fully cooked.",
+      "Add spinach to the hot chicken and stir until wilted.",
+      "Serve chicken and spinach over the cooked rice."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple and fast lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Sheet Pan Meal",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 180.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "cooked"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 20.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Preheat oven to 220C.",
+      "Place paneer cubes and chopped tomatoes on a baking sheet.",
+      "Drizzle with melted ghee.",
+      "Bake in the oven for 8 minutes until paneer is golden.",
+      "Mix with pre-cooked rice and serve."
+     ],
+     "prep_minutes": 6,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Oven baked dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Banana Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a microwave-safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana and peanut butter.",
+      "Stir well before eating."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick energy breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Spinach Plate",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 260.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 120.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice with water in the microwave for 10 minutes.",
+      "Coat sliced chicken breast with olive oil in a microwave-safe container.",
+      "Microwave chicken for 4 minutes until cooked through.",
+      "Toss in spinach until wilted.",
+      "Serve together."
+     ],
+     "prep_minutes": 7,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Balanced midday meal."
+    },
+    {
+     "slot": "dinner",
+     "title": "Baked Paneer and Tomato Tray",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 190.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "cooked"
+      },
+      {
+       "name": "tomato",
+       "grams": 160.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 20.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Preheat oven to 220C.",
+      "Arrange paneer and tomatoes on a baking sheet.",
+      "Drizzle with ghee.",
+      "Bake in oven for 8 minutes.",
+      "Combine with cooked rice."
+     ],
+     "prep_minutes": 6,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Simple baked dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg and Oat Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 85.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 220.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Mix oats and milk in a microwave-safe bowl and heat for 3 minutes.",
+      "Microwave eggs in a separate mug for 90 seconds.",
+      "Stir peanut butter into the hot oats.",
+      "Top with cooked eggs."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Protein packed start."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook rice in the microwave with water for 10 minutes.",
+      "Cook diced chicken with olive oil in the microwave for 4 minutes.",
+      "Add spinach to wilt.",
+      "Serve hot."
+     ],
+     "prep_minutes": 7,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Easy lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Oven Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 185.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "cooked"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 20.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Preheat oven to 220C.",
+      "Place paneer and tomatoes on a baking tray.",
+      "Coat with ghee.",
+      "Bake for 8 minutes.",
+      "Serve over cooked rice."
+     ],
+     "prep_minutes": 6,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Warm baked dinner."
+    }
+   ]
+  }
+ ]
+}

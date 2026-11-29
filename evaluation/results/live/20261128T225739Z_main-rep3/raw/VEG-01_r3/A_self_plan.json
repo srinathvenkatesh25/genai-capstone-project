@@ -1,0 +1,510 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Bhurji with Whole Wheat Bread",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Add chopped onion and saut\u00e9 until translucent.",
+      "Add chopped tomato and cook until soft.",
+      "Add crumbled paneer, salt, and spices, mixing well.",
+      "Cook for 5 minutes and serve with whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegetarian breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop greek yogurt into a bowl.",
+      "Top with sliced banana and mix."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Basmati Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Combine moong dal, basmati rice, water, salt, and turmeric in a pot.",
+      "Place pot on the stove and bring to a boil.",
+      "Cover, reduce heat, and simmer until cooked and tender.",
+      "In a separate small pan, heat ghee and fry onion and tomato.",
+      "Pour the tempering into the cooked dal and rice mixture."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting one-pot khichdi."
+    },
+    {
+     "slot": "evening",
+     "title": "Spiced Milk",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Pour milk into a pot.",
+      "Warm on the stove until hot."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple evening beverage."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Curry with Rice",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 80.0,
+       "preparation": "soaked"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 60.0,
+       "preparation": "pureed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil soaked chickpeas in a pot until tender.",
+      "Heat olive_oil in a pan, saut\u00e9 onion until golden.",
+      "Add tomato puree, cumin_powder, and coriander_powder, cooking until oil separates.",
+      "Add cooked chickpeas and simmer for 10 minutes.",
+      "Cook basmati rice in a separate pot and serve alongside the curry."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty plant-based dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Milk and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "none"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a pot on the stove.",
+      "Bring to a gentle boil, then simmer for 5 minutes stirring occasionally.",
+      "Transfer to a bowl and top with sliced banana."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and wholesome breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Curd with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "curd",
+       "grams": 150.0,
+       "preparation": "none"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Place curd in a bowl.",
+      "Stir in peanut butter until smooth."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Masoor Dal with Atta Roti",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 90.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 80.0,
+       "preparation": "kneaded"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal with water, salt, and turmeric in a pot until soft.",
+      "In a small pan, heat ghee, saut\u00e9 onion and tomato, then add to the dal.",
+      "Roll the kneaded atta_whole_wheat into flatbreads and cook on a hot pan.",
+      "Serve dal with hot rotis."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic Indian lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Warm Milk",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Warm milk in a pot on the stove.",
+      "Pour into a mug and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple evening drink."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Stir-Fry with Rice",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 120.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 70.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 40.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot with water on the stove.",
+      "Heat olive_oil in a pan, saut\u00e9 onion until soft.",
+      "Add paneer cubes and cook until lightly browned.",
+      "Add spinach and cook until wilted and mixed well.",
+      "Serve paneer spinach mixture with the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Iron and protein rich dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Paratha",
+     "ingredients": [
+      {
+       "name": "atta_whole_wheat",
+       "grams": 80.0,
+       "preparation": "kneaded"
+      },
+      {
+       "name": "paneer",
+       "grams": 100.0,
+       "preparation": "grated"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Mix grated paneer with salt and spices.",
+      "Stuff the mixture inside flattened atta_whole_wheat dough balls.",
+      "Roll out gently into a flatbread.",
+      "Cook on a hot pan using ghee until golden spots appear on both sides."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Stuffed flatbread breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Place greek yogurt in a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Light and creamy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 70.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil toor_dal with water and turmeric in a pot until soft.",
+      "Cook basmati_rice in a separate pot with water.",
+      "Heat ghee in a small pan, saut\u00e9 onion and tomato, then mix into the cooked dal.",
+      "Serve hot dal over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Traditional dal chawal."
+    },
+    {
+     "slot": "evening",
+     "title": "Warm Milk",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat milk in a pot on the stove until warm.",
+      "Pour into a cup and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Soothing drink."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea and Spinach Curry with Roti",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 80.0,
+       "preparation": "soaked"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 60.0,
+       "preparation": "kneaded"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil soaked chickpeas in a pot until tender.",
+      "Heat olive_oil in a pan, add tomato and cook down.",
+      "Add boiled chickpeas and chopped spinach, simmering until spinach is wilted.",
+      "Roll atta_whole_wheat into rotis and cook on a hot pan.",
+      "Serve curry with hot rotis."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious dinner with greens."
+    }
+   ]
+  }
+ ]
+}

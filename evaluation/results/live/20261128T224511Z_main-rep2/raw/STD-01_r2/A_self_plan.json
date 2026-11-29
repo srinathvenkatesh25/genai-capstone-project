@@ -1,0 +1,417 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "butter",
+       "grams": 10.0,
+       "preparation": "unsalted"
+      }
+     ],
+     "steps": [
+      "Melt butter in a pan on the stove over medium heat.",
+      "Crack eggs into the pan and stir gently until scrambled and cooked through.",
+      "Toast the whole wheat bread.",
+      "Serve scrambled eggs with toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple and high protein start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 32.0,
+       "preparation": "creamy"
+      }
+     ],
+     "steps": [
+      "Peel the banana.",
+      "Dip banana slices into peanut butter or spread on top."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and White Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove and cook white rice until tender.",
+      "Heat olive oil in a pan on the stove over medium-high heat.",
+      "Add chicken breast cubes to the pan and cook thoroughly until browned and done.",
+      "Serve cooked chicken over the white rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic high protein meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop greek yogurt into a bowl.",
+      "Eat with a spoon."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein rich afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Ground Chicken and Potato Skillet",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "potato",
+       "grams": 250.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove over medium heat.",
+      "Add diced potatoes and cook until soft and slightly browned.",
+      "Add ground chicken to the pan, breaking it apart with a spatula.",
+      "Cook until chicken is fully browned and cooked through."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Savory dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 32.0,
+       "preparation": "creamy"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot on the stove.",
+      "Bring to a simmer and cook for 5 minutes until thickened.",
+      "Stir in peanut butter until melted and well combined."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm filling breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Thigh and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white rice in boiling water on the stove.",
+      "Heat olive oil in a pan on the stove over medium heat.",
+      "Add chicken thigh cubes and cook until fully cooked through.",
+      "Serve chicken over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Tasty lunch option."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Portion greek yogurt into a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Egg and Potato Hash",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "potato",
+       "grams": 300.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "butter",
+       "grams": 15.0,
+       "preparation": "unsalted"
+      }
+     ],
+     "steps": [
+      "Melt butter in a pan on the stove over medium heat.",
+      "Add diced potatoes and fry until tender and crispy.",
+      "Push potatoes to one side and crack eggs into the other side.",
+      "Scramble the eggs and mix with the potatoes."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comfort dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "butter",
+       "grams": 10.0,
+       "preparation": "unsalted"
+      }
+     ],
+     "steps": [
+      "Melt butter in a pan on the stove.",
+      "Scramble eggs until set.",
+      "Toast bread and serve together."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat favorite."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 32.0,
+       "preparation": "creamy"
+      }
+     ],
+     "steps": [
+      "Pair banana with peanut butter."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Ground Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white rice on the stove.",
+      "Heat olive oil in a pan and cook ground chicken until browned.",
+      "Combine cooked chicken and rice in a bowl."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple bowl meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Serve greek yogurt in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Afternoon protein."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken Breast and Potatoes",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "potato",
+       "grams": 250.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Cook diced potatoes until soft.",
+      "Add chicken breast cubes and cook until done."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Solid dinner."
+    }
+   ]
+  }
+ ]
+}

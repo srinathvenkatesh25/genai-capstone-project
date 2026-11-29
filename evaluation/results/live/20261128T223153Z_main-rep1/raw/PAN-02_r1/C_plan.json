@@ -1,0 +1,430 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 240.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 105.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Put rolled oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and easy warm breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Eat directly."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 90.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 115.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Place rice and water in a microwave bowl and cook for 10 minutes.",
+      "Toss diced chicken with olive oil in a separate bowl.",
+      "Microwave chicken for 4 minutes until cooked.",
+      "Mix with rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple one-bowl meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread.",
+      "Spread peanut butter evenly."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Energy boosting snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Egg Bhurji",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 140.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine beaten eggs, chopped tomato, and ghee in a microwave safe bowl.",
+      "Microwave for 2 minutes, stir well, and microwave for another 2 minutes.",
+      "Serve hot with whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick egg scramble in the microwave."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 240.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 105.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Put rolled oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and easy warm breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Eat directly."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 90.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 115.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Place rice and water in a microwave bowl and cook for 10 minutes.",
+      "Toss diced chicken with olive oil in a separate bowl.",
+      "Microwave chicken for 4 minutes until cooked.",
+      "Mix with rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple one-bowl meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread.",
+      "Spread peanut butter evenly."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Energy boosting snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Egg Bhurji",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 140.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine beaten eggs, chopped tomato, and ghee in a microwave safe bowl.",
+      "Microwave for 2 minutes, stir well, and microwave for another 2 minutes.",
+      "Serve hot with whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick egg scramble in the microwave."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Microwave Scrambled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 210.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 30.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "butter",
+       "grams": 10.0,
+       "preparation": "solid"
+      }
+     ],
+     "steps": [
+      "Whisk eggs, milk, and butter in a microwave-safe bowl.",
+      "Microwave on high for 1 minute, stir, and microwave for another 1 minute."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast breakfast option."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Plain Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "plain_yogurt",
+       "grams": 190.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Put plain yogurt into a bowl.",
+      "Enjoy immediately."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Refreshing snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Fish and Rice",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 85.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Cook white rice with water in a microwave bowl for 10 minutes.",
+      "Stir in olive oil and spinach until wilted."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple microwave lunch bowl. Time raised to 15 min: white rice needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Banana Peanut Butter Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 95.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Slice banana into a bowl.",
+      "Dip or drizzle with peanut butter."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Paneer Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 190.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      }
+     ],
+     "steps": [
+      "Combine cubed paneer, chopped tomato, and ghee in a microwave safe bowl.",
+      "Microwave for 4 minutes until tomatoes soften and paneer is warm."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Easy paneer meal."
+    }
+   ]
+  }
+ ]
+}

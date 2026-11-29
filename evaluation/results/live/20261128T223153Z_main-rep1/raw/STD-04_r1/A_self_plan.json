@@ -1,0 +1,172 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs with Tomato and Tortilla",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Add diced tomato and saut\u00e9 for 3 minutes.",
+      "3. Pour in beaten eggs and stir gently until scrambled.",
+      "4. Serve alongside whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple Mexican-inspired breakfast scramble."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek yogurt into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": ""
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Cook white rice using the stove or rice cooker.",
+      "2. Heat olive oil in a pan over medium-high heat.",
+      "3. Add diced onion and chicken breast.",
+      "4. Cook for 10 minutes until chicken is done.",
+      "5. Serve chicken and onion over the cooked white rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Quick one-pan Mexican style chicken rice."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Snack",
+     "ingredients": [
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": ""
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 40.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Spread peanut butter onto whole wheat bread."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Fast energy boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Chicken and Black Beans Skillet",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      },
+      {
+       "name": "tomato",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "chili_powder",
+       "grams": 5.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a skillet over medium heat.",
+      "2. Add onion and chicken, cooking for 8 minutes.",
+      "3. Stir in diced tomato and chili powder.",
+      "4. Simmer for 10 minutes until thick."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm and savory Mexican-spiced dinner."
+    }
+   ]
+  }
+ ]
+}

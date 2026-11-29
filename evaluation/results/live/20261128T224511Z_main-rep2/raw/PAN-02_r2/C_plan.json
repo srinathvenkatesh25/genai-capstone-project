@@ -1,0 +1,401 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 260.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Place rolled oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and easy warm breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 160.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Transfer greek yogurt to a bowl and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Quick Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 105.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Rinse rice in a microwave safe bowl and add water and salt.",
+      "Microwave on high for 10 minutes.",
+      "Stir in ghee before serving."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast microwave meal. Time raised to 15 min: basmati rice needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Spread peanut butter evenly over toast."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Chicken and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 175.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Place diced chicken, olive oil, and spices in a microwave safe bowl.",
+      "Microwave for 4 minutes until chicken is cooked through.",
+      "Serve alongside cooked basmati rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 260.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Place rolled oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 160.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Transfer greek yogurt to a bowl and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Quick Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 105.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Rinse rice in a microwave safe bowl and add water and salt.",
+      "Microwave on high for 10 minutes.",
+      "Stir in ghee before serving."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast microwave meal. Time raised to 15 min: basmati rice needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Spread peanut butter evenly over toast."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Chicken and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 175.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Place diced chicken, olive oil, and spices in a microwave safe bowl.",
+      "Microwave for 4 minutes until chicken is cooked through.",
+      "Serve alongside cooked basmati rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Egg Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 135.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "butter",
+       "grams": 5.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Crack eggs into a microwave safe mug and whisk.",
+      "Microwave for 1 minute and stir.",
+      "Serve over toasted whole wheat bread."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick egg breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Plain Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "plain_yogurt",
+       "grams": 190.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick dairy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Potato Bowl",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 265.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Place cubed potatoes and olive oil in a microwave safe bowl.",
+      "Cover and microwave on high for 8 minutes until tender."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple potato dish. Time raised to 15 min: potato needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Banana Peanut Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 115.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Slice banana and dip into peanut butter."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Energy snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Chicken Thigh",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 225.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 115.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "canola_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Place chicken, oil, and spices in a microwave safe bowl.",
+      "Microwave for 5 minutes until fully cooked.",
+      "Serve with separately microwaved rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Chicken dinner. Time raised to 15 min: chicken thigh boneless skinless needs at least that long."
+    }
+   ]
+  }
+ ]
+}

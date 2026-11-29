@@ -1,0 +1,467 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Bring to a simmer on the stove for 5 minutes.",
+      "Stir in peanut butter.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and easy energy-packed breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and White Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "broccoli",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook white rice with water in a pot.",
+      "Heat olive oil in a pan on the stove.",
+      "Season and cook chicken breast until fully done.",
+      "Steam broccoli in the microwave for 3 minutes.",
+      "Combine rice, chicken, and broccoli."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Hard Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water and boil for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Turkey and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "canola_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook white rice in a pot.",
+      "Heat canola oil in a pan on the stove.",
+      "Cook ground chicken until browned.",
+      "Stir in spinach until wilted.",
+      "Serve chicken over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm and filling dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Simmer for 5 minutes.",
+      "Stir in peanut butter and top with banana."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Enjoy yogurt from the bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Thigh and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "broccoli",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook rice in a pot.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook chicken thigh until internal temperature is safe.",
+      "Microwave broccoli for 3 minutes.",
+      "Plate and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "Slight variation using thighs."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot, add eggs, cook for 10 minutes.",
+      "Cool and peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy protein."
+    },
+    {
+     "slot": "dinner",
+     "title": "Ground Chicken and Rice",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "canola_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook white rice in a pot.",
+      "Heat canola oil in a pan on the stove.",
+      "Brown ground chicken.",
+      "Add spinach until wilted.",
+      "Serve hot."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Healthy dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook oats in milk on stove.",
+      "Mix in peanut butter and top with banana."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Eat yogurt from bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "broccoli",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook rice in a pot.",
+      "Pan-fry chicken in olive oil on the stove.",
+      "Microwave broccoli.",
+      "Combine and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "Nutritious lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs for 10 minutes in a pot.",
+      "Cool and peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Ground Chicken and Rice",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "canola_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook rice in a pot.",
+      "Cook ground chicken in canola oil on the stove.",
+      "Toss in spinach until wilted.",
+      "Serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty dinner."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Microwave Oatmeal",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 30.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 460.0,
+       "preparation": ""
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 15.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Combine oats and milk in a microwave-safe bowl.",
+      "2. Microwave on high for 3 minutes.",
+      "3. Stir in peanut butter and top with sliced banana."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "High protein quick breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Bread and Cheese Meal",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "paneer",
+       "grams": 130.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Layer crumbled paneer on whole wheat bread slices.",
+      "2. Drizzle with olive oil.",
+      "3. Microwave for 2 minutes until warm."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast microwave lunch complying with the 10 minute limit."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Paneer Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 210.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 365.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Heat ghee in a pan and saut\u00e9 chopped onion and tomato until soft.",
+      "2. Add paneer cubes and cook for 5 minutes.",
+      "3. Serve warm."
+     ],
+     "prep_minutes": 6,
+     "equipment_used": [],
+     "notes": "High protein vegetarian dinner with reduced paneer."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg and Bread Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 145.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Heat ghee in a pan.",
+      "2. Dip bread in beaten eggs and toast on both sides until golden."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Fast protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Bread Meal",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 135.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": ""
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 205.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Spread peanut butter on whole wheat bread slices.",
+      "2. Serve with a glass of milk."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Easy lunch meal under 10 minutes."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 220.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 145.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan.",
+      "2. Add paneer and spinach and saut\u00e9 for 5 minutes until spinach wilts."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Light dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Banana Peanut Butter Oats",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 620.0,
+       "preparation": ""
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Combine oats and milk in a bowl and microwave for 3 minutes.",
+      "2. Top with peanut butter and banana."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Quick Bread Meal",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": ""
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Spread peanut butter on whole wheat bread.",
+      "2. Enjoy with milk."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Repeated lunch under 10 minutes limit."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Egg Bhurji",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 500.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "onion",
+       "grams": 45.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 190.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Heat ghee in a pan and saut\u00e9 onion and tomato.",
+      "2. Pour in beaten eggs and scramble until set."
+     ],
+     "prep_minutes": 6,
+     "equipment_used": [],
+     "notes": "Quick egg dinner with balanced quantity."
+    }
+   ]
+  }
+ ]
+}

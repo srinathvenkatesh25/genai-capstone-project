@@ -1,0 +1,74 @@
+[
+ {
+  "at": "2026-11-28T22:44:41.798+00:00",
+  "t_s": 0.003,
+  "type": "run.progress",
+  "run_id": "run_c6a55324fa0f",
+  "node": "intake",
+  "message": "Heads up: Main protein 'shrimp' conflicts with your allergy 'shellfish', so it was ignored. Meals will use other proteins."
+ },
+ {
+  "at": "2026-11-28T22:44:41.799+00:00",
+  "t_s": 0.003,
+  "type": "run.progress",
+  "run_id": "run_c6a55324fa0f",
+  "node": "plan",
+  "message": "Planning 3 days\u2026"
+ },
+ {
+  "at": "2026-11-28T22:44:41.808+00:00",
+  "t_s": 0.012,
+  "type": "run.progress",
+  "run_id": "run_c6a55324fa0f",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:44:41.810+00:00",
+  "t_s": 0.014,
+  "type": "run.progress",
+  "run_id": "run_c6a55324fa0f",
+  "node": "validate",
+  "message": "Plan passed every check"
+ },
+ {
+  "at": "2026-11-28T22:44:41.814+00:00",
+  "t_s": 0.019,
+  "type": "run.progress",
+  "run_id": "run_c6a55324fa0f",
+  "node": "consolidate",
+  "message": "Grocery list ready: 18 items"
+ },
+ {
+  "at": "2026-11-28T22:44:41.814+00:00",
+  "t_s": 0.019,
+  "type": "plan.ready",
+  "run_id": "run_c6a55324fa0f",
+  "per_day": {
+   "Monday": {
+    "calories": 2186.5,
+    "protein_g": 119.7,
+    "carbs_g": 210.1,
+    "fat_g": 100.6,
+    "calories_delta": -13.5,
+    "protein_g_delta": -0.3
+   },
+   "Tuesday": {
+    "calories": 2209.3,
+    "protein_g": 120.1,
+    "carbs_g": 320.5,
+    "fat_g": 51.0,
+    "calories_delta": 9.3,
+    "protein_g_delta": 0.1
+   },
+   "Wednesday": {
+    "calories": 2182.8,
+    "protein_g": 119.8,
+    "carbs_g": 236.2,
+    "fat_g": 86.9,
+    "calories_delta": -17.2,
+    "protein_g_delta": -0.2
+   }
+  }
+ }
+]

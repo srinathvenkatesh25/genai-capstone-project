@@ -1,0 +1,7 @@
+{
+  "_instructions": "USD per 1M tokens for each model id exactly as it appears in llm_calls.model (e.g. 'gemini-3.8-flash'). Fill from the provider's official pricing page and record the page URL and the date you read it. Models missing here are reported as cost status 'pricing_unavailable' (null), never as $0. Free-tier usage still has a list price; report both the list-price estimate and the fact that the run used a free tier.",
+  "_example_entry_format": {
+    "model-id": {"input_per_mtok_usd": "number", "output_per_mtok_usd": "number", "source": "https://... (read YYYY-MM-DD)"}
+  },
+  "models": {}
+}

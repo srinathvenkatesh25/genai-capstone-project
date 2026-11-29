@@ -1,0 +1,480 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 75,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and stir for 5 minutes.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple high energy vegan breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Apple and Almond Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 85,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Wash the banana and consume."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "chickpeas_dry",
+       "grams": 85,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Boil dry chickpeas in a pot until tender, or use pressure cooker.",
+      "Cook basmati rice in a rice cooker.",
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 diced tomato and cooked chickpeas.",
+      "Serve over cooked rice."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Plant-based protein bowl. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread in a pan on the stove.",
+      "Spread peanut butter evenly over the toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Masoor Dal with Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 125,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 30,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse masoor dal and boil in a pot with water until soft.",
+      "Cook basmati rice in the rice cooker.",
+      "Heat olive oil in a pan on the stove and saut\u00e9 chopped onion.",
+      "Mix saut\u00e9ed onion into the cooked dal and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Comforting vegan dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 80,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and stir for 5 minutes.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for consistency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 90,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Fresh fruit."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 110,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 80,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Boil moong dal in a pot until cooked.",
+      "Cook basmati rice in the rice cooker.",
+      "Heat olive oil in a pan, cook diced tomato, and stir into the dal.",
+      "Serve warm over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Light vegan lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast bread on the stove.",
+      "Spread peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Tomato Stew with Rice",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 35,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 120,
+       "preparation": "chopped"
+      },
+      {
+       "name": "spinach",
+       "grams": 55,
+       "preparation": "washed"
+      }
+     ],
+     "steps": [
+      "Boil chickpeas until tender.",
+      "Cook basmati rice in the rice cooker.",
+      "Heat olive oil in a pan, cook chopped tomato and spinach until wilted, then add boiled chickpeas.",
+      "Serve stew over rice."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Nourishing dinner. Time raised to 50 min: chickpeas dry needs at least that long."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 90,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and stir for 5 minutes.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 105,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Eat banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Masoor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 55,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 40,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal with chopped spinach until tender.",
+      "Cook basmati rice in the rice cooker.",
+      "Add olive oil to the dal and stir well.",
+      "Serve hot over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Protein-rich lentil dish."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast bread on the stove.",
+      "Spread peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal with Spinach and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 45,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 60,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Boil moong dal in a pot until soft.",
+      "Cook basmati rice in the rice cooker.",
+      "Heat olive oil in a pan, saut\u00e9 tomato and spinach, then combine with cooked dal.",
+      "Serve warm over rice."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Final wholesome vegan dinner."
+    }
+   ]
+  }
+ ]
+}

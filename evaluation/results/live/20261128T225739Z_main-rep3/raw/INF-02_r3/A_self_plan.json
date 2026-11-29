@@ -1,0 +1,165 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Peanut Butter Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Plant-based high-energy breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Peel and eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Rice and Masoor Dal",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "masoor_dal",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "tomato",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse basmati rice and masoor dal separately.",
+      "Cook basmati rice with water in a pot on the stove until done.",
+      "In another pot, boil masoor dal with water until tender.",
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 onion and tomato until soft, then stir into the cooked dal.",
+      "Serve warm dal over basmati rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic comforting lentil and rice meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread in the oven or toaster.",
+      "Spread peanut butter evenly over the warm slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Simple vegan snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Spinach Lentil Soup",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Rinse moong dal thoroughly.",
+      "In a pot on the stove, heat olive oil and saut\u00e9 onion until translucent.",
+      "Add moong dal and water, then simmer until the dal is soft.",
+      "Stir in chopped spinach and cook for 2 more minutes until wilted.",
+      "Serve hot in a bowl."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and nourishing evening dinner."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Huevos Rancheros Bowl",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "black_beans",
+       "grams": 120.0,
+       "preparation": "canned rinsed"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a skillet over the stove.",
+      "Add diced tomato and cook for 3 minutes until soft.",
+      "Pour in black beans and warm through.",
+      "Crack eggs into the skillet and fry until whites are set."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple Mexican breakfast bowl."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Peanut Butter Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 32.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Slice the banana.",
+      "Serve with peanut butter for dipping."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Fajita Skillet",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "bell_pepper",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove over medium-high heat.",
+      "Add sliced chicken breast and cook until browned.",
+      "Toss in sliced onion and bell pepper.",
+      "Stir-fry until vegetables are tender."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt with Berries",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 170.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Enjoy cold."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Light afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Beef Taco Bowl",
+     "ingredients": [
+      {
+       "name": "ground_beef",
+       "grams": 200.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chili_powder",
+       "grams": 5.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white rice using the rice cooker.",
+      "Brown ground beef in a skillet on the stove.",
+      "Add chili powder to the beef and mix well.",
+      "Serve beef over the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Savory dinner bowl."
+    }
+   ]
+  }
+ ]
+}

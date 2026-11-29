@@ -1,0 +1,506 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Tofu Scramble Toast",
+     "ingredients": [
+      {
+       "name": "tofu_firm",
+       "grams": 200.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 40.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Add diced onion and cook until translucent.",
+      "Add crumbled tofu and spinach, stirring frequently.",
+      "Cook for 5 minutes until heated through and serve over toasted whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein plant-based breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Peanuts and Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanuts",
+       "grams": 40.0,
+       "preparation": "roasted"
+      }
+     ],
+     "steps": [
+      "Peel the banana.",
+      "Enjoy alongside a handful of peanuts."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Spinach Rice Bowl",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal and basmati rice together in a pot with water until tender.",
+      "Heat olive oil in a pan, saut\u00e9 diced tomato and chopped spinach.",
+      "Mix the cooked dal and rice into the vegetable mixture.",
+      "Season to taste and serve warm."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Complete protein combination."
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 70.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Toss boiled chickpeas with olive oil and cumin powder.",
+      "Spread on a tray and bake in the oven until crispy."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Crunchy afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Tofu Vegetable Stir Fry",
+     "ingredients": [
+      {
+       "name": "tofu_firm",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "brown_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook brown_rice in a pot with water until done.",
+      "Heat olive oil in a pan and pan-fry the tofu cubes until golden.",
+      "Add sliced onion and spinach, saut\u00e9ing until tender.",
+      "Serve the stir-fry over brown rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanuts",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanuts",
+       "grams": 30.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot and add rolled oats, cooking for 5 minutes.",
+      "Top with chopped peanuts and sliced banana."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm fiber-rich breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat a ripe banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Boil moong dal and basmati rice together in a pot until soft.",
+      "Heat olive_oil in a pan, saut\u00e9 diced tomato, and stir into the dal and rice mixture."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Peanuts",
+     "ingredients": [
+      {
+       "name": "peanuts",
+       "grams": 40.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Roast peanuts in a dry pan over medium heat until fragrant."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Spinach Stew",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 90.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "spinach",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "brown_rice",
+       "grams": 90.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "Cook brown_rice in a pot.",
+      "Heat olive_oil in a pan, saut\u00e9 diced tomato and chopped spinach.",
+      "Add boiled chickpeas and simmer to form a thick stew.",
+      "Serve hot over brown rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Tofu Scramble",
+     "ingredients": [
+      {
+       "name": "tofu_firm",
+       "grams": 200.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat olive_oil in a pan and saut\u00e9 diced onion.",
+      "Add crumbled tofu and cook for 5 minutes.",
+      "Serve with toasted whole_wheat_bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Savory start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Peanuts and Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanuts",
+       "grams": 30.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Eat banana and peanuts together."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Mid-morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Masoor Dal Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Boil masoor_dal and basmati_rice in a pot with water until tender.",
+      "Heat olive_oil in a pan, toss in spinach until wilted, and mix into the dal-rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutrient-dense lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 60.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Toss boiled chickpeas with olive_oil and cumin_powder.",
+      "Bake in the oven until crunchy."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Tofu and Chickpea Bowl",
+     "ingredients": [
+      {
+       "name": "tofu_firm",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "chickpeas_dry",
+       "grams": 60.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "brown_rice",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook brown_rice in a pot.",
+      "Heat olive_oil in a pan and fry tofu cubes and boiled chickpeas.",
+      "Add diced tomato to create a light sauce.",
+      "Serve over brown rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein dinner."
+    }
+   ]
+  }
+ ]
+}

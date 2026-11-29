@@ -1,0 +1,7 @@
+# Dry-run output is simulated and reproducible: never commit it.
+results/dryrun/
+# Per-run SQLite files (raw telemetry is also exported to records.jsonl).
+*.db
+*.db-shm
+*.db-wal
+__pycache__/

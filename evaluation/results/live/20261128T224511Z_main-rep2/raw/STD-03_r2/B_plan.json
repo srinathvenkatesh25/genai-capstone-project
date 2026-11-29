@@ -1,0 +1,280 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 215,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 110,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Add greek yogurt to a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "High protein quick breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Chickpea Salad",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 125,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "tomato",
+       "grams": 155,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 20,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Boil soaked chickpeas until tender.",
+      "Mix chickpeas and diced tomatoes in a bowl.",
+      "Drizzle with olive oil and toss."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple plant-based protein. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken Breast with Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 145,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 105,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 20,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Cook white rice using stove or rice cooker.",
+      "Heat olive oil in a pan over medium heat.",
+      "Cook chicken breast until fully done.",
+      "Serve chicken alongside cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Clean lean protein dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 135,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Scramble eggs in the pan until set.",
+      "Toast the whole wheat bread and serve with eggs."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and protein-rich breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Leftover Chicken and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100,
+       "preparation": "cooked"
+      },
+      {
+       "name": "white_rice",
+       "grams": 120,
+       "preparation": "cooked"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Reheat leftover chicken and rice in the microwave.",
+      "Top with fresh diced tomato."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Easy batch-cooking lunch. Time raised to 15 min: chicken breast boneless skinless needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 130,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 200,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan.",
+      "Saut\u00e9 paneer cubes until golden brown.",
+      "Add chopped tomatoes and cook until soft."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Vegetarian high protein dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt with Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 185,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 155,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Repeated fast breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea Salad Wrap",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 160,
+       "preparation": "boiled"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 100,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Mash boiled chickpeas slightly and mix with olive oil.",
+      "Serve between slices of whole wheat bread."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [],
+     "notes": "Simple sandwich lunch. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken Breast with Tomato",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100,
+       "preparation": "raw"
+      },
+      {
+       "name": "tomato",
+       "grams": 170,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 30,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan.",
+      "Cook chicken breast thoroughly.",
+      "Add chopped tomatoes to create a simple sauce."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Healthy protein-packed dinner."
+    }
+   ]
+  }
+ ]
+}

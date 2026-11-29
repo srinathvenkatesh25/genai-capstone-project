@@ -1,0 +1,454 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 65,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and easy energy boosting breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 115,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove.",
+      "Boil for 10 minutes.",
+      "Shell and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot on the stove.",
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 diced chicken breast until cooked through.",
+      "Add chopped tomatoes and cook until soft.",
+      "Serve chicken over rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein lunch. Time raised to 15 min: chicken breast boneless skinless needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 100,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fast fruit snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal Khichdi",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 70,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Wash moong dal and rice together.",
+      "Heat olive oil in a pot on the stove.",
+      "Saut\u00e9 chopped onion until translucent.",
+      "Add dal, rice, and water, then simmer until soft."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner. Time raised to 20 min: moong dal needs at least that long."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 95,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated breakfast for ease."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 115,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove.",
+      "Boil for 10 minutes.",
+      "Shell and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Mid morning protein."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Thigh Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 230,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 70,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot on the stove.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook diced chicken thighs until browned.",
+      "Add spinach and wilt down.",
+      "Serve over rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Flavorful lunch. Time raised to 15 min: chicken thigh boneless skinless needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 95,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick fruit snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Masoor Dal with Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 95,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 55,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal in a pot on the stove until soft.",
+      "Cook basmati rice in a separate pot.",
+      "Heat olive oil in a pan, saut\u00e9 chopped onion, and mix into the dal.",
+      "Serve dal over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nourishing dinner. Time raised to 20 min: masoor dal needs at least that long."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 110,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove.",
+      "Boil for 10 minutes.",
+      "Shell and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein top up."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast with Spinach",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 210,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 75,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook chicken breast pieces until golden.",
+      "Toss in spinach until wilted.",
+      "Serve alongside rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Lean protein lunch. Time raised to 15 min: chicken breast boneless skinless needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 100,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple afternoon fruit."
+    },
+    {
+     "slot": "dinner",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 80,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil toor dal with chopped tomatoes in a pot until tender.",
+      "Cook basmati rice in a separate pot.",
+      "Temper dal with olive oil on the stove.",
+      "Serve hot dal over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic comforting meal. Time raised to 20 min: toor dal needs at least that long."
+    }
+   ]
+  }
+ ]
+}

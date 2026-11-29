@@ -1,0 +1,457 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Oatmeal Porridge with Egg",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Boil milk and 150ml water in a pot.",
+      "Stir in oats and cook for 5 minutes until creamy.",
+      "Heat oil in a separate pan and fry the egg.",
+      "Top the oatmeal with the fried egg and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple savory oats."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat the banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Thai Chicken Breast Fried Rice",
+     "ingredients": [
+      {
+       "name": "jasmine_rice",
+       "grams": 120.0,
+       "preparation": "dry uncooked"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 180.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook jasmine rice in a pot and set aside.",
+      "Heat vegetable oil in a pan over medium heat.",
+      "Add diced chicken breast and sliced onion, cooking until chicken is fully done.",
+      "Stir in the cooked rice and toss until hot."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy one-pan fried rice."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of boiling water for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Thai Chicken Thigh Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "jasmine_rice",
+       "grams": 100.0,
+       "preparation": "dry uncooked"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Boil jasmine rice in a pot until tender.",
+      "Heat oil in a pan and cook sliced chicken thighs until browned.",
+      "Add spinach to the pan and wilt down for 2 minutes.",
+      "Serve stir-fry over the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Flavorful dinner stir-fry."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Oatmeal Porridge with Egg",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Boil milk and 150ml water in a pot.",
+      "Stir in oats and cook for 5 minutes.",
+      "Fry the egg in a pan with oil.",
+      "Serve egg on top of oatmeal."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent healthy breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple fruit."
+    },
+    {
+     "slot": "lunch",
+     "title": "Thai Chicken Breast Fried Rice",
+     "ingredients": [
+      {
+       "name": "jasmine_rice",
+       "grams": 120.0,
+       "preparation": "dry uncooked"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 180.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook rice.",
+      "Saut\u00e9 chicken breast and onion in oil.",
+      "Mix in cooked rice and heat through."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs for 10 minutes and peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Thai Chicken Thigh and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "jasmine_rice",
+       "grams": 100.0,
+       "preparation": "dry uncooked"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook jasmine rice.",
+      "Pan-fry chicken thighs in oil until cooked.",
+      "Toss in spinach until wilted.",
+      "Serve together in a bowl."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Satisfying dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Oatmeal Porridge with Egg",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Simmer oats in milk and water.",
+      "Fry egg in a pan.",
+      "Combine and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Mid-morning fruit."
+    },
+    {
+     "slot": "lunch",
+     "title": "Thai Chicken Breast Fried Rice",
+     "ingredients": [
+      {
+       "name": "jasmine_rice",
+       "grams": 120.0,
+       "preparation": "dry uncooked"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 180.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook rice.",
+      "Cook chicken and onion with oil.",
+      "Mix in rice and stir."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Tasty lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil and peel eggs."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein."
+    },
+    {
+     "slot": "dinner",
+     "title": "Thai Chicken Thigh Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "jasmine_rice",
+       "grams": 100.0,
+       "preparation": "dry uncooked"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook rice.",
+      "Stir-fry chicken thighs and spinach.",
+      "Serve hot over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple dinner."
+    }
+   ]
+  }
+ ]
+}

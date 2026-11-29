@@ -1,0 +1,130 @@
+[
+ {
+  "at": "2026-11-28T22:45:43.649+00:00",
+  "t_s": 0.001,
+  "type": "run.progress",
+  "run_id": "run_0e3290560c3f",
+  "node": "plan",
+  "message": "Planning 7 days\u2026"
+ },
+ {
+  "at": "2026-11-28T22:45:43.667+00:00",
+  "t_s": 0.019,
+  "type": "run.progress",
+  "run_id": "run_0e3290560c3f",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein (still off: Thursday)"
+ },
+ {
+  "at": "2026-11-28T22:45:43.667+00:00",
+  "t_s": 0.019,
+  "type": "run.progress",
+  "run_id": "run_0e3290560c3f",
+  "node": "solve",
+  "message": "Raised 2 meal time(s) to realistic cooking times"
+ },
+ {
+  "at": "2026-11-28T22:45:43.668+00:00",
+  "t_s": 0.021,
+  "type": "run.progress",
+  "run_id": "run_0e3290560c3f",
+  "node": "validate",
+  "message": "7 problem(s) found"
+ },
+ {
+  "at": "2026-11-28T22:45:43.669+00:00",
+  "t_s": 0.021,
+  "type": "run.progress",
+  "run_id": "run_0e3290560c3f",
+  "node": "repair",
+  "message": "Repair round 1/3"
+ },
+ {
+  "at": "2026-11-28T22:45:53.656+00:00",
+  "t_s": 10.009,
+  "type": "run.progress",
+  "run_id": "run_0e3290560c3f",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:45:53.658+00:00",
+  "t_s": 10.011,
+  "type": "run.progress",
+  "run_id": "run_0e3290560c3f",
+  "node": "validate",
+  "message": "Plan passed every check"
+ },
+ {
+  "at": "2026-11-28T22:45:53.664+00:00",
+  "t_s": 10.017,
+  "type": "run.progress",
+  "run_id": "run_0e3290560c3f",
+  "node": "consolidate",
+  "message": "Grocery list ready: 21 items"
+ },
+ {
+  "at": "2026-11-28T22:45:53.664+00:00",
+  "t_s": 10.017,
+  "type": "plan.ready",
+  "run_id": "run_0e3290560c3f",
+  "per_day": {
+   "Monday": {
+    "calories": 2794.3,
+    "protein_g": 199.6,
+    "carbs_g": 246.0,
+    "fat_g": 116.1,
+    "calories_delta": -5.7,
+    "protein_g_delta": -0.4
+   },
+   "Tuesday": {
+    "calories": 2794.8,
+    "protein_g": 199.5,
+    "carbs_g": 331.0,
+    "fat_g": 75.2,
+    "calories_delta": -5.2,
+    "protein_g_delta": -0.5
+   },
+   "Wednesday": {
+    "calories": 2803.8,
+    "protein_g": 199.7,
+    "carbs_g": 257.2,
+    "fat_g": 108.8,
+    "calories_delta": 3.8,
+    "protein_g_delta": -0.3
+   },
+   "Thursday": {
+    "calories": 2802.6,
+    "protein_g": 199.8,
+    "carbs_g": 225.3,
+    "fat_g": 131.4,
+    "calories_delta": 2.6,
+    "protein_g_delta": -0.2
+   },
+   "Friday": {
+    "calories": 2796.9,
+    "protein_g": 200.5,
+    "carbs_g": 266.8,
+    "fat_g": 103.3,
+    "calories_delta": -3.1,
+    "protein_g_delta": 0.5
+   },
+   "Saturday": {
+    "calories": 2793.6,
+    "protein_g": 199.3,
+    "carbs_g": 229.5,
+    "fat_g": 124.9,
+    "calories_delta": -6.4,
+    "protein_g_delta": -0.7
+   },
+   "Sunday": {
+    "calories": 2811.2,
+    "protein_g": 200.5,
+    "carbs_g": 318.3,
+    "fat_g": 82.1,
+    "calories_delta": 11.2,
+    "protein_g_delta": 0.5
+   }
+  }
+ }
+]

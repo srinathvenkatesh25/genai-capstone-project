@@ -181,6 +181,103 @@ Safety refusals were often strong, but uncertainty handling varied: some outputs
 | `prototype/` | Interactive clickthrough or sandbox prototype |
 | `validation/reflections/` | Individual validation reflections and required storyboard material |
 
+# Checkpoint 3 — Working Implementation & Live Demo
+
+Checkpoint 3 replaces the clickthrough prototype with a **running, end-to-end application** (MealCart, the
+implementation of Prompt-to-Plate). It makes real model calls, keeps state across human decisions, checks
+every plan against USDA data in code, and fills real Instacart carts. It never checks out.
+
+**Flow:** request → AI plans the week → software sizes portions and validates every day → failing days are
+repaired → grocery list → **user approves** → Instacart carts filled across stores → **user reviews and
+checks out**. Generative AI proposes meals and picks products; code does all arithmetic and every pass/fail check.
+
+**Run it:** [app/INSTALL.md](app/INSTALL.md). **Test it:** `pip install -r app/requirements.txt && playwright install chromium && pytest -q --ignore=tests/test_session.py`.
+
+## Checkpoint 3 Deliverables
+
+| Deliverable | Purpose |
+|---|---|
+| [`app/`](app/README.md) | Full source: FastAPI + LangGraph backend, Next.js page, Playwright shopper |
+| [`app/INSTALL.md`](app/INSTALL.md) | Step-by-step local setup and a 5-minute walkthrough |
+| [`app/.env.example`](app/.env.example) | Environment template, no keys |
+| [`app/prompts/`](app/prompts/README.md) | System and user prompts, model settings, reply schemas |
+| [`docs/architecture.md`](docs/architecture.md) | Architecture diagram ([png](docs/architecture.png), [interactive](docs/architecture.html)) and data flow |
+| [`docs/use-cases.md`](docs/use-cases.md) | Primary flow and edge-case walkthroughs, each mapped to its test |
+| [`docs/observability.md`](docs/observability.md) | Logging of latency, tokens, cost and errors; debugging recipes |
+| [`docs/safety_privacy.md`](docs/safety_privacy.md) | Risks, guardrails, privacy, fallbacks and how each is tested |
+| [`docs/feature-coverage.md`](docs/feature-coverage.md) | Each Checkpoint 2 feature against the app: implemented, partial or not built |
+| [`tests/`](tests/) | 268 unit and critical-path tests plus real-Chrome tests, using fake AI and a fake store |
+
+---
+
+# Checkpoint 4 — Comprehensive Evaluation & Final Report (Track B: Algorithmic Research)
+
+**Question:** does deterministic portion optimisation, validation and iterative repair make LLM meal planning
+reliable? We ablated the Checkpoint 3 pipeline (production code unchanged) on a 30-scenario benchmark:
+
+| Config | Pipeline |
+|---|---|
+| **A** | Raw LLM plan |
+| **B** | A + SciPy portion optimiser |
+| **C** | B + validation and up to 3 LLM repair rounds (stops at the human approval gate; shopping never runs) |
+| **A_self** | Control: the LLM is told to hit the calorie and protein targets itself |
+
+**Main study (2026-11-28):**
+- 30 scenarios × 3 repetitions × 4 configurations = **360 observations**, all scored by an independent checker
+  against a frozen USDA snapshot.
+- Model: `gemini-3.5-flash-lite` (free tier, no fallbacks).
+- Resources: 320 requests and 1,251,467 tokens over 37 minutes.
+
+| | A | B | C | A_self |
+|---|---|---|---|---|
+| Task success, feasible + conflicting (**primary, intention-to-treat**) | 0/81 | 12/81 (14.8%) | **71/81 (87.7%)**, 95% CI 78.7–93.2% | 0/81 |
+| Task success, errors excluded (secondary) | 0/81 | 12/81 | 71/80 (88.8%) | 0/81 |
+| Impossible requests withheld (visible failure) | 0/9 | 0/9 | **9/9** | 0/9 |
+| Mean \|calorie deviation\| | 12.63% | 1.86% | 0.94% | 29.84% |
+| Unsafe plans delivered | 1 | 1 | **0** | 1 |
+| Median latency / tokens per plan | 6.35 s / 3,804 | 6.36 s / 3,804 | 12.64 s / 7,917 | 8.56 s / 3,903 |
+
+**What each layer does:**
+- **The optimiser** fixed the arithmetic: Δ|calorie deviation| −10.8 points (95% CI −14.8 to −8.1).
+- **Validation and repair** fixed what the optimiser cannot see, such as meal variety and realistic preparation
+  times: +74.1 points of success (95% CI 63.0 to 84.0).
+- **The LLM doing its own arithmetic** made accuracy worse.
+
+**What fell short:**
+- C missed the team's pre-registered **95%** reliability target.
+- One run hit a transient provider overload; it was kept as an error and not re-run.
+
+The full analysis is in the report.
+
+| Deliverable | Path |
+|---|---|
+| **Final report** | [`docs/FINAL_REPORT.md`](docs/FINAL_REPORT.md) |
+| Figures (SVG) and their data | [`docs/figures/`](docs/figures/) (`figure_data.json`, `final_statistics.json`) |
+| Protocol, metrics, error taxonomy, dataset and schema | [`docs/study_materials/`](docs/study_materials/EVALUATION_PROTOCOL.md) |
+| Pilot report, main-study log, manual review (pending reviewer) | `docs/study_materials/PILOT_REPORT.md`, `MAIN_STUDY_LOG.md`, `MANUAL_REVIEW.md` |
+| Evaluation harness (20 offline tests) | [`evaluation/`](evaluation/README.md) |
+| Raw and merged results | `evaluation/results/live/` (pilot, `main-rep1..3`, `merged_…_main-study`) |
+| Reproducibility manifest and test evidence | `evaluation/reproducibility/` |
+| Presentation outline | [`docs/PRESENTATION_OUTLINE.md`](docs/PRESENTATION_OUTLINE.md) |
+| Deployment audit | [`docs/DEPLOYMENT_AUDIT.md`](docs/DEPLOYMENT_AUDIT.md) |
+
+**Reproduce** (from the repository root, after `app/INSTALL.md` setup):
+
+```bash
+app/.venv/bin/pytest -q --ignore=tests/test_session.py        # app: 268 offline tests
+app/.venv/bin/pytest -q evaluation/tests                      # harness: 20 offline tests
+app/.venv/bin/python -m evaluation.run_benchmark --mode dry-run   # simulated, no API calls
+app/.venv/bin/python -m evaluation.make_figures                # figures + statistics from saved results
+app/.venv/bin/python -m evaluation.verify_report               # checks every number in the report
+# Live (spends free-tier quota; needs LLM_API_KEY and USDA_API_KEY in app/.env):
+app/.venv/bin/python -m evaluation.run_benchmark --mode live --phase main --yes-spend-quota \
+  --configs A,B,C,A_self --model gemini-3.5-flash-lite --reps 1 --rep-start 1 --seed 492 \
+  --max-llm-calls 130 --min-call-interval-s 6 --label main-rep1
+app/.venv/bin/python -m evaluation.merge_runs --label main-study <rep1-dir> <rep2-dir> <rep3-dir>
+```
+
+**Pending (team):** team contributions in the report, and second-reviewer confirmation in `MANUAL_REVIEW.md`.
+
 ---
 
 ## Milestones Roadmap
@@ -188,9 +285,9 @@ Safety refusals were often strong, but uncertainty handling varied: some outputs
 | Checkpoint | Deliverable | Status |
 |---|---|---|
 | Checkpoint 1 | Project kickoff, literature review, and proposal | ✅ Completed |
-| Checkpoint 2 | Prompt-based validation, theoretical analysis, concept refinement, design specification, and prototype | 🚧 In Progress |
-| Checkpoint 3 | Functional prototype with refined agentic workflow and validation mechanisms | ⏳ Upcoming |
-| Checkpoint 4 | Final system evaluation, documentation, presentation, and demonstration | ⏳ Upcoming |
+| Checkpoint 2 | Prompt-based validation, theoretical analysis, concept refinement, design specification, and prototype | ✅ Completed |
+| Checkpoint 3 | Functional prototype with refined agentic workflow and validation mechanisms | ✅ Completed |
+| Checkpoint 4 | Final system evaluation, documentation, presentation, and demonstration | 🚧 Evaluation and report complete; team sections, reviewer confirmation and presentation pending |
 
 ---
 
@@ -229,5 +326,29 @@ Safety refusals were often strong, but uncertainty handling varied: some outputs
 │
 ├── DESIGN_SPEC.md
 │
-└── prototype/
-    └── Checkpoint 2 prototype materials
+├── prototype/
+│   └── Checkpoint 2 prototype materials
+│
+├── app/
+│   ├── INSTALL.md, .env.example, requirements.txt
+│   ├── prompts/
+│   ├── backend/ and frontend/
+│   └── scripts/
+│
+├── docs/
+│   ├── architecture.md / .png / .html
+│   ├── use-cases.md
+│   ├── observability.md
+│   ├── safety_privacy.md
+│   ├── feature-coverage.md
+│   ├── FINAL_REPORT.md              (Checkpoint 4 report)
+│   ├── PRESENTATION_OUTLINE.md, DEPLOYMENT_AUDIT.md
+│   ├── figures/                     (7 SVG figures + figure data)
+│   └── study_materials/             (protocol, metrics, taxonomy, dataset, pilot, log, manual review)
+│
+├── evaluation/                      (Checkpoint 4 harness, scorer, merge, figures, verification, tests)
+│   ├── results/live/                (pilot, main-study batches, merged analysis)
+│   └── reproducibility/             (manifest + test evidence)
+│
+└── tests/
+    └── unit and critical-path integration tests

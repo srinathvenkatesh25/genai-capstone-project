@@ -1,0 +1,433 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Jasmine Rice Porridge with Egg",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 105.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add white rice and cook until soft and porridge-like.",
+      "Crack the egg into the porridge and stir gently.",
+      "Drizzle with vegetable_oil before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple comforting morning rice soup."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 125.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Thai Chicken Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 170.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a pot on the stove.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Add sliced chicken_breast_boneless_skinless and stir fry until cooked through.",
+      "Serve chicken over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fast lunch meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 105.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add eggs and cook for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Chicken and Rice Soup",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 145.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat vegetable_oil in a pot on the stove.",
+      "Add diced chicken_breast_boneless_skinless and sear.",
+      "Add water and white_rice, bringing to a boil.",
+      "Simmer until rice and chicken are fully cooked."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm dinner soup."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Jasmine Rice Porridge with Egg",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 105.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add white rice and cook until soft and porridge-like.",
+      "Crack the egg into the porridge and stir gently.",
+      "Drizzle with vegetable_oil before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 125.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Thai Chicken Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 170.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a pot on the stove.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Add sliced chicken_breast_boneless_skinless and stir fry until cooked through.",
+      "Serve chicken over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 105.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add eggs and cook for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Chicken and Rice Soup",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 145.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat vegetable_oil in a pot on the stove.",
+      "Add diced chicken_breast_boneless_skinless and sear.",
+      "Add water and white_rice, bringing to a boil.",
+      "Simmer until rice and chicken are fully cooked."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm dinner soup."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Scrambled Eggs with Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 135.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat vegetable_oil in a pan on the stove.",
+      "Crack eggs into the pan and scramble until cooked.",
+      "Toast the whole_wheat_bread using the toaster or stove.",
+      "Serve scrambled eggs on the toast."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Steamed Sweet Potato",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 185.0,
+       "preparation": "peeled and cubed"
+      }
+     ],
+     "steps": [
+      "Place cubed potato in a microwave-safe bowl with a splash of water.",
+      "Cover and microwave on high for 5 minutes until soft.",
+      "Let cool slightly before eating."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Energizing snack. Time raised to 15 min: potato needs at least that long."
+    },
+    {
+     "slot": "lunch",
+     "title": "Thai Red Curry Chicken with Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 120.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 125.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "curry_powder",
+       "grams": 10.0,
+       "preparation": "powder"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a pot on the stove.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Add diced chicken_breast_boneless_skinless and curry_powder, cooking until done.",
+      "Serve the curry chicken over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Flavorful lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt with Rolled Oats",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 135.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "rolled_oats",
+       "grams": 40.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "Measure greek_yogurt_nonfat into a bowl.",
+      "Mix in rolled_oats.",
+      "Enjoy immediately."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Thai Garlic Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 120.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 95.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a pot on the stove.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Add diced chicken_breast_boneless_skinless and cook until fully browned.",
+      "Serve chicken over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner bowl."
+    }
+   ]
+  }
+ ]
+}

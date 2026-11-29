@@ -1,0 +1,984 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 205.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "eggs",
+       "grams": 170.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil milk and oats in a pot for 5 minutes.",
+      "Scramble eggs in a separate pan.",
+      "Combine oats and eggs in a bowl and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 235.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 95.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 280.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook rice in a pot with water.",
+      "Heat oil in a pan and cook diced chicken until done.",
+      "Serve chicken over cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the bread slices.",
+      "Spread peanut butter evenly."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Energy boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 180.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 155.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan.",
+      "Add paneer cubes and brown slightly.",
+      "Add spinach and cook until wilted."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 205.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "eggs",
+       "grams": 170.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil milk and oats in a pot for 5 minutes.",
+      "Scramble eggs in a separate pan.",
+      "Combine oats and eggs in a bowl and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 235.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 95.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 280.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook rice in a pot with water.",
+      "Heat oil in a pan and cook diced chicken until done.",
+      "Serve chicken over cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the bread slices.",
+      "Spread peanut butter evenly."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Energy boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 180.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 155.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan.",
+      "Add paneer cubes and brown slightly.",
+      "Add spinach and cook until wilted."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg Scramble with Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 300.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "butter",
+       "grams": 10.0,
+       "preparation": "solid"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Heat butter in a pan on the stove.",
+      "Crack eggs into the pan and scramble until fully cooked.",
+      "Serve the scrambled eggs alongside the toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple high protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Apple and Almonds",
+     "ingredients": [
+      {
+       "name": "apple",
+       "grams": 160.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Wash and slice the apple.",
+      "Enjoy fresh."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Light fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Dal and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 135.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 115.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal in a pot with water until tender.",
+      "Boil basmati rice in a separate pot until fluffy.",
+      "Mix cooked dal and rice together.",
+      "Top with ghee and serve."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting vegetarian meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 125.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of boiling water for 10 minutes.",
+      "Remove, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken Thigh Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 455.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 105.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add sliced onions and saut\u00e9 until translucent.",
+      "Add diced chicken thigh and cook until fully browned and cooked through.",
+      "Serve hot."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Savory chicken dinner."
+    }
+   ]
+  },
+  {
+   "day": "Thursday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Porridge Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 265.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a pot.",
+      "Simmer on the stove for 5 minutes until thick.",
+      "Transfer to a bowl and serve."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm morning meal."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Plain Yogurt",
+     "ingredients": [
+      {
+       "name": "plain_yogurt",
+       "grams": 185.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Turkey Rice Plate",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 525.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 45.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot with water.",
+      "Heat vegetable oil in a pan and cook ground chicken until browned.",
+      "Serve chicken over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Whole Wheat Roti",
+     "ingredients": [
+      {
+       "name": "atta_whole_wheat",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Mix flour with water to form a simple dough.",
+      "Flatten and cook on a hot pan, brushing with ghee."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick flatbread snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 300.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Add chopped tomatoes and cook until soft.",
+      "Add paneer cubes and simmer for 5 minutes.",
+      "Serve warm."
+     ],
+     "prep_minutes": 18,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Rich dinner."
+    }
+   ]
+  },
+  {
+   "day": "Friday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Microwave Oats",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 105.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 315.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a microwave-safe bowl.",
+      "Heat in the microwave for 3 minutes.",
+      "Stir and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 125.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Energy fruit."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 505.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 105.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Boil rice in a pot until tender.",
+      "Cook diced chicken breast in a pan with olive oil until done.",
+      "Combine and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Clean protein lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Rice Cakes",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 75.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast bread slices.",
+      "Spread peanut butter on top."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Tasty snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal and Spinach",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 145.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 110.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Boil moong dal in a pot with water.",
+      "Stir in chopped spinach and cook until wilted.",
+      "Drizzle with ghee before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Healthy lentil stew."
+    }
+   ]
+  },
+  {
+   "day": "Saturday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 270.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 75.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      }
+     ],
+     "steps": [
+      "Toast bread on a pan.",
+      "Scramble eggs with ghee in the pan.",
+      "Serve eggs over toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Weekend breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 165.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker.",
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 cubed paneer until golden and mix with cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Quick lunch using paneer instead of dried chickpeas."
+    },
+    {
+     "slot": "evening",
+     "title": "Milk and Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 75.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 240.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Toast bread slices.",
+      "Pour milk into a glass and serve together."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken Thigh Curry",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 345.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "tomato",
+       "grams": 155.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Add diced chicken thigh and brown.",
+      "Add chopped tomatoes and simmer until cooked.",
+      "Serve hot."
+     ],
+     "prep_minutes": 22,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Rich chicken dinner."
+    }
+   ]
+  },
+  {
+   "day": "Sunday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Boiled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 560.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 25.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot of water for 10 minutes.",
+      "Toast bread.",
+      "Peel eggs and eat with toast."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy Sunday breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Apple Snack",
+     "ingredients": [
+      {
+       "name": "apple",
+       "grams": 45.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Wash and consume."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fresh fruit."
+    },
+    {
+     "slot": "lunch",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 85.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 25.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Boil toor dal in a pot until soft.",
+      "Boil basmati rice in another pot.",
+      "Combine dal and rice, top with ghee."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic comforting meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Bread",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 25.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 10.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast bread.",
+      "Spread peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 370.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 305.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Add chopped spinach and cook until wilted.",
+      "Add paneer cubes and simmer for 5 minutes.",
+      "Serve hot."
+     ],
+     "prep_minutes": 18,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nourishing dinner."
+    }
+   ]
+  }
+ ]
+}

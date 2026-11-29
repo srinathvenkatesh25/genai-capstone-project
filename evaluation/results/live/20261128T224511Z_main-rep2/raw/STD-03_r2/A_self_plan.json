@@ -1,0 +1,336 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl with Oats and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 300.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Measure the greek yogurt into a bowl.",
+      "Add the rolled oats and sliced banana on top.",
+      "Mix and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "High protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook the white rice on the stove with water.",
+      "Heat olive oil in a pan on the stove.",
+      "Add diced chicken breast and cook until done.",
+      "Add diced tomato and cook for 2 minutes.",
+      "Serve chicken and tomato over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple one-pan lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Pan-Seared Chicken and Potato",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "fillet"
+      },
+      {
+       "name": "potato",
+       "grams": 250.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 80.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Cube the potato and microwave for 5 minutes to soften.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook chicken breast fillets until fully browned and cooked through.",
+      "Add cubed potato and spinach to the pan, saut\u00e9ing until spinach wilts.",
+      "Serve hot."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Balanced dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl with Oats and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 300.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Measure the greek yogurt into a bowl.",
+      "Add the rolled oats and sliced banana on top.",
+      "Mix and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Repeat breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook the white rice on the stove with water.",
+      "Heat olive oil in a pan on the stove.",
+      "Add diced chicken breast and cook until done.",
+      "Add diced tomato and cook for 2 minutes.",
+      "Serve chicken and tomato over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Pan-Seared Chicken and Potato",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "fillet"
+      },
+      {
+       "name": "potato",
+       "grams": 250.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 80.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Cube the potato and microwave for 5 minutes to soften.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook chicken breast fillets until fully browned and cooked through.",
+      "Add cubed potato and spinach to the pan, saut\u00e9ing until spinach wilts.",
+      "Serve hot."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Repeat dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Banana Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine greek yogurt and rolled oats in a bowl.",
+      "Top with sliced banana and mix well."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Fast breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Tomato Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 210.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "tomato",
+       "grams": 120.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook the white rice on the stove.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook diced chicken breast until browned.",
+      "Stir in diced tomato and cook briefly.",
+      "Serve over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Filling lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken Potato Spinach Skillet",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 210.0,
+       "preparation": "fillet"
+      },
+      {
+       "name": "potato",
+       "grams": 250.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 90.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Microwave cubed potatoes for 5 minutes.",
+      "Heat olive oil in a pan on the stove.",
+      "Sear chicken breast fillets until done.",
+      "Toss in potatoes and spinach until heated through.",
+      "Serve immediately."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Nutritious dinner."
+    }
+   ]
+  }
+ ]
+}

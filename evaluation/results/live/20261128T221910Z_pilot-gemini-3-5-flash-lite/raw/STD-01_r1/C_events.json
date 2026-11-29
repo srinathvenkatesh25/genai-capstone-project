@@ -1,0 +1,90 @@
+[
+ {
+  "at": "2026-11-28T22:19:24.492+00:00",
+  "t_s": 0.002,
+  "type": "run.progress",
+  "run_id": "run_c4cc51be723a",
+  "node": "plan",
+  "message": "Planning 3 days\u2026"
+ },
+ {
+  "at": "2026-11-28T22:19:24.503+00:00",
+  "t_s": 0.013,
+  "type": "run.progress",
+  "run_id": "run_c4cc51be723a",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:19:24.504+00:00",
+  "t_s": 0.014,
+  "type": "run.progress",
+  "run_id": "run_c4cc51be723a",
+  "node": "validate",
+  "message": "3 problem(s) found"
+ },
+ {
+  "at": "2026-11-28T22:19:24.504+00:00",
+  "t_s": 0.015,
+  "type": "run.progress",
+  "run_id": "run_c4cc51be723a",
+  "node": "repair",
+  "message": "Repair round 1/3"
+ },
+ {
+  "at": "2026-11-28T22:19:27.679+00:00",
+  "t_s": 3.19,
+  "type": "run.progress",
+  "run_id": "run_c4cc51be723a",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:19:27.682+00:00",
+  "t_s": 3.192,
+  "type": "run.progress",
+  "run_id": "run_c4cc51be723a",
+  "node": "validate",
+  "message": "Plan passed every check"
+ },
+ {
+  "at": "2026-11-28T22:19:27.687+00:00",
+  "t_s": 3.197,
+  "type": "run.progress",
+  "run_id": "run_c4cc51be723a",
+  "node": "consolidate",
+  "message": "Grocery list ready: 12 items"
+ },
+ {
+  "at": "2026-11-28T22:19:27.687+00:00",
+  "t_s": 3.197,
+  "type": "plan.ready",
+  "run_id": "run_c4cc51be723a",
+  "per_day": {
+   "Monday": {
+    "calories": 2010.2,
+    "protein_g": 100.2,
+    "carbs_g": 231.2,
+    "fat_g": 76.4,
+    "calories_delta": 10.2,
+    "protein_g_delta": 0.2
+   },
+   "Tuesday": {
+    "calories": 1999.3,
+    "protein_g": 100.7,
+    "carbs_g": 236.5,
+    "fat_g": 73.1,
+    "calories_delta": -0.7,
+    "protein_g_delta": 0.7
+   },
+   "Wednesday": {
+    "calories": 2008.0,
+    "protein_g": 100.0,
+    "carbs_g": 211.4,
+    "fat_g": 84.9,
+    "calories_delta": 8.0,
+    "protein_g_delta": -0.0
+   }
+  }
+ }
+]

@@ -1,0 +1,430 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Bring to a boil on the stove.",
+      "Simmer for 5 minutes until thick.",
+      "Stir in peanut butter before eating."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and easy warm breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 118.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop greek yogurt into a bowl.",
+      "Slice banana on top."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein-rich snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and White Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 150.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Boil white rice with water in a pot until cooked.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook chicken breast in the pan until done."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple lunch classic."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water.",
+      "Boil on the stove for 10 minutes.",
+      "Cool and peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy high protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Potato and Chicken",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 200.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Pierce potato with a fork and microwave until tender.",
+      "Cook chicken breast in a pan on the stove with olive oil.",
+      "Serve together."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Hearty dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Bring to a boil on the stove.",
+      "Simmer for 5 minutes until thick.",
+      "Stir in peanut butter before eating."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeating favorite breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 118.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop greek yogurt into a bowl.",
+      "Slice banana on top."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Healthy mid-morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and White Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 150.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white rice in a pot.",
+      "Cook chicken breast in a pan on the stove with olive oil."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Reused lunch for simplicity."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot.",
+      "Cook eggs for 10 minutes."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Potato and Chicken",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 200.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Microwave potato until soft.",
+      "Pan-fry chicken with olive oil."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Comforting dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Bring to a boil on the stove.",
+      "Simmer for 5 minutes until thick.",
+      "Stir in peanut butter before eating."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent healthy breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 118.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop greek yogurt into a bowl.",
+      "Slice banana on top."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Fresh snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and White Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 150.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white rice in a pot.",
+      "Cook chicken breast in a pan on the stove with olive oil."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Reliable lunch option."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot.",
+      "Cook eggs for 10 minutes."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Potato and Chicken",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 200.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Microwave potato until tender.",
+      "Cook chicken breast in a pan with olive oil."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Standard healthy dinner."
+    }
+   ]
+  }
+ ]
+}

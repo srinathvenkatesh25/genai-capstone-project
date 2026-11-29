@@ -1,0 +1,552 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Bhurji Toast",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 75.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 55.0,
+       "preparation": "toasted"
+      }
+     ],
+     "steps": [
+      "1. Heat ghee in a pan on the stove.",
+      "2. Add chopped onion and saut\u00e9 until translucent.",
+      "3. Add chopped tomato and cook until soft.",
+      "4. Add crumbled paneer and spices, mixing well.",
+      "5. Serve warm over toasted whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick high protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 100.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 110.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek yogurt into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple protein and potassium boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 40.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 40.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Combine moong dal and rice with water in a pressure cooker.",
+      "2. Cook for 3 whistles on the stove.",
+      "3. Temper with ghee, cumin powder, and onion in a pan.",
+      "4. Mix the tempering into the cooked dal and rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "pressure_cooker",
+      "stove"
+     ],
+     "notes": "Comforting one-pot meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Spiced Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 40.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      },
+      {
+       "name": "red_chili_powder",
+       "grams": 2.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Toss boiled chickpeas with olive oil and red chili powder.",
+      "2. Roast in a pan on the stove until crispy."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Crunchy snack. Time raised to 25 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Palak Paneer with Roti",
+     "ingredients": [
+      {
+       "name": "spinach",
+       "grams": 115.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "paneer",
+       "grams": 50.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 65.0,
+       "preparation": "kneaded into dough"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Blanch spinach and blend into a puree.",
+      "2. Saut\u00e9 onion in a pan on the stove, add spinach puree and paneer cubes.",
+      "3. Simmer until heated through.",
+      "4. Roll out atta dough and cook rotis on the stove."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Iron and protein rich dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Upma",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 2.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Dry roast rolled_oats in a pan on the stove and set aside.",
+      "2. Heat ghee, saut\u00e9 onion and tomato.",
+      "3. Add water, cumin powder, and bring to a boil.",
+      "4. Stir in oats and cook until water is absorbed."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fiber rich breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 165.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 95.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Combine yogurt and banana in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 65.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 70.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "turmeric",
+       "grams": 2.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 40.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Cook toor_dal and basmati_rice together in a pressure cooker with water.",
+      "2. Temper with ghee and onion on the stove.",
+      "3. Combine and serve hot."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "pressure_cooker",
+      "stove"
+     ],
+     "notes": "Staple lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Spiced Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 50.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      },
+      {
+       "name": "red_chili_powder",
+       "grams": 2.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Toss chickpeas with oil and spices, roast in a pan."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack. Time raised to 25 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Curry with Roti",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 85.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 145.0,
+       "preparation": "pureed"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 65.0,
+       "preparation": "kneaded into dough"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Saut\u00e9 onion in a pan on the stove.",
+      "2. Add tomato puree and cook until oil separates.",
+      "3. Add paneer cubes and simmer.",
+      "4. Cook rotis on the stove."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Satisfying dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Bhurji Toast",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 100.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 55.0,
+       "preparation": "toasted"
+      }
+     ],
+     "steps": [
+      "1. Heat ghee, saut\u00e9 onion and tomato.",
+      "2. Add crumbled paneer and cook.",
+      "3. Serve on toasted bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat favorite breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Apple and Curd Bowl",
+     "ingredients": [
+      {
+       "name": "curd",
+       "grams": 100.0,
+       "preparation": "none"
+      },
+      {
+       "name": "apple",
+       "grams": 90.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Combine curd and sliced apple in a bowl.",
+      "2. Mix well and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Mid day fuel replacement."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 45.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 40.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Cook moong dal and rice in a pressure cooker.",
+      "2. Temper with ghee, cumin, and onion on the stove."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "pressure_cooker",
+      "stove"
+     ],
+     "notes": "Repeat lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Spiced Peanut Snack",
+     "ingredients": [
+      {
+       "name": "peanuts",
+       "grams": 30.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      },
+      {
+       "name": "red_chili_powder",
+       "grams": 2.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Heat oil in a pan on the stove.",
+      "2. Roast peanuts with red chili powder until crunchy."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Crunchy roasted peanut snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Palak Paneer with Roti",
+     "ingredients": [
+      {
+       "name": "spinach",
+       "grams": 125.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "paneer",
+       "grams": 60.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 65.0,
+       "preparation": "kneaded into dough"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Make spinach puree and cook with paneer in a pan.",
+      "2. Make fresh rotis on the stove."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious dinner."
+    }
+   ]
+  }
+ ]
+}

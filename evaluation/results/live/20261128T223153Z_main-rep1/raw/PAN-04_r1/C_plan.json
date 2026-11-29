@@ -1,0 +1,340 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Protein Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 35.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 280.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 60.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a microwave safe bowl.",
+      "Microwave on high for 2 minutes.",
+      "Stir in peanut butter and top with banana slices."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick high protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Microwave Egg Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 145.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 55.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Whisk eggs and spinach in a microwave safe bowl with olive oil.",
+      "Microwave on high for 2 minutes.",
+      "Serve hot with whole wheat bread."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast microwave meal."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 245.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 110.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan over medium heat.",
+      "Add paneer cubes and lightly brown them.",
+      "Add chopped spinach and cook until wilted.",
+      "Serve warm with whole wheat bread."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [],
+     "notes": "Easy dinner with paneer."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg White Oatmeal",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 85.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg_white",
+       "grams": 130.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 165.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 110.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Mix oats, milk, and egg whites in a microwave safe bowl.",
+      "Microwave on high for 3 minutes, stirring halfway through.",
+      "Top with banana slices."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fluffy protein oats."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Egg Scramble",
+     "ingredients": [
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "eggs",
+       "grams": 120.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine spinach, olive oil, and eggs in a microwave safe bowl.",
+      "Microwave on high for 2 minutes.",
+      "Stir and enjoy with whole wheat bread."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick lunch using eggs."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Microwave Paneer Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 205.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 155.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 85.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine ghee, chopped tomatoes, and paneer in a microwave safe bowl.",
+      "Microwave on high for 5 minutes until tomatoes soften.",
+      "Mash tomatoes slightly, stir, and serve with whole wheat bread."
+     ],
+     "prep_minutes": 6,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast plant and dairy dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 85.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 110.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 220.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Toast whole wheat bread slices.",
+      "Spread peanut butter evenly over toast.",
+      "Top with banana slices and serve with a glass of milk."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Simple and fast breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Egg Paneer Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 160.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "eggs",
+       "grams": 125.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Combine chopped tomato, olive oil, paneer cubes, and eggs in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir well and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast high protein lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Microwave Egg Stir Fry",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 195.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 85.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Place olive oil, spinach, and eggs in a microwave safe bowl and whisk slightly.",
+      "Microwave on high for 3 minutes, stirring once.",
+      "Serve with whole wheat bread."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Light and quick dinner."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+[
+ {
+  "at": "2026-11-28T22:54:08.224+00:00",
+  "t_s": 0.001,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "plan",
+  "message": "Planning 7 days\u2026"
+ },
+ {
+  "at": "2026-11-28T22:54:08.241+00:00",
+  "t_s": 0.018,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:54:08.241+00:00",
+  "t_s": 0.018,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "solve",
+  "message": "Raised 2 meal time(s) to realistic cooking times"
+ },
+ {
+  "at": "2026-11-28T22:54:08.243+00:00",
+  "t_s": 0.02,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "validate",
+  "message": "20 problem(s) found"
+ },
+ {
+  "at": "2026-11-28T22:54:08.244+00:00",
+  "t_s": 0.02,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "repair",
+  "message": "Repair round 1/3"
+ },
+ {
+  "at": "2026-11-28T22:54:18.817+00:00",
+  "t_s": 10.593,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:54:18.819+00:00",
+  "t_s": 10.596,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "validate",
+  "message": "2 problem(s) found"
+ },
+ {
+  "at": "2026-11-28T22:54:18.820+00:00",
+  "t_s": 10.597,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "repair",
+  "message": "Repair round 2/3"
+ },
+ {
+  "at": "2026-11-28T22:54:22.763+00:00",
+  "t_s": 14.54,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:54:22.765+00:00",
+  "t_s": 14.542,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "validate",
+  "message": "2 problem(s) found"
+ },
+ {
+  "at": "2026-11-28T22:54:22.765+00:00",
+  "t_s": 14.542,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "repair",
+  "message": "Repair round 3/3"
+ },
+ {
+  "at": "2026-11-28T22:54:28.748+00:00",
+  "t_s": 20.525,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T22:54:28.751+00:00",
+  "t_s": 20.528,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "validate",
+  "message": "Plan passed every check"
+ },
+ {
+  "at": "2026-11-28T22:54:28.758+00:00",
+  "t_s": 20.534,
+  "type": "run.progress",
+  "run_id": "run_c258c9a856ca",
+  "node": "consolidate",
+  "message": "Grocery list ready: 22 items"
+ },
+ {
+  "at": "2026-11-28T22:54:28.758+00:00",
+  "t_s": 20.535,
+  "type": "plan.ready",
+  "run_id": "run_c258c9a856ca",
+  "per_day": {
+   "Monday": {
+    "calories": 2223.5,
+    "protein_g": 140.9,
+    "carbs_g": 229.9,
+    "fat_g": 84.7,
+    "calories_delta": 23.5,
+    "protein_g_delta": 0.9
+   },
+   "Tuesday": {
+    "calories": 2197.7,
+    "protein_g": 140.3,
+    "carbs_g": 244.9,
+    "fat_g": 72.7,
+    "calories_delta": -2.3,
+    "protein_g_delta": 0.3
+   },
+   "Wednesday": {
+    "calories": 2201.8,
+    "protein_g": 140.5,
+    "carbs_g": 271.0,
+    "fat_g": 62.0,
+    "calories_delta": 1.8,
+    "protein_g_delta": 0.5
+   },
+   "Thursday": {
+    "calories": 2196.7,
+    "protein_g": 140.5,
+    "carbs_g": 166.8,
+    "fat_g": 109.1,
+    "calories_delta": -3.3,
+    "protein_g_delta": 0.5
+   },
+   "Friday": {
+    "calories": 2184.2,
+    "protein_g": 139.5,
+    "carbs_g": 190.8,
+    "fat_g": 97.3,
+    "calories_delta": -15.8,
+    "protein_g_delta": -0.5
+   },
+   "Saturday": {
+    "calories": 2192.4,
+    "protein_g": 140.0,
+    "carbs_g": 234.7,
+    "fat_g": 76.8,
+    "calories_delta": -7.6,
+    "protein_g_delta": 0.0
+   },
+   "Sunday": {
+    "calories": 2209.2,
+    "protein_g": 140.3,
+    "carbs_g": 237.8,
+    "fat_g": 77.4,
+    "calories_delta": 9.2,
+    "protein_g_delta": 0.3
+   }
+  }
+ }
+]

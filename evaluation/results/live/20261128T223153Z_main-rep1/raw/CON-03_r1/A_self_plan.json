@@ -1,0 +1,564 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Tofu Scramble with Whole Wheat Bread",
+     "ingredients": [
+      {
+       "name": "tofu_firm",
+       "grams": 200.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "toasted"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Add onion and saute until soft.",
+      "Add tomato and cook until tender.",
+      "Add crumbled tofu, turmeric, and salt, mixing well.",
+      "Cook for 5 minutes until heated through and serve with toasted bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegan breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "toasted"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Spread peanut butter evenly over the toast.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Tofu Chickpea Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chickpeas_dry",
+       "grams": 80.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "tofu_firm",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove or rice cooker.",
+      "Heat olive oil in a pan and sear tofu cubes until golden.",
+      "Add boiled chickpeas and spinach to the pan, cooking until spinach wilts.",
+      "Serve the tofu and chickpea mix over the cooked basmati rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Filling plant-based lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Oatmeal with Almond Milk and Berries",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "almond_milk",
+       "grams": 250.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and almond milk in a pot.",
+      "Bring to a simmer over medium heat and cook for 5 minutes.",
+      "Transfer to a bowl and top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and comforting evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Red Lentil Dahl with Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 90.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice using the rice cooker.",
+      "In a pot, heat olive oil and saute onion and tomato.",
+      "Add rinsed masoor dal, water, and salt. Bring to a boil.",
+      "Simmer for 20 minutes until dal is soft and creamy.",
+      "Serve the dal warm alongside the cooked rice."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Traditional comforting dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Peanut Butter Oatmeal",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "almond_milk",
+       "grams": 250.0,
+       "preparation": "none"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine oats and almond milk in a pot and bring to a simmer.",
+      "Cook for 5 minutes until creamy.",
+      "Stir in peanut butter until melted.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Energy packed breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Simple Tofu Snack Cubes",
+     "ingredients": [
+      {
+       "name": "tofu_firm",
+       "grams": 120.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Toss tofu cubes in olive oil and salt.",
+      "Place on a baking sheet and bake in the oven for 15 minutes until crispy."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Crispy savory snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea Spinach Stew with Rice",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 90.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in the rice cooker.",
+      "Heat olive oil in a pot and cook chopped tomatoes until soft.",
+      "Add boiled chickpeas, chopped spinach, and water to create a stew.",
+      "Simmer for 10 minutes and serve over rice."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Iron-rich plant lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "toasted"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 80.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread.",
+      "Spread peanut butter and top with banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Light afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal with Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 90.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice using the rice cooker.",
+      "Heat olive oil in a pot and saute onion.",
+      "Add rinsed moong dal and water, then boil until soft.",
+      "Stir in spinach until wilted and serve with rice."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Soothing yellow lentil dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Tofu Scramble Toast",
+     "ingredients": [
+      {
+       "name": "tofu_firm",
+       "grams": 150.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "toasted"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 60.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Add diced tomato and crumbled tofu, cooking for 5 minutes.",
+      "Serve hot on top of toasted whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Savory start to the day."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Peanut Butter Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Slice banana into rounds.",
+      "Dip or spread peanut butter on banana slices."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Simple fruit and nut snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Red Lentil Soup with Tofu",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "tofu_firm",
+       "grams": 120.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 50.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in the rice cooker.",
+      "In a pot, heat olive oil and cook masoor dal with water until tender.",
+      "Add tofu cubes and spinach, simmering for 5 minutes.",
+      "Serve hot with rice."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Hearty soup-style lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Almond Milk Oatmeal",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 45.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "almond_milk",
+       "grams": 250.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 80.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Simmer rolled oats and almond milk in a pot for 5 minutes.",
+      "Transfer to a bowl and top with banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm evening oats."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Dal Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 80.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "moong_dal",
+       "grams": 70.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice using the rice cooker.",
+      "In a pot, heat olive oil, saute chopped tomatoes, and add moong dal with water to cook until soft.",
+      "Stir in boiled chickpeas and simmer until heated through.",
+      "Serve the chickpea and moong dal mixture over basmati rice."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Protein-rich legume bowl."
+    }
+   ]
+  }
+ ]
+}

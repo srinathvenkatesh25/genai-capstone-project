@@ -1,0 +1,445 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55,
+       "preparation": "none"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 105,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Place rolled oats and milk in a microwave bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana and stir."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and easy warm breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 135,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Serve greek yogurt in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 110,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 95,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place basmati rice and double the water in a microwave-safe bowl.",
+      "Microwave covered for 10 minutes until cooked.",
+      "In another bowl, toss diced chicken breast with olive oil and microwave for 4 minutes.",
+      "Stir spinach and cooked chicken into the rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "One-bowl style meal"
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 95,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a microwave-safe mug with water.",
+      "Microwave for 4 minutes."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick protein boost"
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 85,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Combine masoor dal, chopped tomato, and water in a large microwave bowl.",
+      "Microwave for 12 minutes until soft.",
+      "Cook basmati rice separately in the microwave with water for 10 minutes.",
+      "Mix ghee into the hot dal and serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Comforting dinner Time raised to 20 min: masoor dal needs at least that long."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55,
+       "preparation": "none"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 105,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Place rolled oats and milk in a microwave bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana and stir."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and easy warm breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 135,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Serve greek yogurt in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 110,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 95,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place basmati rice and double the water in a microwave-safe bowl.",
+      "Microwave covered for 10 minutes until cooked.",
+      "In another bowl, toss diced chicken breast with olive oil and microwave for 4 minutes.",
+      "Stir spinach and cooked chicken into the rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Leftover reuse style"
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 95,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a microwave-safe mug with water.",
+      "Microwave for 4 minutes."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick protein boost"
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 85,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Combine masoor dal, chopped tomato, and water in a large microwave bowl.",
+      "Microwave for 12 minutes until soft.",
+      "Cook basmati rice separately in the microwave with water for 10 minutes.",
+      "Mix ghee into the hot dal and serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Comforting dinner Time raised to 20 min: masoor dal needs at least that long."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55,
+       "preparation": "none"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 105,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Place rolled oats and milk in a microwave bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana and stir."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and easy warm breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 135,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Serve greek yogurt in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 110,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 95,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place basmati rice and double the water in a microwave-safe bowl.",
+      "Microwave covered for 10 minutes until cooked.",
+      "In another bowl, toss diced chicken breast with olive oil and microwave for 4 minutes.",
+      "Stir spinach and cooked chicken into the rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "One-bowl style meal"
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 95,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a microwave-safe mug with water.",
+      "Microwave for 4 minutes."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick protein boost"
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 85,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Combine masoor dal, chopped tomato, and water in a large microwave bowl.",
+      "Microwave for 12 minutes until soft.",
+      "Cook basmati rice separately in the microwave with water for 10 minutes.",
+      "Mix ghee into the hot dal and serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Comforting dinner Time raised to 20 min: masoor dal needs at least that long."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 255.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Combine oats and milk in a pot.",
+      "2. Bring to a simmer on the stove for 5 minutes.",
+      "3. Stir in peanut butter before serving."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and hearty breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 135.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "1. Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook rice in a rice cooker with water.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Cook chicken breast until done."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 145.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Scoop into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Turkey Rice Bowl",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 125.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook rice using rice cooker.",
+      "2. Heat vegetable oil in a pan on the stove.",
+      "3. Brown the ground chicken and mix with rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Easy dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 255.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Combine oats and milk in a pot.",
+      "2. Heat on stove until cooked.",
+      "3. Stir in peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 135.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "1. Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fresh fruit."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook rice in rice cooker.",
+      "2. Pan sear chicken breast with olive oil."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Repeat lunch for simplicity."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 145.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Serve in bowl."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Healthy snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Turkey Rice Bowl",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 125.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook rice in rice cooker.",
+      "2. Cook ground chicken in a pan."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Repeat dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 140.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 75.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      }
+     ],
+     "steps": [
+      "1. Heat ghee in a pan on the stove.",
+      "2. Crack and scramble eggs until cooked.",
+      "3. Toast whole wheat bread.",
+      "4. Serve eggs over toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein packed breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Apple Slices with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Scoop peanut butter into a small bowl.",
+      "2. Dip into peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Mid-morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Thigh and Pasta Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 105.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 115.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook white rice in rice cooker.",
+      "2. Cook chicken thigh on stove with olive oil until done.",
+      "3. Combine and serve."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Satisfying lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Cottage Cheese Snack",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 255.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Pour milk into a glass.",
+      "2. Drink."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Evening refreshment."
+    },
+    {
+     "slot": "dinner",
+     "title": "Pan Seared Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 95.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "canola_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice in rice cooker.",
+      "2. Pan sear chicken breast with canola oil on stove.",
+      "3. Slice chicken and serve over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple dinner."
+    }
+   ]
+  }
+ ]
+}

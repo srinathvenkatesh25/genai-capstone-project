@@ -1,0 +1,157 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 30,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 15,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 50,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Boil water in a pot on the stove.",
+      "2. Stir in rolled oats and cook for 5 minutes.",
+      "3. Transfer to a bowl and top with peanut butter and sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and energizing plant-based breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 50,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "1. Peel and eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 50,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 35,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 25,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Place basmati rice and water in the rice cooker and start the cooking cycle.",
+      "2. In a pot, combine masoor dal, water, and chopped onion, then boil on the stove until soft.",
+      "3. Heat olive oil in a small pan on the stove and saut\u00e9 until fragrant, then mix into the dal.",
+      "4. Serve the cooked dal over the basmati rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Comforting and filling plant-based lunch. Time raised to 20 min: masoor dal needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 30,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 10,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Toast the whole wheat bread slices.",
+      "2. Spread peanut butter evenly over the warm toast."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea and Spinach Stir-Fry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 40,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "spinach",
+       "grams": 200,
+       "preparation": "washed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 25,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan on the stove.",
+      "2. Saut\u00e9 the diced onion until translucent.",
+      "3. Add pre-boiled chickpeas and spinach to the pan.",
+      "4. Cook for 5 minutes until spinach is wilted and remove from heat."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and nutritious plant-based dinner. Time raised to 50 min: chickpeas dry needs at least that long."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+[
+ "Monday lunch ('Microwave Rice and Dal'): takes 20 min, limit is 15 \u2014 simplify or swap it",
+ "Tuesday lunch ('Microwave Rice and Dal'): takes 20 min, limit is 15 \u2014 simplify or swap it",
+ "Wednesday lunch ('Microwave Rice and Dal'): takes 20 min, limit is 15 \u2014 simplify or swap it",
+ "Wednesday breakfast: 'Oats Porridge' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Wednesday mid_morning: 'Greek Yogurt Snack' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Wednesday lunch: 'Microwave Rice and Dal' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Wednesday evening: 'Peanut Butter Toast' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Wednesday dinner: 'Microwave Chicken and Rice' already appears on Monday, Tuesday \u2014 choose a different meal"
+]

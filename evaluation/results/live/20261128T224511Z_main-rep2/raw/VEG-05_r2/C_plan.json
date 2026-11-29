@@ -1,0 +1,422 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 80.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 380.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Add greek yogurt to a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "High protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Quick Egg Scramble",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 60.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Pour in beaten eggs and scramble until set."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Tomato Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 125.0,
+       "preparation": "toasted"
+      },
+      {
+       "name": "tomato",
+       "grams": 160.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread.",
+      "Top with sliced tomato and drizzle with olive oil."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fast lunch replacement."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 50.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot.",
+      "Cook eggs for 10 minutes then peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Mediterranean Spinach Paneer Pan",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 295.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan.",
+      "Saut\u00e9 paneer cubes until golden.",
+      "Add chopped tomato and spinach, cook until wilted."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Rich dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 80.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 380.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Add greek yogurt to a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "High protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Quick Egg Scramble",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 60.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Pour in beaten eggs and scramble until set."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Tomato Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 125.0,
+       "preparation": "toasted"
+      },
+      {
+       "name": "tomato",
+       "grams": 160.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread.",
+      "Top with sliced tomato and drizzle with olive oil."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fast lunch replacement."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 50.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot.",
+      "Cook eggs for 10 minutes then peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Mediterranean Spinach Paneer Pan",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 295.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan.",
+      "Saut\u00e9 paneer cubes until golden.",
+      "Add chopped tomato and spinach, cook until wilted."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Rich dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 40.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 400.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a pot.",
+      "Cook over medium heat for 5 minutes until soft."
+     ],
+     "prep_minutes": 7,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 45.0,
+       "preparation": "toasted"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Toast the bread.",
+      "Spread peanut butter evenly."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Simple Cheese Tomato Sandwich",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 90.0,
+       "preparation": "toasted"
+      },
+      {
+       "name": "tomato",
+       "grams": 190.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Layer tomato slices on whole wheat bread.",
+      "Drizzle with olive oil and toast in a pan."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Paneer Bites",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 300.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan.",
+      "Pan-roast paneer cubes until golden."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Evening protein."
+    },
+    {
+     "slot": "dinner",
+     "title": "Tomato Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 20.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "tomato",
+       "grams": 280.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot.",
+      "Saut\u00e9 chopped tomato in olive oil and mix into the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple dinner."
+    }
+   ]
+  }
+ ]
+}

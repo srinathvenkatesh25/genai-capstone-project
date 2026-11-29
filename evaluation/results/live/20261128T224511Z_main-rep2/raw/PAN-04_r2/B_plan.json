@@ -1,0 +1,347 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Protein Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 265,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg_white",
+       "grams": 90,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 110,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a microwave-safe bowl.",
+      "Heat in microwave for 3 minutes.",
+      "Stir in egg whites immediately until fully blended.",
+      "Microwave for another 2 minutes until thick.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "High protein microwave oats."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 135,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 145,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place washed basmati rice and water in a microwave-safe bowl.",
+      "Add diced chicken breast and olive oil.",
+      "Cover and microwave for 8 minutes.",
+      "Stir in spinach and microwave for 2 more minutes.",
+      "Let rest for 2 minutes before eating."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "One bowl chicken and rice meal. Time raised to 15 min: basmati rice needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Stir",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 170,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 150,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place ghee and chopped tomatoes in a microwave-safe dish.",
+      "Microwave for 2 minutes until soft.",
+      "Add paneer cubes and chopped spinach.",
+      "Microwave for 4 minutes, stirring halfway through.",
+      "Serve warm."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick paneer dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 100,
+       "preparation": "sliced"
+      },
+      {
+       "name": "egg",
+       "grams": 145,
+       "preparation": "whole"
+      },
+      {
+       "name": "butter",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Whisk eggs in a bowl.",
+      "Melt butter in an oven-safe dish or pan.",
+      "Pour eggs and toast bread in the oven or toaster.",
+      "Assemble eggs on toast."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Simple egg breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Potato Sheet Pan",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 250,
+       "preparation": "chopped"
+      },
+      {
+       "name": "potato",
+       "grams": 175,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 20,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Preheat oven to high heat.",
+      "Toss diced potatoes and chicken thighs in olive oil.",
+      "Spread evenly on a sheet pan.",
+      "Bake in the oven for 10 minutes until cooked."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Quick sheet pan meal. Time raised to 15 min: chicken thigh boneless skinless needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 110,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 110,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Combine moong dal, basmati rice, and water in a microwave bowl.",
+      "Add chopped onion and ghee.",
+      "Microwave covered for 9 minutes.",
+      "Stir and let sit for 1 minute before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Comforting dal chawal. Time raised to 20 min: moong dal needs at least that long."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Banana Peanut Butter Oats",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 65,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 255,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Mix rolled oats and milk in a bowl.",
+      "Microwave for 3 minutes.",
+      "Stir in peanut butter until melted.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Peanut butter oatmeal."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 110,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 190,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place washed basmati rice and water in a microwave-safe bowl.",
+      "Add diced chicken breast and olive oil.",
+      "Cover and microwave for 8 minutes.",
+      "Stir in spinach and microwave for 2 more minutes.",
+      "Let rest for 2 minutes before eating."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated favorite lunch. Time raised to 15 min: basmati rice needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Stir",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 155,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 150,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place ghee and chopped tomatoes in a microwave-safe dish.",
+      "Microwave for 2 minutes until soft.",
+      "Add paneer cubes and chopped spinach.",
+      "Microwave for 4 minutes, stirring halfway through.",
+      "Serve warm."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated favorite dinner."
+    }
+   ]
+  }
+ ]
+}

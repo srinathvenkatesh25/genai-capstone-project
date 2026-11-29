@@ -1,0 +1,22 @@
+[
+ "Thursday dinner ('Chickpea Curry'): takes 50 min, limit is 30 \u2014 simplify or swap it",
+ "Sunday dinner ('Chickpea Curry'): takes 50 min, limit is 30 \u2014 simplify or swap it",
+ "Wednesday breakfast: 'Oats Bowl' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Wednesday mid_morning: 'Greek Yogurt Snack' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Wednesday lunch: 'Chicken Rice Bowl' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Wednesday evening: 'Peanut Butter Toast' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Thursday breakfast: 'Oats Bowl' already appears on Monday, Tuesday, Wednesday \u2014 choose a different meal",
+ "Thursday mid_morning: 'Greek Yogurt Snack' already appears on Monday, Tuesday, Wednesday \u2014 choose a different meal",
+ "Thursday lunch: 'Chicken Rice Bowl' already appears on Monday, Tuesday, Wednesday \u2014 choose a different meal",
+ "Thursday evening: 'Peanut Butter Toast' already appears on Monday, Tuesday, Wednesday \u2014 choose a different meal",
+ "Friday breakfast: 'Oats Bowl' already appears on Monday, Tuesday, Wednesday, Thursday \u2014 choose a different meal",
+ "Friday mid_morning: 'Greek Yogurt Snack' already appears on Monday, Tuesday, Wednesday, Thursday \u2014 choose a different meal",
+ "Friday lunch: 'Chicken Rice Bowl' already appears on Monday, Tuesday, Wednesday, Thursday \u2014 choose a different meal",
+ "Friday evening: 'Peanut Butter Toast' already appears on Monday, Tuesday, Wednesday, Thursday \u2014 choose a different meal",
+ "Saturday mid_morning: 'Greek Yogurt Snack' already appears on Monday, Tuesday, Wednesday, Thursday, Friday \u2014 choose a different meal",
+ "Saturday lunch: 'Chicken Rice Bowl' already appears on Monday, Tuesday, Wednesday, Thursday, Friday \u2014 choose a different meal",
+ "Sunday breakfast: 'Oats Bowl' already appears on Monday, Tuesday, Wednesday, Thursday, Friday \u2014 choose a different meal",
+ "Sunday mid_morning: 'Greek Yogurt Snack' already appears on Monday, Tuesday, Wednesday, Thursday, Friday, Saturday \u2014 choose a different meal",
+ "Sunday lunch: 'Chicken Rice Bowl' already appears on Monday, Tuesday, Wednesday, Thursday, Friday, Saturday \u2014 choose a different meal",
+ "Sunday evening: 'Peanut Butter Toast' already appears on Monday, Tuesday, Wednesday, Thursday, Friday \u2014 choose a different meal"
+]

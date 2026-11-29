@@ -1,0 +1,421 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 70.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 40.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Crack eggs into a bowl and whisk lightly.",
+      "3. Pour eggs into the pan and scramble until cooked.",
+      "4. Toast the whole wheat bread slices.",
+      "5. Serve scrambled eggs with toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple and fast breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 95.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "creamy"
+      }
+     ],
+     "steps": [
+      "1. Peel the banana.",
+      "2. Serve with peanut butter for dipping."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 75.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 35.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook white rice using a pot or rice cooker.",
+      "2. Heat olive oil in a pan over medium-high heat.",
+      "3. Cook chicken breast until fully done and slightly browned.",
+      "4. Serve chicken alongside cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "High protein lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 115.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Scoop yogurt into a bowl.",
+      "2. Enjoy immediately."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Light afternoon protein."
+    },
+    {
+     "slot": "dinner",
+     "title": "Sheet Pan Chicken and Potato",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 75.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "potato",
+       "grams": 115.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Preheat oven to 200 degrees Celsius.",
+      "2. Toss cubed potatoes and chicken breast with olive oil.",
+      "3. Spread evenly on a sheet pan.",
+      "4. Bake in the oven for 25 minutes until cooked through."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Easy one-pan dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 40.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 175.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 15.0,
+       "preparation": "creamy"
+      }
+     ],
+     "steps": [
+      "1. Combine rolled oats and milk in a microwave-safe bowl.",
+      "2. Microwave on high for 3 minutes.",
+      "3. Stir in peanut butter until melted and smooth."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick warm breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 110.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "1. Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice Leftovers",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 75.0,
+       "preparation": "cooked"
+      },
+      {
+       "name": "white_rice",
+       "grams": 60.0,
+       "preparation": "cooked"
+      }
+     ],
+     "steps": [
+      "1. Place chicken and rice in a microwave-safe container.",
+      "2. Microwave for 2 minutes until hot.",
+      "3. Serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Convenient leftover meal. Time raised to 15 min: chicken breast boneless skinless needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 120.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Serve in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Pan-Seared Chicken and Potato",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 80.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "potato",
+       "grams": 135.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Add sliced potatoes and cook until tender.",
+      "3. Add chicken breast and cook thoroughly on both sides.",
+      "4. Serve hot."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Stovetop dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 75.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 35.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Whisk eggs and pour into the pan.",
+      "3. Scramble until set.",
+      "4. Toast bread and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 75.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 10.0,
+       "preparation": "creamy"
+      }
+     ],
+     "steps": [
+      "1. Peel banana and enjoy with peanut butter."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Energy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 25.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook white rice in a rice cooker.",
+      "2. Cook chicken breast in a pan with olive oil until done.",
+      "3. Combine in a bowl and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Fresh lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Apple and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 75.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 10.0,
+       "preparation": "creamy"
+      }
+     ],
+     "steps": [
+      "1. Slice banana and dip into peanut butter."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Alternative afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Sheet Pan Chicken and Potato",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "potato",
+       "grams": 95.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Preheat oven to 200 degrees Celsius.",
+      "2. Toss chicken and potatoes in olive oil.",
+      "3. Spread on a sheet pan.",
+      "4. Roast for 25 minutes until fully cooked."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Easy cleanup dinner."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 125,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 200,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Add greek yogurt to a bowl.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick and high protein."
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Chicken Salad",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 90,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 300,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 100,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Add diced chicken breast and cook until done.",
+      "Mix with chopped tomato and onion.",
+      "Serve warm."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple skillet meal."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lemon Herb Chicken and Potatoes",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 215,
+       "preparation": "none"
+      },
+      {
+       "name": "potato",
+       "grams": 500,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 30,
+       "preparation": "none"
+      },
+      {
+       "name": "lemon",
+       "grams": 60,
+       "preparation": "juiced"
+      }
+     ],
+     "steps": [
+      "Preheat oven.",
+      "Toss cubed potatoes and chicken thighs with olive oil and lemon juice on a sheet pan.",
+      "Bake until potatoes are tender and chicken is fully cooked."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Easy sheet pan meal."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 140,
+       "preparation": "whisked"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60,
+       "preparation": "toasted"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Pour in eggs and scramble until set.",
+      "Serve with whole wheat toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea Tomato Skillet",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 100,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "tomato",
+       "grams": 200,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 60,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan and saut\u00e9 onion.",
+      "Add chopped tomato and cooked chickpeas.",
+      "Simmer for 10 minutes until thick.",
+      "Serve hot."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Plant-based protein. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 145,
+       "preparation": "sliced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 110,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove.",
+      "Saut\u00e9 sliced chicken in olive oil in a pan until cooked.",
+      "Add spinach to wilt in the pan.",
+      "Serve chicken and spinach over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 225,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 125,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a pot.",
+      "Cook over medium heat for 5 minutes until thickened.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm morning meal."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Egg Salad Sandwich",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 170,
+       "preparation": "hard boiled and chopped"
+      },
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 50,
+       "preparation": "none"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 75,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Mix chopped hard boiled eggs with greek yogurt.",
+      "Spread between slices of whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Uses pre-boiled eggs."
+    },
+    {
+     "slot": "dinner",
+     "title": "Sheet Pan Chicken and Veggies",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 135,
+       "preparation": "none"
+      },
+      {
+       "name": "potato",
+       "grams": 275,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 20,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Preheat oven.",
+      "Place chicken and cubed potatoes on a sheet pan, drizzle with olive oil.",
+      "Bake until cooked through.",
+      "Add fresh spinach on top during the last minute of baking."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Easy cleanup dinner."
+    }
+   ]
+  }
+ ]
+}
