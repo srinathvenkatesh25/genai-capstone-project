@@ -20,10 +20,10 @@ We verified that C starts from exactly B's plan in 90 of 90 runs. A_self is the 
 same prompt, but the model is told to hit the targets itself. Shopping is never executed.
 
 ### Slide 3: Benchmark and method (1:40–2:35)
-**On slide:** 30 synthetic scenarios: 24 feasible, 3 conflicting, 3 provably impossible. 6 categories. 3
+**On slide:** 30 synthetic scenarios: 24 feasible, 3 conflicting, 3 infeasible by design. 6 categories. 3
 repetitions. `gemini-3.5-flash-lite`, free tier, no fallbacks. Independent scorer. Scenario-level statistics.
-**Speaker notes:** The impossible ones are mathematically impossible: the protein alone exceeds the calorie
-budget. Scoring is independent: our own arithmetic on a frozen USDA snapshot, and our own allergen list. We
+**Speaker notes:** The impossible ones are infeasible by design: at 4 kcal/g, protein alone exceeds the calorie
+budget (a design argument, not a proof; report §5.3). Scoring is independent: our own arithmetic on a frozen USDA snapshot, and our own allergen list. We
 chose flash-lite because the default model allows only 20 requests a day; the trade-off is on slide 7.
 
 ### Slide 4: Headline result: task success (2:35–3:35)
