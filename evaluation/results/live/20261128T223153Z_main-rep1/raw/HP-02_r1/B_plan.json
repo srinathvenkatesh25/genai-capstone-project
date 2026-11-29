@@ -1,0 +1,484 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Paneer Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 30,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 100,
+       "preparation": "none"
+      },
+      {
+       "name": "paneer",
+       "grams": 70,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "banana",
+       "grams": 50,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil milk in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in crumbled paneer and sliced banana.",
+      "Serve warm."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegetarian breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 400,
+       "preparation": "none"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 10,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Top with peanut butter and mix well."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 65,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse moong dal and basmati rice together.",
+      "Add water, salt, and spinach in a pot.",
+      "Boil on stove until soft and cooked through.",
+      "Toss with ghee before serving."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting one-pot meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 300,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water.",
+      "Boil on stove for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Stir Fry with Roti",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 75,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 165,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 30,
+       "preparation": "dough"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 paneer cubes until golden.",
+      "Add chopped spinach and cook until wilted.",
+      "Knead atta with water, roll into rotis, and cook on stove."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Paneer Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 30,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 100,
+       "preparation": "none"
+      },
+      {
+       "name": "paneer",
+       "grams": 115,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "banana",
+       "grams": 50,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil milk in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in crumbled paneer and sliced banana.",
+      "Serve warm."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 400,
+       "preparation": "none"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 10,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Top with peanut butter and mix well."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 40,
+       "preparation": "soaked"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 50,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Boil soaked chickpeas in a pot until tender.",
+      "Cook basmati rice in a separate pot.",
+      "Heat olive oil in a pan, saut\u00e9 diced tomatoes, and mix with chickpeas.",
+      "Serve chickpea mixture over rice."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Plant-based protein lunch. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 300,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water.",
+      "Boil on stove for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Masoor Dal and Roti",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 30,
+       "preparation": "dough"
+      },
+      {
+       "name": "spinach",
+       "grams": 95,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal and spinach in a pot with water until soft.",
+      "Temper with ghee.",
+      "Knead atta, roll into rotis, and cook on stove.",
+      "Serve dal with hot rotis."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Cozy lentil dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Paneer Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 30,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 100,
+       "preparation": "none"
+      },
+      {
+       "name": "paneer",
+       "grams": 105,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "banana",
+       "grams": 50,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil milk in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in crumbled paneer and sliced banana.",
+      "Serve warm."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 400,
+       "preparation": "none"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 10,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Top with peanut butter and mix well."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 30,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Boil toor dal and diced tomato in a pot with water until soft.",
+      "Cook basmati rice in a separate pot.",
+      "Mix ghee into the hot dal.",
+      "Serve dal over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic dal chawal."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 300,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water.",
+      "Boil on stove for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Spinach Stew with Roti",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 40,
+       "preparation": "soaked"
+      },
+      {
+       "name": "spinach",
+       "grams": 200,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 30,
+       "preparation": "dough"
+      }
+     ],
+     "steps": [
+      "Boil soaked chickpeas until tender.",
+      "Heat olive oil in a pan, add chopped spinach and cooked chickpeas, simmer briefly.",
+      "Knead atta, roll into rotis, and cook on stove.",
+      "Serve stew with hot rotis."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty vegetarian dinner. Time raised to 50 min: chickpeas dry needs at least that long."
+    }
+   ]
+  }
+ ]
+}

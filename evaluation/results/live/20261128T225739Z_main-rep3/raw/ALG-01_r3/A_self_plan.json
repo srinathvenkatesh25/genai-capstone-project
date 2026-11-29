@@ -1,0 +1,483 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil 300 ml water in a pot on the stove.",
+      "Add rolled oats and stir continuously for 5 minutes.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Healthy dairy-free breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of boiling water.",
+      "Cook for 10 minutes for hard-boiled eggs.",
+      "Cool under cold water, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice with water on the stove until done.",
+      "Heat olive oil in a pan on the stove.",
+      "Add diced chicken breast and cook until browned.",
+      "Add chopped tomato and spices, cooking until chicken is done.",
+      "Serve chicken over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple chicken and rice meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Spread peanut butter evenly over the warm toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Masoor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse masoor dal and boil with water and salt in a pot until soft.",
+      "Cook basmati rice in a separate pot.",
+      "Heat olive oil in a small pan, fry chopped onion until golden, and stir into the cooked dal.",
+      "Serve hot dal with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting lentil dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil 300 ml water in a pot on the stove.",
+      "Add rolled oats and stir continuously for 5 minutes.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Healthy dairy-free breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of boiling water.",
+      "Cook for 10 minutes for hard-boiled eggs.",
+      "Cool under cold water, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice with water on the stove until done.",
+      "Heat olive oil in a pan on the stove.",
+      "Add diced chicken breast and cook until browned.",
+      "Add chopped tomato and spices, cooking until chicken is done.",
+      "Serve chicken over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple chicken and rice meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Spread peanut butter evenly over the warm toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moor Dal and Roti",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 100.0,
+       "preparation": "flour"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil moong dal in a pot with water until soft.",
+      "Heat olive oil in a pan, fry onion, and mix into dal.",
+      "Knead atta with water into dough, roll into rotis, and cook on a hot pan.",
+      "Serve warm rotis with dal."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light lentil dinner with flatbread."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil 300 ml water in a pot on the stove.",
+      "Add rolled oats and stir continuously for 5 minutes.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Healthy dairy-free breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of boiling water.",
+      "Cook for 10 minutes for hard-boiled eggs.",
+      "Cool under cold water, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice with water on the stove until done.",
+      "Heat olive oil in a pan on the stove.",
+      "Add diced chicken breast and cook until browned.",
+      "Add chopped tomato and spices, cooking until chicken is done.",
+      "Serve chicken over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple chicken and rice meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Spread peanut butter evenly over the warm toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Curry and Rice",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil soaked chickpeas in a pot until tender.",
+      "Cook basmati rice in another pot.",
+      "Heat olive oil in a pan, saut\u00e9 onion and tomato, then add cooked chickpeas and spices.",
+      "Simmer for 10 minutes and serve with rice."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegan dinner."
+    }
+   ]
+  }
+ ]
+}

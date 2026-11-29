@@ -1,0 +1,487 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Masala Omelette with Whole Wheat Bread",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 85,
+       "preparation": "beaten"
+      },
+      {
+       "name": "onion",
+       "grams": 40,
+       "preparation": "finely chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 40,
+       "preparation": "diced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan over medium heat.",
+      "Saut\u00e9 chopped onion and tomato until soft.",
+      "Pour beaten eggs over the vegetables and cook until set.",
+      "Serve hot with whole wheat bread slices."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 100,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 115,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop greek yogurt into a bowl.",
+      "Top with banana slices and mix."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Basmati Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 55,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 115,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 5.0,
+       "preparation": "ground"
+      },
+      {
+       "name": "turmeric",
+       "grams": 3.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Place moong dal, basmati rice, turmeric, and water in the pressure cooker.",
+      "Cook for 3 whistles and let pressure release naturally.",
+      "Temper with ghee and cumin powder before serving."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "pressure_cooker"
+     ],
+     "notes": "Comforting khichdi style meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Spiced Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60,
+       "preparation": "toasted"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread.",
+      "Spread peanut butter evenly over the toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 75,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 90,
+       "preparation": "washed"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "garam_masala",
+       "grams": 3.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 sliced onion until translucent.",
+      "Add paneer cubes and cook until lightly browned.",
+      "Add spinach and garam masala, stirring until spinach wilts."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light dinner with paneer."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 75,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 245,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 120,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot on the stove.",
+      "Cook over medium heat for 5 minutes until thickened.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fiber-rich start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Plain",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 90,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Serve greek yogurt in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Masoor Dal and Basmati Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 75,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 120,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 5.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Add masoor dal, basmati rice, and water to the pressure cooker.",
+      "Cook for 3 whistles.",
+      "Temper with ghee and cumin powder."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "pressure_cooker"
+     ],
+     "notes": "Red lentil and rice combo."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 85,
+       "preparation": "boiled"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot of water on the stove for 9 minutes.",
+      "Shell and serve."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea and Spinach Curry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 90,
+       "preparation": "soaked"
+      },
+      {
+       "name": "spinach",
+       "grams": 95,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 80,
+       "preparation": "pureed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "curry_powder",
+       "grams": 5.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Pressure cook soaked chickpeas until tender.",
+      "Heat olive oil in a pan and add tomato puree and curry powder.",
+      "Add cooked chickpeas and spinach, simmering until spinach is cooked."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "pressure_cooker",
+      "stove"
+     ],
+     "notes": "High protein vegetarian meal."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs with Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 130,
+       "preparation": "beaten"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan.",
+      "Pour beaten eggs and scramble until just set.",
+      "Serve with whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 125,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple fruit."
+    },
+    {
+     "slot": "lunch",
+     "title": "Toor Dal and Basmati Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 75,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 90,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 5.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Cook toor dal and basmati rice together in a pressure cooker with water for 3 whistles.",
+      "Temper with ghee and cumin powder."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "pressure_cooker"
+     ],
+     "notes": "Traditional dal chawal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Rice Cakes",
+     "ingredients": [
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 40,
+       "preparation": "toasted"
+      }
+     ],
+     "steps": [
+      "Toast bread slices.",
+      "Spread peanut butter on top."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick evening bite."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 110,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 150,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "garam_masala",
+       "grams": 3.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan and saut\u00e9 chopped onions.",
+      "Add chopped tomatoes and cook until pulpy.",
+      "Add paneer cubes and garam masala, simmering for 5 minutes."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Rich paneer dinner."
+    }
+   ]
+  }
+ ]
+}

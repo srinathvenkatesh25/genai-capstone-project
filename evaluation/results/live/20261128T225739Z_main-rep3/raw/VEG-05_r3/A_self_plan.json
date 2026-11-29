@@ -1,0 +1,442 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt with Honey and Walnuts",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 350.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "High protein vegetarian breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Oatmeal Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a bowl.",
+      "Microwave for 3 minutes."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick fiber boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Chickpea Salad",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 100.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "lemon",
+       "grams": 30.0,
+       "preparation": "juiced"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Combine boiled chickpeas, diced tomato, and onion in a bowl.",
+      "Drizzle with olive oil and lemon juice.",
+      "Mix well and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [],
+     "notes": "Fresh Mediterranean flavors."
+    },
+    {
+     "slot": "evening",
+     "title": "Paneer Snack",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 100.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Pan-fry paneer cubes until golden brown."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein-rich snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Soup with Bread",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pot on the stove and saute onion.",
+      "Add masoor dal and water, then simmer until soft.",
+      "Serve warm with whole wheat bread."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Whisk eggs in a bowl.",
+      "Heat olive oil in a pan on the stove and scramble eggs.",
+      "Serve over whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Peel and eat banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple energy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chickpeas_dry",
+       "grams": 100.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove.",
+      "Toss boiled chickpeas with diced tomato and olive oil in a pan.",
+      "Serve chickpea mixture over cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Filling midday meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Plain",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Stir-Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove and saute onion.",
+      "Add paneer cubes and cook until browned.",
+      "Add spinach and stir until wilted."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Low-carb high-protein dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Milk and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a bowl.",
+      "Microwave for 3 minutes.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Warm and comforting."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove for 10 minutes, then peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Portable protein."
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Rice Bowl",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice and masoor dal in separate pots on the stove.",
+      "Heat olive oil in a pan, saute onion, and mix with cooked dal and rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic comfort food combo."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt with Honey",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Portion yogurt into a bowl and serve."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Curry with Bread",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 200.0,
+       "preparation": "blended"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add blended tomato and simmer into a sauce.",
+      "Add paneer cubes, cook for 5 minutes, and serve with whole wheat bread."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Flavorful vegetarian dinner."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Egg Whites",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 45.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg_white",
+       "grams": 170.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 145.0,
+       "preparation": "cold"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a microwave-safe bowl.",
+      "Microwave for 2 minutes on high.",
+      "Stir in egg whites and microwave for another 2 minutes, stirring every minute.",
+      "Let cool slightly and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick high protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 230.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Slice banana on top."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 235.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 45.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with water according to package instructions.",
+      "Heat olive oil in a pan on the stove over medium heat.",
+      "Add diced chicken breast and cook until fully browned and cooked through.",
+      "Stir in spinach until wilted.",
+      "Serve chicken and spinach over the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Batch cook extra rice for Tuesday."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 115.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove and bring to a boil.",
+      "Boil for 10 minutes, then cool in cold water and peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Vegetable Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 125.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Heat olive_oil in a pan on the stove over medium heat.",
+      "Add paneer cubes and fry until lightly golden.",
+      "Add chopped tomato and spinach.",
+      "Cook until tomatoes soften and spinach wilts, then serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Vegetarian dinner option."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Egg Whites",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 45.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg_white",
+       "grams": 170.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 145.0,
+       "preparation": "cold"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a microwave-safe bowl.",
+      "Microwave for 2 minutes on high.",
+      "Stir in egg whites and microwave for another 2 minutes, stirring every minute.",
+      "Let cool slightly and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick high protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 230.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Slice banana on top."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 235.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 45.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with water according to package instructions.",
+      "Heat olive oil in a pan on the stove over medium heat.",
+      "Add diced chicken breast and cook until fully browned and cooked through.",
+      "Stir in spinach until wilted.",
+      "Serve chicken and spinach over the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated lunch for ease."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 115.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove and bring to a boil.",
+      "Boil for 10 minutes, then cool in cold water and peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Vegetable Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 125.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Heat olive_oil in a pan on the stove over medium heat.",
+      "Add paneer cubes and fry until lightly golden.",
+      "Add chopped tomato and spinach.",
+      "Cook until tomatoes soften and spinach wilts, then serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Vegetarian dinner option."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Egg Whites",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 45.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg_white",
+       "grams": 170.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 145.0,
+       "preparation": "cold"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a microwave-safe bowl.",
+      "Microwave for 2 minutes on high.",
+      "Stir in egg whites and microwave for another 2 minutes, stirring every minute.",
+      "Let cool slightly and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick high protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 230.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Slice banana on top."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 235.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 45.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with water according to package instructions.",
+      "Heat olive oil in a pan on the stove over medium heat.",
+      "Add diced chicken breast and cook until fully browned and cooked through.",
+      "Stir in spinach until wilted.",
+      "Serve chicken and spinach over the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated lunch for ease."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 115.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove and bring to a boil.",
+      "Boil for 10 minutes, then cool in cold water and peel."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Vegetable Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 125.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Heat olive_oil in a pan on the stove over medium heat.",
+      "Add paneer cubes and fry until lightly golden.",
+      "Add chopped tomato and spinach.",
+      "Cook until tomatoes soften and spinach wilts, then serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Vegetarian dinner option."
+    }
+   ]
+  }
+ ]
+}

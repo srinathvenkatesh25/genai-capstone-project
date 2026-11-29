@@ -1,0 +1,434 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Spinach",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 110.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Add spinach and cook until wilted.",
+      "3. Pour in beaten eggs and scramble until set."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Almonds",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 100.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Scoop yogurt into a bowl.",
+      "2. Eat directly."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 90.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 160.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Boil water and cook white_rice until tender.",
+      "2. Heat olive_oil in a pan, add chicken_breast_boneless_skinless and cook through.",
+      "3. Add tomato and mix with cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple one-pan lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 85.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Boil water in a pot.",
+      "2. Add eggs and cook for 10 minutes.",
+      "3. Peel and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy evening protein."
+    },
+    {
+     "slot": "dinner",
+     "title": "Pan Seared Chicken with Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 90.0,
+       "preparation": "fillet"
+      },
+      {
+       "name": "white_rice",
+       "grams": 160.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook white_rice on the stove.",
+      "2. Pan sear chicken_breast_boneless_skinless in olive_oil until golden and cooked.",
+      "3. Serve together."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Italian inspired simple dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Spinach",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 105.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Add spinach and cook until wilted.",
+      "3. Pour in beaten eggs and scramble until set."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Almonds",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 100.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Scoop yogurt into a bowl.",
+      "2. Eat directly."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 90.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 155.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Boil water and cook white_rice until tender.",
+      "2. Heat olive_oil in a pan, add chicken_breast_boneless_skinless and cook through.",
+      "3. Add tomato and mix with cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple one-pan lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 80.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Boil water in a pot.",
+      "2. Add eggs and cook for 10 minutes.",
+      "3. Peel and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy evening protein."
+    },
+    {
+     "slot": "dinner",
+     "title": "Tomato Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 90.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 155.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 155.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Cook white_rice.",
+      "2. Saut\u00e9 chicken in olive oil.",
+      "3. Add chopped tomato and simmer, then mix with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Omelet with Tomato",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 125.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Add diced tomato and cook for two minutes.",
+      "3. Pour in beaten eggs and cook until firm."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple egg breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Plain Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "plain_yogurt",
+       "grams": 155.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Scoop yogurt into a bowl.",
+      "2. Consume immediately."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Light yogurt snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Tomato Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 130.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 135.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Cook white rice in a pot with water until tender.",
+      "2. Heat olive oil in a pan, add chicken and cook through.",
+      "3. Stir in diced tomatoes and mix with the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Italian style chicken rice."
+    },
+    {
+     "slot": "evening",
+     "title": "Microwave Potato",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Pierce the potato with a fork multiple times.",
+      "2. Microwave on high for 6 minutes until tender."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick evening potato snack. Time raised to 15 min: potato needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Pan Seared Chicken with Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 115.0,
+       "preparation": "fillet"
+      },
+      {
+       "name": "white_rice",
+       "grams": 140.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook white_rice on the stove.",
+      "2. Pan sear chicken_breast_boneless_skinless in olive_oil until golden and cooked.",
+      "3. Serve together."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Italian inspired simple dinner."
+    }
+   ]
+  }
+ ]
+}

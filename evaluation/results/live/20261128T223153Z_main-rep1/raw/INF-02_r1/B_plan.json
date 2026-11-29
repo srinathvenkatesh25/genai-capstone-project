@@ -1,0 +1,158 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 30,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 15,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 50,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter until melted.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and energizing vegan breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Apple and Almond Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 60,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Wash the fruit.",
+      "Enjoy raw."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Tofu Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 200,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with water.",
+      "Saut\u00e9 spinach in a pan with olive oil for 3 minutes.",
+      "Combine rice and spinach in a bowl and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and quick vegan lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 25,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 2.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Preheat the oven.",
+      "Toss boiled chickpeas with olive oil and cumin powder.",
+      "Spread on a sheet pan and bake for 15 minutes."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Crunchy snack. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Soup with Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 60,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 25,
+       "preparation": "dry"
+      },
+      {
+       "name": "onion",
+       "grams": 25,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Rinse masoor dal and basmati rice.",
+      "Heat olive oil in a pot and saut\u00e9 diced onion.",
+      "Add masoor dal, water, and cook until tender.",
+      "Serve the dal alongside cooked basmati rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting vegan dinner."
+    }
+   ]
+  }
+ ]
+}

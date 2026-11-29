@@ -1,0 +1,436 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 120,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 85,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Crack eggs into a bowl and whisk them.",
+      "Pour eggs into the pan and stir until scrambled.",
+      "Toast the whole wheat bread slices.",
+      "Serve scrambled eggs with toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple and high protein start to the day."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 135,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Peel the banana.",
+      "Spread peanut butter on banana bites or dip directly."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 140,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 20,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a rice cooker with water.",
+      "Heat olive oil in a pan over medium heat.",
+      "Add diced chicken breast to the pan.",
+      "Cook chicken until browned and fully cooked through.",
+      "Serve chicken over cooked white rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Classic high protein meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 120,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop greek yogurt into a bowl.",
+      "Enjoy chilled."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein rich snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Potato and Chicken",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 230,
+       "preparation": "cubed"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 75,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Place cubed potato in a microwave safe bowl with a splash of water.",
+      "Cover and microwave for 5 minutes until tender.",
+      "Toss cubed chicken with olive oil in another microwave safe dish.",
+      "Microwave chicken for 4 minutes until cooked.",
+      "Combine potatoes and chicken, then serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Easy one appliance dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 65,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 240,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Stir in peanut butter until melted and smooth.",
+      "Let cool slightly before eating."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Warm and filling breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 130,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 125,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 120,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in the rice cooker.",
+      "Heat olive oil in a pan and cook diced chicken breast until done.",
+      "Serve chicken over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Repeat favorite for convenience."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 165,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Portion Greek yogurt into a bowl.",
+      "Eat with a spoon."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Egg and Potato Skillet",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 140,
+       "preparation": "whole"
+      },
+      {
+       "name": "potato",
+       "grams": 215,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Add diced potato and cook until soft and browned.",
+      "Crack eggs directly into the pan over the potatoes.",
+      "Scramble everything together until eggs are cooked.",
+      "Serve warm."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty dinner skillet."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 90,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan.",
+      "Whisk and scramble eggs in the pan.",
+      "Toast whole wheat bread.",
+      "Serve together."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent morning protein."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 40,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 15,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 65,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast the bread slice.",
+      "Spread peanut butter on top.",
+      "Arrange banana slices over the peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "toaster"
+     ],
+     "notes": "Snack toast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 160,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 20,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white rice using the rice cooker.",
+      "Cook diced chicken breast in a pan with olive oil.",
+      "Combine and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 100,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Serve greek yogurt in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Chicken and Potato",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 90,
+       "preparation": "cubed"
+      },
+      {
+       "name": "potato",
+       "grams": 215,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Place cubed potatoes in a microwave safe bowl with water and cover.",
+      "Microwave for 5 minutes.",
+      "Toss chicken in olive oil in another dish and microwave for 4 minutes.",
+      "Mix potatoes and chicken together and eat."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Easy cleanup dinner."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+[
+ "Wednesday lunch ('Chickpea and Spinach Rice Bowl'): takes 50 min, limit is 30 \u2014 simplify or swap it",
+ "Friday lunch ('Chickpea and Tomato Rice'): takes 50 min, limit is 30 \u2014 simplify or swap it",
+ "Sunday lunch ('Chickpea Rice Bowl'): takes 50 min, limit is 30 \u2014 simplify or swap it",
+ "Wednesday evening: 'Greek Yogurt' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Thursday breakfast: 'Oats Bowl with Peanut Butter and Banana' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Thursday mid_morning: 'Greek Yogurt' already appears on Monday, Tuesday, Wednesday \u2014 choose a different meal",
+ "Thursday lunch: 'Chicken Breast and Rice with Spinach' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Thursday evening: 'Boiled Eggs' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Friday evening: 'Greek Yogurt' already appears on Monday, Tuesday, Wednesday, Thursday \u2014 choose a different meal",
+ "Saturday breakfast: 'Oats Bowl with Peanut Butter and Banana' already appears on Monday, Tuesday, Thursday \u2014 choose a different meal",
+ "Saturday mid_morning: 'Greek Yogurt' already appears on Monday, Tuesday, Wednesday, Thursday, Friday \u2014 choose a different meal",
+ "Saturday lunch: 'Chicken Breast and Rice with Spinach' already appears on Monday, Tuesday, Thursday \u2014 choose a different meal",
+ "Saturday evening: 'Boiled Eggs' already appears on Monday, Tuesday, Thursday \u2014 choose a different meal",
+ "Sunday breakfast: 'Scrambled Eggs on Whole Wheat Bread' already appears on Wednesday, Friday \u2014 choose a different meal",
+ "Sunday mid_morning: 'Banana' already appears on Wednesday, Friday \u2014 choose a different meal",
+ "Sunday evening: 'Greek Yogurt' already appears on Monday, Tuesday, Wednesday, Thursday, Friday, Saturday \u2014 choose a different meal"
+]

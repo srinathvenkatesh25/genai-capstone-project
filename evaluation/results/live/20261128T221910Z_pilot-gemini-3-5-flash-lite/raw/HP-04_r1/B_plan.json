@@ -1,0 +1,448 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 25,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 170,
+       "preparation": "liquid"
+      },
+      {
+       "name": "eggs",
+       "grams": 95,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Poach or fry eggs in a separate pan on the stove.",
+      "Top the cooked oats with the eggs and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "High protein quick breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 275,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 65,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Slice banana and place on top."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Simple snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 330,
+       "preparation": "raw"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook rice using the rice cooker.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook chicken breast until fully done.",
+      "Serve chicken alongside rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Solid protein lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Paneer Snack",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 70,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat oil in a pan on the stove.",
+      "Lightly sear paneer cubes until golden."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein bite"
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal and Roti",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 50,
+       "preparation": "dry"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 30,
+       "preparation": "flour"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      }
+     ],
+     "steps": [
+      "Boil moong dal in a pot on the stove until soft.",
+      "Mix atta with water to form a simple dough and roll into rotis.",
+      "Cook rotis on the stove.",
+      "Finish dal with ghee."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner"
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 25,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 170,
+       "preparation": "liquid"
+      },
+      {
+       "name": "eggs",
+       "grams": 95,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Cook eggs in a pan on the stove.",
+      "Serve together."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Repeat breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 275,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 65,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine yogurt and banana in a bowl."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Healthy snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 330,
+       "preparation": "raw"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook rice in the rice cooker.",
+      "Pan sear chicken breast on the stove with olive oil.",
+      "Serve together."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Repeat lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Paneer Snack",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 70,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Sear paneer in a pan with olive oil."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Evening protein"
+    },
+    {
+     "slot": "dinner",
+     "title": "Masoor Dal and Roti",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 45,
+       "preparation": "dry"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 30,
+       "preparation": "flour"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal in a pot on the stove.",
+      "Make simple rotis with atta and water on the stove.",
+      "Top dal with ghee."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple lentil dinner"
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 25,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 170,
+       "preparation": "liquid"
+      },
+      {
+       "name": "eggs",
+       "grams": 95,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Microwave oats and milk.",
+      "Cook eggs on the stove.",
+      "Combine and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Breakfast routine"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 275,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 65,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Mix yogurt and banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Mid-day snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 335,
+       "preparation": "raw"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook rice in the rice cooker.",
+      "Cook chicken breast in a pan on the stove.",
+      "Serve together."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Consistent lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Paneer Snack",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 70,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Pan fry paneer with olive oil."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Evening snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Toor Dal and Roti",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 45,
+       "preparation": "dry"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 30,
+       "preparation": "flour"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      }
+     ],
+     "steps": [
+      "Boil toor dal in a pot on the stove.",
+      "Roll and cook atta rotis on the stove.",
+      "Serve dal with a spoonful of ghee."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty dal dinner"
+    }
+   ]
+  }
+ ]
+}

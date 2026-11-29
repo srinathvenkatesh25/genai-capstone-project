@@ -1,0 +1,494 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Jasmine Rice Porridge with Egg",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "minced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add white rice and onion, and cook until the rice breaks down into porridge.",
+      "Stir in vegetable oil.",
+      "Crack the egg into the boiling porridge and stir gently until cooked."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple Thai style jok."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Thai Chicken Fried Rice",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry cooked"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "egg",
+       "grams": 50.0,
+       "preparation": "beaten"
+      }
+     ],
+     "steps": [
+      "Heat vegetable oil in a pan on the stove.",
+      "Cook diced chicken breast until fully done.",
+      "Add onion and cook until soft.",
+      "Push ingredients to the side and scramble the egg in the pan.",
+      "Add cooked white rice, mix well, and heat through."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic Thai fried rice."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove and boil for 10 minutes.",
+      "Cool, peel, and consume."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Thai Chicken Stir-Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 120.0,
+       "preparation": "dry cooked"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Heat vegetable oil in a pan on the stove.",
+      "Add sliced chicken breast and cook until browned.",
+      "Add onion and spinach, stirring until spinach wilts.",
+      "Serve hot with cooked white rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Savory Thai stir fry."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Rice Soup with Egg",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "minced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add white rice and onion, simmering until soft.",
+      "Stir in vegetable oil.",
+      "Poach the egg directly in the soup."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm morning soup."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Thai Chicken Basil Rice Bowl",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry cooked"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "minced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Heat vegetable oil in a pan on the stove.",
+      "Cook minced chicken breast and onion until browned.",
+      "Stir in chopped spinach until wilted.",
+      "Serve over cooked white rice."
+     ],
+     "prep_minutes": 22,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Inspired by pad kra pao."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove for 10 minutes.",
+      "Shell and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Thai Chicken and Vegetable Stir-Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 120.0,
+       "preparation": "dry cooked"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Heat vegetable oil in a pan on the stove.",
+      "Cook sliced chicken breast until tender.",
+      "Toss in onion and spinach until cooked down.",
+      "Serve warm with cooked white rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Healthy evening meal."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Rice Porridge with Egg",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "minced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add white rice and onion to make a soft porridge.",
+      "Stir in vegetable oil.",
+      "Crack the egg in and stir to cook."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Mid-morning fruit."
+    },
+    {
+     "slot": "lunch",
+     "title": "Thai Chicken Fried Rice",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry cooked"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "egg",
+       "grams": 50.0,
+       "preparation": "beaten"
+      }
+     ],
+     "steps": [
+      "Heat vegetable oil in a pan on the stove.",
+      "Cook diced chicken breast until done.",
+      "Add onion and saut\u00e9.",
+      "Scramble the egg in the pan, then add cooked white rice and mix well."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Satisfying lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove for 10 minutes.",
+      "Peel and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein."
+    },
+    {
+     "slot": "dinner",
+     "title": "Thai Chicken Spinach Stir-Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 120.0,
+       "preparation": "dry cooked"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Heat vegetable oil in a pan on the stove.",
+      "Cook sliced chicken breast until browned.",
+      "Add onion and spinach until wilted.",
+      "Serve with cooked white rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nourishing dinner."
+    }
+   ]
+  }
+ ]
+}

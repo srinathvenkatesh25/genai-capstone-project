@@ -1,0 +1,358 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg and Oats Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 350.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "washed"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pot over the stove.",
+      "Add spinach and saut\u00e9 until wilted.",
+      "Crack eggs into the pot and stir continuously.",
+      "Stir in rolled_oats and cook until eggs are set."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 400.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "uncooked"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook white_rice using the rice cooker.",
+      "Heat olive oil in a pot on the stove.",
+      "Add chicken_breast_boneless_skinless and cook until browned.",
+      "Mix in diced tomato and serve over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Simple lunch bowl."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Skillet",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 300.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "uncooked"
+      },
+      {
+       "name": "ghee",
+       "grams": 20.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "washed"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in the rice cooker.",
+      "Heat ghee in a pot over the stove.",
+      "Add paneer cubes and fry until golden.",
+      "Toss in spinach and cooked rice, mixing well."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Vegetarian dinner option."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 300.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Boil milk_2_percent in a pot on the stove.",
+      "Stir in rolled_oats and cook for five minutes.",
+      "In a separate pan with ghee, fry the egg.",
+      "Serve the egg on top of the cooked oats."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty morning meal."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Spinach Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 400.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "uncooked"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook white_rice using the rice cooker.",
+      "Heat olive oil in a pot over the stove.",
+      "Cook diced chicken_breast_boneless_skinless thoroughly.",
+      "Add spinach and cooked rice, stirring until combined."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 300.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "uncooked"
+      },
+      {
+       "name": "ghee",
+       "grams": 20.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in the rice cooker.",
+      "Melt ghee in a pot on the stove.",
+      "Saut\u00e9 chopped tomato until soft.",
+      "Add paneer cubes and mix with cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Flavorful dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg White and Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg_white",
+       "grams": 350.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 150.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat milk_2_percent in a pot on the stove.",
+      "Add rolled_oats and simmer until thick.",
+      "Pour in egg_white slowly while stirring.",
+      "Drizzle olive_oil on top before serving."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Tomato Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 400.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "uncooked"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in the rice cooker.",
+      "Heat ghee in a pot on the stove.",
+      "Cook chicken_breast_boneless_skinless until done.",
+      "Stir in diced tomato and serve over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Classic chicken lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Rice",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 300.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "uncooked"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 20.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "washed"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in the rice cooker.",
+      "Heat olive_oil in a pot on the stove.",
+      "Brown the paneer cubes.",
+      "Add spinach and cooked rice, combining thoroughly."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Nutritious dinner."
+    }
+   ]
+  }
+ ]
+}

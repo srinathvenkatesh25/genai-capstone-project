@@ -1,0 +1,334 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Protein Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 245,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a microwave safe bowl.",
+      "Microwave on high for 2 minutes.",
+      "Stir in peanut butter and top with banana slices."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick high protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 190,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 95,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook rice in a pot with water until done.",
+      "Heat olive oil in a pan, add diced chicken breast, and cook until browned.",
+      "Add spinach to the pan and wilt for 1 minute.",
+      "Serve chicken and spinach over cooked rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [],
+     "notes": "Simple high protein lunch. Time raised to 15 min: chicken breast boneless skinless needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 140,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 100,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan over medium heat.",
+      "Add paneer cubes and lightly brown them.",
+      "Add chopped spinach and cook until wilted.",
+      "Serve warm with whole wheat bread."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [],
+     "notes": "Easy dinner with paneer."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg White Oatmeal",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 65,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg_white",
+       "grams": 160,
+       "preparation": "liquid"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 155,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 100,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Mix oats, milk, and egg whites in a microwave safe bowl.",
+      "Microwave on high for 3 minutes, stirring halfway through.",
+      "Top with banana slices."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fluffy protein oats."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Thigh Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 230,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 110,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot.",
+      "Heat olive oil in a pan and cook chicken thighs until done.",
+      "Stir in spinach until wilted.",
+      "Serve over rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [],
+     "notes": "Flavorful chicken lunch. Time raised to 15 min: chicken thigh boneless skinless needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Chickpea Curry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 115,
+       "preparation": "soaked"
+      },
+      {
+       "name": "tomato",
+       "grams": 150,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 75,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pot and add chopped tomatoes until soft.",
+      "Add pre-soaked chickpeas and water, simmer until tender.",
+      "Serve with whole wheat bread."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [],
+     "notes": "Plant-based dinner. Time raised to 50 min: chickpeas dry needs at least that long."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100,
+       "preparation": "sliced"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Toast whole wheat bread slices.",
+      "Spread peanut butter evenly over toast.",
+      "Top with banana slices and serve with a glass of milk."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Simple and fast breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 145,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 105,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot.",
+      "Heat olive oil in a pan, cook chopped tomatoes until mushy.",
+      "Add paneer cubes and toss well.",
+      "Serve paneer tomato mix over rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [],
+     "notes": "Vegetarian protein lunch. Time raised to 15 min: basmati rice needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Chicken Breast Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 180,
+       "preparation": "diced"
+      },
+      {
+       "name": "spinach",
+       "grams": 100,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan.",
+      "Add diced chicken breast and cook thoroughly.",
+      "Toss in spinach until wilted.",
+      "Serve with whole wheat bread."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [],
+     "notes": "Light and high protein dinner. Time raised to 15 min: chicken breast boneless skinless needs at least that long."
+    }
+   ]
+  }
+ ]
+}

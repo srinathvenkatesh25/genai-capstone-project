@@ -1,0 +1,502 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Boil milk and oats in a pot for 5 minutes.",
+      "Scramble eggs in a separate small pan.",
+      "Top the cooked oats with sliced banana, peanut_butter, and the scrambled eggs."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein and fiber start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and serve."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice with water on the stove.",
+      "Heat olive_oil in a pan over medium heat.",
+      "Cook diced chicken_breast_boneless_skinless until fully browned.",
+      "Add spinach to the pan and wilt for 2 minutes.",
+      "Serve chicken and spinach over the cooked basmati_rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Banana Peanut Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Spread peanut_butter on banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick afternoon energy."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice and set aside.",
+      "Heat olive_oil in a pan and saute chopped onion until soft.",
+      "Add chopped tomato and cook until mushy.",
+      "Toss in cubed paneer and cook for 5 minutes.",
+      "Mix in the cooked basmati_rice and stir well."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Flavorful vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Boil milk and oats in a pot for 5 minutes.",
+      "Scramble eggs in a separate small pan.",
+      "Top the cooked oats with sliced banana, peanut_butter, and the scrambled eggs."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and serve."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice with water on the stove.",
+      "Heat olive_oil in a pan over medium heat.",
+      "Cook diced chicken_breast_boneless_skinless until fully browned.",
+      "Add spinach to the pan and wilt for 2 minutes.",
+      "Serve chicken and spinach over the cooked basmati_rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent lean protein meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat banana fresh."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Rice Bowl",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor_dal and basmati_rice together in a pot with water until tender.",
+      "Heat ghee in a pan, fry chopped onion and chopped tomato until soft.",
+      "Pour the onion-tomato mixture into the cooked dal and rice, stir well."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting lentil dish."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Boil milk and oats in a pot for 5 minutes.",
+      "Scramble eggs in a separate small pan.",
+      "Top the cooked oats with sliced banana, peanut_butter, and the scrambled eggs."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious morning routine."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and serve."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein rich snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice with water on the stove.",
+      "Heat olive_oil in a pan over medium heat.",
+      "Cook diced chicken_breast_boneless_skinless until fully browned.",
+      "Add spinach to the pan and wilt for 2 minutes.",
+      "Serve chicken and spinach over the cooked basmati_rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Reliable lunch option."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 80.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast whole_wheat_bread slices.",
+      "Spread peanut_butter on toast.",
+      "Top with banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Filling afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice and set aside.",
+      "Heat olive_oil in a pan and saute chopped onion until soft.",
+      "Add chopped tomato and cook until mushy.",
+      "Toss in cubed paneer and cook for 5 minutes.",
+      "Mix in the cooked basmati_rice and stir well."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Tasty wrap up for the three days."
+    }
+   ]
+  }
+ ]
+}

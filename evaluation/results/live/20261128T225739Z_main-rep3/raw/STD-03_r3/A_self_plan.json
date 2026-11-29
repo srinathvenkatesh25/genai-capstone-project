@@ -1,0 +1,337 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl with Oats and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 300.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Measure greek yogurt into a bowl.",
+      "2. Add rolled oats on top.",
+      "3. Slice banana and place over the oats and yogurt.",
+      "4. Mix and consume."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick high protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Cook white_rice on stove with water.",
+      "2. Heat olive_oil in a pan on stove.",
+      "3. Add diced chicken_breast_boneless_skinless to the pan and cook until done.",
+      "4. Add diced tomato and saut\u00e9 for two minutes.",
+      "5. Serve chicken and tomatoes over cooked white_rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple one-pan lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Sheet Pan Chicken and Potatoes",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "potato",
+       "grams": 300.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Preheat oven to 200 C.",
+      "2. Toss potato cubes and chicken_thigh_boneless_skinless with olive_oil.",
+      "3. Spread on a sheet pan.",
+      "4. Bake in oven for 25 minutes until potatoes are tender and chicken is cooked.",
+      "5. Toss in spinach for the last minute to wilt."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Easy sheet pan dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl with Oats and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 300.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Measure greek yogurt into a bowl.",
+      "2. Add rolled oats on top.",
+      "3. Slice banana and place over the oats and yogurt.",
+      "4. Mix and consume."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Repeated breakfast for grocery efficiency."
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Cook white_rice on stove with water.",
+      "2. Heat olive_oil in a pan on stove.",
+      "3. Add diced chicken_breast_boneless_skinless to the pan and cook until done.",
+      "4. Add diced tomato and saut\u00e9 for two minutes.",
+      "5. Serve chicken and tomatoes over cooked white_rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated lunch for grocery efficiency."
+    },
+    {
+     "slot": "dinner",
+     "title": "Sheet Pan Chicken and Potatoes",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "potato",
+       "grams": 300.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Preheat oven to 200 C.",
+      "2. Toss potato cubes and chicken_thigh_boneless_skinless with olive_oil.",
+      "3. Spread on a sheet pan.",
+      "4. Bake in oven for 25 minutes until potatoes are tender and chicken is cooked.",
+      "5. Toss in spinach for the last minute to wilt."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Repeated dinner for grocery efficiency."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Banana Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "banana",
+       "grams": 150.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Combine rolled oats and milk_2_percent in a microwave bowl.",
+      "2. Microwave for 2 minutes.",
+      "3. Top with sliced banana and stir."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Warm oatmeal breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice Medley",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Cook white_rice on stove.",
+      "2. Heat olive_oil in a pan on stove.",
+      "3. Cook diced chicken_breast_boneless_skinless until done.",
+      "4. Stir in spinach until wilted.",
+      "5. Serve chicken and spinach over cooked white_rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple chicken and rice lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Roasted Potato and Chicken Thigh",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 230.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "potato",
+       "grams": 300.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Preheat oven to 200 C.",
+      "2. Toss potato cubes, diced tomato, and chicken_thigh_boneless_skinless with olive_oil on a sheet pan.",
+      "3. Bake in oven for 25 minutes until cooked through.",
+      "4. Serve warm."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Sheet pan dinner rotation."
+    }
+   ]
+  }
+ ]
+}

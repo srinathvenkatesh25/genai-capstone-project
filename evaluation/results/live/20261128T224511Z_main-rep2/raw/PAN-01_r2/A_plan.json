@@ -1,0 +1,458 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 150.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Whisk eggs and pour into the pan to scramble, then set aside.",
+      "Combine rolled oats and milk in a microwave bowl.",
+      "Microwave on high for 2 minutes and serve with eggs."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "Quick protein and carb start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice using the rice cooker.",
+      "Heat vegetable oil in a pan over medium-high heat.",
+      "Add diced chicken breast and cook until browned.",
+      "Stir in spinach until wilted, then serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Balanced meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Potato Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 120.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "potato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil diced potato in a pot until tender, then drain.",
+      "Heat olive oil in a pan over medium heat.",
+      "Saut\u00e9 chopped onion and paneer cubes until golden.",
+      "Add cooked potatoes, toss together, and serve."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 150.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Whisk eggs and scramble them, then set aside.",
+      "Microwave rolled oats with milk for 2 minutes.",
+      "Serve together."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "Repeated breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick fruit."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in the rice cooker.",
+      "Cook diced chicken in a pan with vegetable oil.",
+      "Add spinach until wilted.",
+      "Combine and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Repeated lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse masoor dal and boil in a pot with water until soft.",
+      "Cook basmati rice in the rice cooker.",
+      "Heat ghee in a pan, saut\u00e9 chopped onion, and stir into the cooked dal.",
+      "Serve dal over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Traditional dal dish."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 150.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan and scramble the eggs.",
+      "Microwave rolled oats with milk for 2 minutes.",
+      "Serve together."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "Breakfast favorite."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in the rice cooker.",
+      "Saut\u00e9 chicken breast in vegetable oil until done.",
+      "Add spinach until wilted and serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Repeated lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 150.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Eat greek yogurt from a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Yogurt snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Potato Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 120.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "potato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil diced potatoes until tender.",
+      "Heat olive oil in a pan and cook onions and paneer.",
+      "Mix in potatoes and cook until slightly browned."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat dinner."
+    }
+   ]
+  }
+ ]
+}

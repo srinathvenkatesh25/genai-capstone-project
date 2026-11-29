@@ -1,0 +1,304 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Crack eggs into the pan and scramble until set.",
+      "Toast the bread slices.",
+      "Serve hot eggs with toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and protein-rich start."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with water.",
+      "Heat olive oil in a pan on the stove.",
+      "Add chicken breast cubes and cook until done.",
+      "Serve chicken over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple high-protein meal."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Add paneer cubes and lightly brown them.",
+      "Add spinach and cook until wilted.",
+      "Combine well and serve warm."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and nutritious dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats with Milk and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a pot on the stove.",
+      "Cook for 5 minutes until thick.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy oatmeal breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Thigh Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook chicken thighs until golden and cooked through.",
+      "Serve chicken over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Flavorful chicken lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Rinse moong dal and basmati rice together.",
+      "Add to a pot with water and cook on the stove until tender.",
+      "Stir in ghee before serving."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting lentil dish."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg White Omelet",
+     "ingredients": [
+      {
+       "name": "egg_white",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Pour in egg whites and cook into an omelet.",
+      "Toast the bread slices.",
+      "Serve together."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Lean protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "cooked"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Fry paneer cubes until golden.",
+      "Add cooked basmati rice and stir well.",
+      "Serve hot."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick paneer stir fry."
+    },
+    {
+     "slot": "dinner",
+     "title": "Masoor Dal with Spinach",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal in a pot on the stove until soft.",
+      "Add spinach and cook until wilted.",
+      "Temper with ghee and serve."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nourishing dal and greens."
+    }
+   ]
+  }
+ ]
+}

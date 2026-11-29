@@ -1,0 +1,411 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a microwave-safe bowl.",
+      "Microwave on high for 2 minutes.",
+      "Stir in peanut butter until melted and combined."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick high protein start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 150.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white rice on the stove with water according to package instructions.",
+      "Heat olive oil in a pan over medium heat.",
+      "Add chicken breast and cook for 8 minutes per side until fully cooked.",
+      "Serve chicken over cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic protein and carb meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Hard Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 100.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water and bring to a boil on the stove.",
+      "Boil for 10 minutes, then transfer to cold water before peeling."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Turkey and Potato Hash",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 120.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "potato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Microwave diced potato for 5 minutes to soften.",
+      "Heat olive oil in a pan over medium heat.",
+      "Add ground chicken and cook until browned.",
+      "Add softened potato to the pan and cook for another 5 minutes."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Savory dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a microwave-safe bowl.",
+      "Microwave on high for 2 minutes.",
+      "Stir in peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeat breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 150.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white rice on the stove.",
+      "Heat olive oil in a pan and cook chicken breast until done.",
+      "Serve together."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Hard Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 100.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove for 10 minutes."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Afternoon protein."
+    },
+    {
+     "slot": "dinner",
+     "title": "Ground Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 130.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white rice on the stove.",
+      "Heat olive oil in a pan over medium heat.",
+      "Cook ground chicken until browned and cooked through.",
+      "Serve chicken over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy dinner bowl."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a bowl.",
+      "Microwave for 2 minutes and mix in peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick energy."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Potato",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 140.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "potato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Microwave diced potato for 5 minutes.",
+      "Heat olive oil in a pan over medium heat.",
+      "Cook chicken breast until done, and sear the potato until golden."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Hard Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 100.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Boil eggs in water for 10 minutes."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken and Rice Stir",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 130.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white rice on the stove.",
+      "Heat olive oil in a pan and cook diced chicken breast until fully browned.",
+      "Mix chicken with the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and easy dinner."
+    }
+   ]
+  }
+ ]
+}

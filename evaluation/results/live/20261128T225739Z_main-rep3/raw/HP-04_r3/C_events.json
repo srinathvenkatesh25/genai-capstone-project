@@ -1,0 +1,44 @@
+[
+ {
+  "at": "2026-11-28T23:02:30.599+00:00",
+  "t_s": 0.001,
+  "type": "run.progress",
+  "run_id": "run_3f2259974811",
+  "node": "plan",
+  "message": "Planning 3 days\u2026"
+ },
+ {
+  "at": "2026-11-28T23:02:30.610+00:00",
+  "t_s": 0.012,
+  "type": "run.progress",
+  "run_id": "run_3f2259974811",
+  "node": "solve",
+  "message": "Portions sized to hit calories and protein"
+ },
+ {
+  "at": "2026-11-28T23:02:30.611+00:00",
+  "t_s": 0.013,
+  "type": "run.progress",
+  "run_id": "run_3f2259974811",
+  "node": "validate",
+  "message": "5 problem(s) found"
+ },
+ {
+  "at": "2026-11-28T23:02:30.612+00:00",
+  "t_s": 0.014,
+  "type": "run.progress",
+  "run_id": "run_3f2259974811",
+  "node": "repair",
+  "message": "Repair round 1/3"
+ },
+ {
+  "at": "2026-11-28T23:02:32.847+00:00",
+  "t_s": 2.249,
+  "type": "run.failed",
+  "run_id": "run_3f2259974811",
+  "error": "llm_quota_exceeded",
+  "detail": [
+   "no model available \u2014 gemini-3.5-flash-lite: overloaded. Wait, or add entries to LLM_FALLBACKS in .env."
+  ]
+ }
+]

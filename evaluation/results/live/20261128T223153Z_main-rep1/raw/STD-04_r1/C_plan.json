@@ -1,0 +1,161 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Huevos Rancheros Scramble",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 160.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a skillet on the stove over medium heat.",
+      "Add onion and tomato, saut\u00e9 until soft.",
+      "Crack eggs directly into the skillet.",
+      "Scramble everything together until cooked through."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple skillet breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Peanut Butter Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 145.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Peel the banana and slice it.",
+      "Spread peanut butter on the banana slices or dip them."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 170.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook white_rice using the rice cooker.",
+      "Heat olive oil in a skillet on the stove over medium-high heat.",
+      "Add chicken_breast_boneless_skinless and cook until fully done.",
+      "Serve chicken over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Mexican-inspired protein and rice bowl."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 160.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "One-Pot Chicken and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 130.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 170.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "minced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pot on the stove.",
+      "Saut\u00e9 onion and chicken_thigh_boneless_skinless until chicken browns.",
+      "Add white_rice, diced tomato, and water.",
+      "Cover and simmer until rice absorbs all liquid and cooks through."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting one-pot meal."
+    }
+   ]
+  }
+ ]
+}

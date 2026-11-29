@@ -1,0 +1,442 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "eggs",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a microwave-safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Crack eggs into a separate small bowl, beat slightly, and microwave for 90 seconds, stirring once.",
+      "Mix eggs into the cooked oats."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and protein-rich breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Add rice and double water to a rice cooker and start.",
+      "Heat olive oil in a pan on the stove over medium-high heat.",
+      "Season chicken breast and cook in the pan for 8 minutes per side until fully done.",
+      "Serve chicken alongside cooked basmati rice."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple staple meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs and Milk",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 100.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water and boil on the stove for 10 minutes.",
+      "Cool, peel, and eat alongside a glass of milk."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy afternoon refuel."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 180.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice using the rice cooker.",
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 chopped tomatoes and paneer cubes until golden and soft.",
+      "Serve paneer tomato mixture over cooked rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Comforting end to the day."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a bowl.",
+      "Microwave on high for 3 minutes.",
+      "Let cool slightly before eating."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast morning oats."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Eat yogurt from a bowl."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Thigh and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in the rice cooker.",
+      "Heat olive oil in a pan on the stove over medium heat.",
+      "Cook chicken thighs for 8 minutes per side until cooked through.",
+      "Serve hot with rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Juicy chicken thighs."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove for 10 minutes.",
+      "Shell and consume."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Rice Stir",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 180.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Start basmati rice in the rice cooker.",
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 sliced onions until translucent, then add paneer cubes.",
+      "Cook until paneer is lightly browned and serve over rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Savory dinner option."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg Scramble with Milk",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Beat eggs in a bowl.",
+      "Heat olive oil in a pan on the stove over medium heat.",
+      "Pour in eggs and scramble gently until set.",
+      "Serve with a glass of milk."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Put yogurt in a bowl and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Mid-morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice Lunch",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 220.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in the rice cooker.",
+      "Pan-sear chicken breast in olive oil on the stove until fully cooked.",
+      "Serve together."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Reliable lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Milk and Oats Snack",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 40.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Mix oats and milk in a microwave-safe container.",
+      "Heat in the microwave for 2 minutes and consume."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Light evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Rice",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 180.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice using the rice cooker.",
+      "Heat olive oil in a pan on the stove and cook chopped tomatoes until pulpy.",
+      "Add paneer cubes and toss until warm.",
+      "Mix with cooked rice and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Hearty dinner."
+    }
+   ]
+  }
+ ]
+}

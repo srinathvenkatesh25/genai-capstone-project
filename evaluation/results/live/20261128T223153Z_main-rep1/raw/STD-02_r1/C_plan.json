@@ -1,0 +1,1053 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Milk and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 245.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 95.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Bring to a gentle boil on the stove over medium heat.",
+      "Simmer for 5 minutes until thick, stirring occasionally.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and energizing breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 205.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and enjoy."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 185.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "cooking"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker with appropriate water.",
+      "Heat olive oil in a pan on the stove over medium-high heat.",
+      "Add diced chicken breast and cook until browned and fully done.",
+      "Stir in spinach until wilted.",
+      "Serve chicken and spinach over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple balanced meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove.",
+      "Bring to a boil and cook for 9 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 115.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "cooking"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker.",
+      "Heat vegetable oil in a pan on the stove.",
+      "Add paneer cubes and fry lightly.",
+      "Add chopped tomato and cook until soft.",
+      "Mix in cooked rice and combine well."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Vegetarian dinner option."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Milk and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 245.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 95.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Bring to a gentle boil on the stove over medium heat.",
+      "Simmer for 5 minutes until thick, stirring occasionally.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated breakfast for ease."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 205.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and enjoy."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 185.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "cooking"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker with appropriate water.",
+      "Heat olive oil in a pan on the stove over medium-high heat.",
+      "Add diced chicken breast and cook until browned and fully done.",
+      "Stir in spinach until wilted.",
+      "Serve chicken and spinach over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove.",
+      "Bring to a boil and cook for 9 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 115.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "cooking"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker.",
+      "Heat vegetable oil in a pan on the stove.",
+      "Add paneer cubes and fry lightly.",
+      "Add chopped tomato and cook until soft.",
+      "Mix in cooked rice and combine well."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 170.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 75.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "butter",
+       "grams": 10.0,
+       "preparation": "pat"
+      }
+     ],
+     "steps": [
+      "Crack eggs into a bowl and whisk lightly.",
+      "Heat butter in a pan on the stove over medium heat.",
+      "Pour in eggs and scramble until just set.",
+      "Toast the whole wheat bread.",
+      "Serve scrambled eggs over the toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Apple and Cottage Cheese",
+     "ingredients": [
+      {
+       "name": "apple",
+       "grams": 145.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "curd",
+       "grams": 155.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Portion curd into a bowl.",
+      "Serve with apple slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Soup with Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "brown_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook brown_rice in a rice cooker.",
+      "Rinse masoor_dal and add to a pot with water and onion.",
+      "Simmer on the stove until lentils are soft.",
+      "Stir in ghee and serve over rice."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Lunch Time raised to 30 min: brown rice needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt with Berries",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 195.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop greek yogurt into a bowl and enjoy."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken Thigh Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_thigh_boneless_skinless",
+       "grams": 235.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "broccoli",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "cooking"
+      },
+      {
+       "name": "white_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a rice cooker.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook chicken thigh pieces until browned.",
+      "Add broccoli and cook until tender.",
+      "Serve over white rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Dinner"
+    }
+   ]
+  },
+  {
+   "day": "Thursday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oat Porridge with Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 20.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 420.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "honey",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot on the stove.",
+      "Bring to a simmer and cook for 5 minutes.",
+      "Stir in honey and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs and Salt",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 255.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove for 9 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 45.0,
+       "preparation": "canned"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 20.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "cooking"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker.",
+      "Heat olive_oil in a pan, add tomato and canned chickpeas.",
+      "Warm through for 5 minutes.",
+      "Serve warm over rice."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Lunch simplified to under 30 minutes using canned chickpeas Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 45.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 10.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Peel banana and dip into peanut butter."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 270.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 230.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "cooking"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 30.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Add spinach and cook until wilted.",
+      "Add paneer cubes and warm through.",
+      "Serve with whole wheat bread."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Dinner"
+    }
+   ]
+  },
+  {
+   "day": "Friday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg White Omelet",
+     "ingredients": [
+      {
+       "name": "egg_white",
+       "grams": 135.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 90.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "cooking"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove over medium heat.",
+      "Pour in egg whites and cook into an omelet.",
+      "Toast whole wheat bread and serve together."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt plain",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 160.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 140.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 125.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "cooking"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker.",
+      "Heat vegetable oil in a pan on the stove.",
+      "Cook chicken and onion until chicken is done.",
+      "Serve over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Hard Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 115.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove for 9 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Dal with Roti",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 110.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 105.0,
+       "preparation": "flour"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "cooking"
+      }
+     ],
+     "steps": [
+      "Boil moong_dal in a pot with water until tender.",
+      "Mix atta with water to form dough, shape into simple rotis, and cook on a hot pan.",
+      "Drizzle ghee over dal and serve with rotis."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Dinner"
+    }
+   ]
+  },
+  {
+   "day": "Saturday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Milk and Cornflakes",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 280.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 105.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Pour milk into a bowl.",
+      "Add banana slices and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Cottage Cheese Bowl",
+     "ingredients": [
+      {
+       "name": "curd",
+       "grams": 165.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Serve curd in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Turkey or Chicken Rice",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 260.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 85.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "cooking"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a rice cooker.",
+      "Heat olive oil in a pan, cook ground_chicken with tomato until browned.",
+      "Serve chicken over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 180.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Enjoy Greek yogurt in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 175.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 120.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "butter",
+       "grams": 10.0,
+       "preparation": "pat"
+      },
+      {
+       "name": "brown_rice",
+       "grams": 85.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "Cook brown_rice in a rice cooker.",
+      "Melt butter in a pan, add chopped tomato and cook down.",
+      "Add paneer cubes and warm through.",
+      "Serve over brown rice."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Dinner Time raised to 30 min: brown rice needs at least that long."
+    }
+   ]
+  },
+  {
+   "day": "Sunday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs and Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 140.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 75.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "butter",
+       "grams": 10.0,
+       "preparation": "pat"
+      }
+     ],
+     "steps": [
+      "Whisk eggs and scramble in a pan with butter.",
+      "Toast bread and serve together."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 115.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Peel and eat banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 95.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker.",
+      "Boil toor_dal in a pot with water until tender.",
+      "Pour ghee over cooked dal and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Apple and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "apple",
+       "grams": 140.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 15.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Slice the apple and serve with peanut butter for dipping."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Snack replaced to avoid duplicate Greek yogurt"
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken Breast Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 320.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "broccoli",
+       "grams": 105.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "cooking"
+      },
+      {
+       "name": "white_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a rice cooker.",
+      "Heat olive oil in a pan, cook chicken until done.",
+      "Add broccoli and stir fry until tender.",
+      "Serve over white rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Dinner"
+    }
+   ]
+  }
+ ]
+}

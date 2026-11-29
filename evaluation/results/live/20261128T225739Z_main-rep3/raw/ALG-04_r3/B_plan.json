@@ -1,0 +1,462 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Banana Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 220,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 90,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a microwave-safe bowl.",
+      "Microwave on high for 2 minutes.",
+      "Stir in peanut butter and top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and protein-boosted oatmeal."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Paneer Snack",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 70,
+       "preparation": "cubed"
+      }
+     ],
+     "steps": [
+      "Place paneer cubes on a microwave-safe plate.",
+      "Microwave for 1 minute until warm and soft."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple high-protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 60,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 85,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with water until fluffy.",
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 paneer cubes and spinach until paneer is golden.",
+      "Serve paneer and spinach over the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced vegetarian meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 140,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 90,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop Greek yogurt into a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Refreshing high-protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 60,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 50,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse masoor dal and cook in a pot on the stove with water until soft.",
+      "Cook basmati rice on the stove in a separate pot.",
+      "Stir spinach into the hot dal until wilted.",
+      "Top with ghee and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting lentil dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 240,
+       "preparation": "none"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Mix rolled oats and milk in a bowl.",
+      "Microwave for 2 minutes.",
+      "Stir in peanut butter."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast morning fuel."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Paneer Bites",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 95,
+       "preparation": "cubed"
+      }
+     ],
+     "steps": [
+      "Warm paneer in the microwave for 1 minute."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick protein fix."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea and Spinach Rice",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 60,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 60,
+       "preparation": "dry"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove.",
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 pre-boiled chickpeas and spinach.",
+      "Mix with the cooked rice."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Plant-based protein lunch. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt with Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 160,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 90,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Serve Greek yogurt in a bowl topped with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Light afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 75,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 50,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook moong dal in a pot on the stove until tender.",
+      "Cook basmati rice on the stove.",
+      "Combine with a spoon of ghee."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Digestible dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 45,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 235,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 90,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook rolled oats and milk in a microwave for 2 minutes.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple start to the day."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 165,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Enjoy Greek yogurt straight from the bowl."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "High protein."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer and Chickpea Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 90,
+       "preparation": "cubed"
+      },
+      {
+       "name": "chickpeas_dry",
+       "grams": 50,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 50,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove.",
+      "Heat olive oil in a pan on the stove.",
+      "Pan-fry paneer cubes and boiled chickpeas until warm.",
+      "Serve over basmati rice."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Double protein lunch. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 55,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 45,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast whole wheat bread.",
+      "Spread peanut butter and top with banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Filling snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Masoor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 70,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 45,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal on the stove in a pot until cooked.",
+      "Cook basmati rice on the stove in another pot.",
+      "Mix spinach into warm dal, top with ghee, and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm lentil bowl."
+    }
+   ]
+  }
+ ]
+}

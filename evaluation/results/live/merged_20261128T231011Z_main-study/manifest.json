@@ -1,0 +1,90 @@
+{
+  "data_kind": "LIVE",
+  "phase": "main",
+  "run_label": "merged_20261128T231011Z_main-study",
+  "merged_from": [
+    "/Users/kanishkagupta/Downloads/genai-capstone-project/evaluation/results/live/20261128T223153Z_main-rep1",
+    "/Users/kanishkagupta/Downloads/genai-capstone-project/evaluation/results/live/20261128T224511Z_main-rep2",
+    "/Users/kanishkagupta/Downloads/genai-capstone-project/evaluation/results/live/20261128T225739Z_main-rep3"
+  ],
+  "started_at": "2026-11-28T22:31:54.877300+00:00",
+  "finished_at": "2026-11-28T23:10:02.938043+00:00",
+  "model_config": {
+    "label": "gemini-3.5-flash-lite",
+    "model": "gemini-3.5-flash-lite",
+    "base_url_host": "generativelanguage.googleapis.com",
+    "fallbacks_enabled": false,
+    "fallbacks": "",
+    "max_reply_tokens": 16000,
+    "timeout_long_s": 300.0,
+    "days_per_call": 7,
+    "max_calls_per_pipeline_run": 40
+  },
+  "configs": [
+    "A",
+    "B",
+    "C",
+    "A_self"
+  ],
+  "git": {
+    "branch": "checkpoint-4",
+    "commit": "57d3daa8dee368247852ded55e6d93e7cb3e5a6e",
+    "production_code_unmodified": true
+  },
+  "dataset": {
+    "path": "docs/study_materials/benchmark_dataset.json",
+    "version": "1.0.0",
+    "sha256": "1efc36016cad250cf077c877104256eb02a3918328ce1901a4c11d0228050f31"
+  },
+  "evaluation_code_sha256": "9f0dc8095ab6b5867288ff5031af7e60ecbd00ba994c40a4ea13c5bc7ea4a857",
+  "n_scenarios": 30,
+  "repetitions": 3,
+  "repetition_ids": [
+    1,
+    2,
+    3
+  ],
+  "llm_calls_total": 319,
+  "counts": {
+    "expected_records": 360,
+    "observed_records": 360,
+    "groups_planned": 90,
+    "groups_not_run_budget": [],
+    "groups_with_harness_failure": []
+  },
+  "per_run": [
+    {
+      "run": "20261128T223153Z_main-rep1",
+      "repetition_ids": [
+        1
+      ],
+      "llm_calls_total": 108,
+      "records": 120,
+      "started_at": "2026-11-28T22:31:54.877300+00:00",
+      "finished_at": "2026-11-28T22:44:49.318036+00:00",
+      "stopped_early": null
+    },
+    {
+      "run": "20261128T224511Z_main-rep2",
+      "repetition_ids": [
+        2
+      ],
+      "llm_calls_total": 106,
+      "records": 120,
+      "started_at": "2026-11-28T22:45:11.315910+00:00",
+      "finished_at": "2026-11-28T22:57:21.684323+00:00",
+      "stopped_early": null
+    },
+    {
+      "run": "20261128T225739Z_main-rep3",
+      "repetition_ids": [
+        3
+      ],
+      "llm_calls_total": 105,
+      "records": 120,
+      "started_at": "2026-11-28T22:57:39.862276+00:00",
+      "finished_at": "2026-11-28T23:10:02.938043+00:00",
+      "stopped_early": null
+    }
+  ]
+}

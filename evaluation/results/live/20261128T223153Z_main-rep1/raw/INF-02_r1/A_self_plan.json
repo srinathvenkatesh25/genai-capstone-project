@@ -1,0 +1,180 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Tofu Scramble with Spinach",
+     "ingredients": [
+      {
+       "name": "tofu_firm",
+       "grams": 300.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Add diced onion and cook until soft.",
+      "Add crumbled tofu and spinach to the pan.",
+      "Stir and cook for 5 minutes until spinach is wilted and tofu is heated through."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegan breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Spread peanut butter evenly over the toast.",
+      "Top with banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea Quinoa Salad",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 100.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "quinoa_dry",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "lemon",
+       "grams": 30.0,
+       "preparation": "juiced"
+      }
+     ],
+     "steps": [
+      "Cook quinoa in boiling water until fluffy.",
+      "Mix cooked quinoa and boiled chickpeas in a bowl.",
+      "Drizzle with olive oil and fresh lemon juice.",
+      "Toss well to combine."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein-rich lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Edamame",
+     "ingredients": [
+      {
+       "name": "edamame_frozen",
+       "grams": 150.0,
+       "preparation": "thawed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      },
+      {
+       "name": "salt",
+       "grams": 2.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Preheat oven.",
+      "Toss thawed edamame with olive oil and salt.",
+      "Spread on a sheet pan and bake for 15 minutes until crispy."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Crunchy snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Spinach Soup",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 100.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat oil in a pot and saut\u00e9 diced onion.",
+      "Add rinsed masoor dal and water, then bring to a boil.",
+      "Simmer for 20 minutes until lentils are tender.",
+      "Stir in chopped spinach and cook for 2 more minutes."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm hearty dinner."
+    }
+   ]
+  }
+ ]
+}

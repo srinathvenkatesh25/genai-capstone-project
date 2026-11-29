@@ -1,0 +1,485 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 80,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple and quick breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 55,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Toss boiled chickpeas with olive oil.",
+      "Spread on a baking sheet and bake in the oven at 200C for 15 minutes."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Crunchy snack. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "lunch",
+     "title": "Dal Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 100,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "diced"
+      },
+      {
+       "name": "tomato",
+       "grams": 50,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook moong dal and basmati rice in a pot with water until tender.",
+      "Heat olive oil in a pan, saut\u00e9 onion and tomato.",
+      "Mix the tempered onion and tomato into the cooked dal and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Whole Wheat Bread with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast whole wheat bread slices.",
+      "Spread peanut butter evenly over toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Quick evening energy boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Spinach Potato Curry with Roti",
+     "ingredients": [
+      {
+       "name": "spinach",
+       "grams": 115,
+       "preparation": "chopped"
+      },
+      {
+       "name": "potato",
+       "grams": 90,
+       "preparation": "diced"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 60,
+       "preparation": "dough"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 40,
+       "preparation": "minced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan, saut\u00e9 minced onion and diced potato until tender.",
+      "Add chopped spinach and cook until wilted.",
+      "Knead atta whole wheat with water into a simple dough, roll into a flatbread, and cook on stove.",
+      "Serve curry with roti."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Healthy dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 80,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter and top with banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 65,
+       "preparation": "boiled"
+      },
+      {
+       "name": "lemon",
+       "grams": 10.0,
+       "preparation": "juiced"
+      }
+     ],
+     "steps": [
+      "Take pre-boiled chickpeas and squeeze lemon juice over them."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Tangy snack. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Rice Bowl",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 115,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 50,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook masoor dal and basmati rice in a pot with water until done.",
+      "Heat olive oil in a pan, saut\u00e9 diced tomato, and mix into the dal.",
+      "Serve hot over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple lunch bowl."
+    },
+    {
+     "slot": "evening",
+     "title": "Sliced Banana with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 80,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Slice banana and dip or spread with peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Potato Spinach Stir Fry with Roti",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 110,
+       "preparation": "diced"
+      },
+      {
+       "name": "spinach",
+       "grams": 120,
+       "preparation": "chopped"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 65,
+       "preparation": "dough"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan and cook diced potato until soft.",
+      "Add chopped spinach and stir until wilted.",
+      "Roll atta whole wheat into a flatbread and cook on the stove.",
+      "Serve together."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oat Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 65,
+       "preparation": "dry"
+      },
+      {
+       "name": "banana",
+       "grams": 85,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot, add rolled oats and cook for 5 minutes.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light morning meal."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Toast with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 45,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 15,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast whole wheat bread and spread peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Rice and Dal Mix",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 120,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 50,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 40,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Boil toor dal and basmati rice in water until soft.",
+      "Heat olive oil in a pan, saut\u00e9 onion, and mix into the dal rice.",
+      "Serve hot."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Standard wholesome lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Chickpeas Snack",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 70,
+       "preparation": "boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Toss boiled chickpeas with olive oil and serve."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple bite. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Spinach Tomato Potato Curry with Roti",
+     "ingredients": [
+      {
+       "name": "spinach",
+       "grams": 120,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 60,
+       "preparation": "diced"
+      },
+      {
+       "name": "potato",
+       "grams": 95,
+       "preparation": "diced"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 70,
+       "preparation": "dough"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan, cook diced potato and tomato until soft.",
+      "Stir in chopped spinach until wilted.",
+      "Roll atta whole wheat into a flatbread and cook on stove.",
+      "Serve curry with hot roti."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Cozy dinner to finish the plan."
+    }
+   ]
+  }
+ ]
+}

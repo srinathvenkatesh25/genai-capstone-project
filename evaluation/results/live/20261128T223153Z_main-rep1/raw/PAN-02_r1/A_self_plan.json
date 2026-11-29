@@ -1,0 +1,433 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 300.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Place rolled oats and milk in a microwave-safe bowl.",
+      "2. Microwave on high for 3 minutes.",
+      "3. Stir in peanut_butter until well combined and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "High protein quick breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek_yogurt_nonfat into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Refreshful snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 160.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Place white_rice and water in a microwave-safe bowl.",
+      "2. Microwave for 10 minutes until tender.",
+      "3. Toss chicken_breast_boneless_skinless with olive_oil and microwave in a separate bowl for 5 minutes until cooked.",
+      "4. Combine rice and chicken."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple one bowl meal"
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Place eggs in a microwave-safe bowl covered with water.",
+      "2. Microwave for 8 minutes.",
+      "3. Peel and eat."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Protein booster"
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Microwave white_rice with water for 10 minutes.",
+      "2. Toss paneer with olive_oil and microwave for 3 minutes.",
+      "3. Mix together and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Vegetarian dinner"
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 300.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Place rolled oats and milk in a microwave-safe bowl.",
+      "2. Microwave on high for 3 minutes.",
+      "3. Stir in peanut_butter until well combined and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "High protein quick breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek_yogurt_nonfat into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Refreshful snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 160.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Place white_rice and water in a microwave-safe bowl.",
+      "2. Microwave for 10 minutes until tender.",
+      "3. Toss chicken_breast_boneless_skinless with olive_oil and microwave in a separate bowl for 5 minutes until cooked.",
+      "4. Combine rice and chicken."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple one bowl meal"
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Place eggs in a microwave-safe bowl covered with water.",
+      "2. Microwave for 8 minutes.",
+      "3. Peel and eat."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Protein booster"
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Microwave white_rice with water for 10 minutes.",
+      "2. Toss paneer with olive_oil and microwave for 3 minutes.",
+      "3. Mix together and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Vegetarian dinner"
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 300.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Place rolled oats and milk in a microwave-safe bowl.",
+      "2. Microwave on high for 3 minutes.",
+      "3. Stir in peanut_butter until well combined and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "High protein quick breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 250.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek_yogurt_nonfat into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Refreshful snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 160.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Place white_rice and water in a microwave-safe bowl.",
+      "2. Microwave for 10 minutes until tender.",
+      "3. Toss chicken_breast_boneless_skinless with olive_oil and microwave in a separate bowl for 5 minutes until cooked.",
+      "4. Combine rice and chicken."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple one bowl meal"
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 150.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Place eggs in a microwave-safe bowl covered with water.",
+      "2. Microwave for 8 minutes.",
+      "3. Peel and eat."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Protein booster"
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Microwave white_rice with water for 10 minutes.",
+      "2. Toss paneer with olive_oil and microwave for 3 minutes.",
+      "3. Mix together and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Vegetarian dinner"
+    }
+   ]
+  }
+ ]
+}

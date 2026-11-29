@@ -1,0 +1,182 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Tofu Scramble with Spinach",
+     "ingredients": [
+      {
+       "name": "tofu",
+       "grams": 200.0,
+       "preparation": "firm"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Crumble tofu into the pan.",
+      "Add spinach and saut\u00e9 until wilted.",
+      "Season to taste and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegan breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread.",
+      "Spread peanut butter evenly over the toast.",
+      "Top with banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "toaster"
+     ],
+     "notes": "Quick and energizing snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Rice Bowl",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse rice and masoor dal.",
+      "Cook rice and dal in a pot with water until tender.",
+      "Saut\u00e9 onion in olive oil until golden.",
+      "Mix onion into the cooked rice and dal."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced vegan lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 70.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "chili_powder",
+       "grams": 5.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Preheat oven.",
+      "Toss boiled chickpeas with olive oil and chili powder.",
+      "Spread on a sheet pan and bake until crunchy."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Crunchy protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Tofu Spinach Curry",
+     "ingredients": [
+      {
+       "name": "tofu",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "garam_masala",
+       "grams": 5.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan and cook tomatoes until soft.",
+      "Add spinach and garam masala, stirring until spinach wilts.",
+      "Add cubed tofu and simmer for 5 minutes.",
+      "Serve warm."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and flavorful vegan dinner."
+    }
+   ]
+  }
+ ]
+}

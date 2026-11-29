@@ -1,0 +1,512 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Scramble with Toast",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Heat ghee on the stove in a pan.",
+      "Saut\u00e9 onion and tomato until soft.",
+      "Add crumbled paneer and cook for 5 minutes.",
+      "Toast the whole wheat bread on the stove."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegetarian start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Put greek yogurt in a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Basmati Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 100.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 5.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Add moong dal, basmati rice, water, and cumin powder to the pressure cooker.",
+      "Cook under pressure for 15 minutes.",
+      "Release pressure, stir in ghee, and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "pressure_cooker"
+     ],
+     "notes": "Simple khichdi style lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot on the stove.",
+      "Cook for 5 minutes until thick.",
+      "Stir in peanut butter before eating."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Stovetop oats."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Curry with Rice",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 100.0,
+       "preparation": "soaked"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "pureed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "garam_masala",
+       "grams": 5.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Cook soaked chickpeas and basmati rice in the pressure cooker with water for 25 minutes.",
+      "Heat olive oil on the stove, add tomato puree and garam masala, and simmer.",
+      "Mix cooked chickpeas into the sauce and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "pressure_cooker",
+      "stove"
+     ],
+     "notes": "Comforting chickpea curry."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Toast",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 120.0,
+       "preparation": "grated"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Spread grated paneer on whole wheat bread slices.",
+      "Toast on the stove with ghee until golden."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fast breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Mix greek yogurt and banana in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Mid-morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Masoor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 100.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 5.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Add masoor dal, basmati rice, water, and cumin powder to the pressure cooker.",
+      "Cook under pressure for 15 minutes.",
+      "Stir in ghee before serving."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "pressure_cooker"
+     ],
+     "notes": "Simple lentil rice lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Oats",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Cook oats and milk on the stove.",
+      "Top with peanut butter."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Spinach Chickpea Curry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 100.0,
+       "preparation": "soaked"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "garam_masala",
+       "grams": 5.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Pressure cook chickpeas and rice with water for 25 minutes.",
+      "Saut\u00e9 spinach and garam masala in olive oil on the stove.",
+      "Mix in cooked chickpeas and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "pressure_cooker",
+      "stove"
+     ],
+     "notes": "Spinach chickpea dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Bhurji",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Melt ghee on the stove, add crumbled paneer, and saut\u00e9 until warm.",
+      "Serve with toasted whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Paneer breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine yogurt and banana in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Healthy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 100.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 5.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Cook toor dal, rice, water, and cumin powder in the pressure cooker for 15 minutes.",
+      "Stir in ghee and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "pressure_cooker"
+     ],
+     "notes": "Toor dal lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Oats with Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Boil oats and milk on the stove.",
+      "Stir in peanut butter."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea and Tomato Stew",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 100.0,
+       "preparation": "soaked"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "garam_masala",
+       "grams": 5.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Pressure cook chickpeas and rice for 25 minutes.",
+      "Saut\u00e9 chopped tomatoes and garam masala in olive oil on the stove.",
+      "Combine everything into a stew and serve."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "pressure_cooker",
+      "stove"
+     ],
+     "notes": "Hearty dinner."
+    }
+   ]
+  }
+ ]
+}

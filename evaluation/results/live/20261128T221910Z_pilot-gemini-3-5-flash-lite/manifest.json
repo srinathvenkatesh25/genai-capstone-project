@@ -1,0 +1,111 @@
+{
+  "data_kind": "LIVE",
+  "phase": "pilot",
+  "run_label": "20261128T221910Z_pilot-gemini-3-5-flash-lite",
+  "started_at": "2026-11-28T22:19:11.702080+00:00",
+  "args": {
+    "mode": "live",
+    "dataset": "/Users/kanishkagupta/Downloads/genai-capstone-project/docs/study_materials/benchmark_dataset.json",
+    "scenarios": "STD-01,VEG-02,HP-04,ALG-01,INF-01",
+    "categories": null,
+    "limit": null,
+    "configs": "A,B,C,A_self",
+    "reps": 1,
+    "seed": null,
+    "model": "gemini-3.5-flash-lite",
+    "allow_fallbacks": false,
+    "max_llm_calls": 25,
+    "min_call_interval_s": 6.0,
+    "nutrition_snapshot": null,
+    "pricing": "/Users/kanishkagupta/Downloads/genai-capstone-project/evaluation/pricing.json",
+    "label": "pilot-gemini-3.5-flash-lite",
+    "phase": "pilot",
+    "out_root": null,
+    "yes_spend_quota": true,
+    "validate_only": false,
+    "list": false
+  },
+  "configs": [
+    "A",
+    "B",
+    "C",
+    "A_self"
+  ],
+  "repetitions": 1,
+  "n_scenarios": 5,
+  "scenario_ids": [
+    "STD-01",
+    "VEG-02",
+    "HP-04",
+    "ALG-01",
+    "INF-01"
+  ],
+  "run_order": [
+    "STD-01_r1",
+    "VEG-02_r1",
+    "HP-04_r1",
+    "ALG-01_r1",
+    "INF-01_r1"
+  ],
+  "dataset": {
+    "path": "docs/study_materials/benchmark_dataset.json",
+    "version": "1.0.0",
+    "sha256": "1efc36016cad250cf077c877104256eb02a3918328ce1901a4c11d0228050f31"
+  },
+  "model_config": {
+    "label": "gemini-3.5-flash-lite",
+    "model": "gemini-3.5-flash-lite",
+    "base_url_host": "generativelanguage.googleapis.com",
+    "fallbacks_enabled": false,
+    "fallbacks": "",
+    "max_reply_tokens": 16000,
+    "timeout_long_s": 300.0,
+    "days_per_call": 7,
+    "max_calls_per_pipeline_run": 40
+  },
+  "git": {
+    "branch": "checkpoint-4",
+    "commit": "57d3daa8dee368247852ded55e6d93e7cb3e5a6e",
+    "production_code_unmodified": true
+  },
+  "versions": {
+    "python": "3.11.15",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "langgraph": "1.2.24",
+    "openai": "2.54.0",
+    "pydantic": "2.14.4",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6",
+    "httpx": "0.29.0"
+  },
+  "production_settings": {
+    "calorie_tolerance": 0.05,
+    "protein_tolerance_g": 10,
+    "max_repair_rounds": 3,
+    "temperatures": {
+      "plan": 0.3,
+      "repair": 0.2
+    }
+  },
+  "pricing_file": "/Users/kanishkagupta/Downloads/genai-capstone-project/evaluation/pricing.json",
+  "pricing_models": [],
+  "finished_at": "2026-11-28T22:21:09.437000+00:00",
+  "stopped_early": null,
+  "records": 20,
+  "nutrition_lookups_fetched": 28,
+  "nutrition_lookup_errors": {},
+  "harness_group_failures": [],
+  "llm_calls_total": 16,
+  "llm_calls_started": 16,
+  "pacing": {
+    "min_call_interval_s": 6.0,
+    "total_paced_wait_s": 6.99
+  },
+  "counts": {
+    "expected_records": 20,
+    "observed_records": 20,
+    "groups_planned": 5,
+    "groups_not_run_budget": [],
+    "groups_with_harness_failure": []
+  }
+}

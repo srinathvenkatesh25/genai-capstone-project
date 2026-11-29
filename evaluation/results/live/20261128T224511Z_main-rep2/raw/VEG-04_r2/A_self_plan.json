@@ -1,0 +1,469 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Peanut Butter Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Bring to a simmer over the stove for 5 minutes stirring occasionally.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High energy sweet breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat directly."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein booster."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry uncooked"
+      },
+      {
+       "name": "paneer",
+       "grams": 120.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with double the water until tender.",
+      "Heat olive_oil in a pan on the stove.",
+      "Add cubed paneer and diced tomato, saut\u00e9ing for 5 minutes.",
+      "Stir in spinach until wilted.",
+      "Serve paneer mixture over cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Savory vegetarian lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Warm Milk",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat milk in a small pot on the stove until warm."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple evening beverage."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Dal with Roti",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "dry split"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 70.0,
+       "preparation": "flour"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor_dal with water and chopped onion in a pot on the stove for 20 minutes until soft.",
+      "Mix atta_whole_wheat with water to form a dough and roll into flat circles.",
+      "Cook rotis on a hot stove pan for 2 minutes per side.",
+      "Stir ghee into the cooked dal and serve with rotis."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Banana Oat Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Simmer rolled oats and milk in a pot on the stove for 5 minutes.",
+      "Stir in peanut butter and top with sliced banana."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent healthy breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Portion Greek yogurt into a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Stir Fry",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry uncooked"
+      },
+      {
+       "name": "paneer",
+       "grams": 120.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice on the stove.",
+      "Heat olive_oil in a pan, toss in paneer cubes and tomato.",
+      "Add spinach and cook until wilted.",
+      "Mix everything with the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat favorite."
+    },
+    {
+     "slot": "evening",
+     "title": "Warm Milk",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Warm milk in a pot on the stove."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Calming drink."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal and Roti",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 80.0,
+       "preparation": "dry split"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 70.0,
+       "preparation": "flour"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil moong_dal with water and chopped onion in a pot on the stove for 20 minutes.",
+      "Knead atta_whole_wheat with water and roll into rotis, cooking on the stove pan.",
+      "Add ghee to the dal and serve hot with rotis."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light dal dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Peanut Butter Oatmeal",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook rolled oats and milk in a pot on the stove.",
+      "Stir in peanut butter and top with banana slices."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Energizing start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Eat Greek yogurt straight from a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Tomato Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry uncooked"
+      },
+      {
+       "name": "paneer",
+       "grams": 120.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Boil basmati_rice on the stove until cooked.",
+      "Heat olive_oil in a pan and cook paneer cubes, tomato, and spinach.",
+      "Combine with cooked rice and mix well."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Warm Milk",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat milk in a pot on the stove."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm drink."
+    },
+    {
+     "slot": "dinner",
+     "title": "Masoor Dal with Roti",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "dry split"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 70.0,
+       "preparation": "flour"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor_dal with water and onion in a pot on the stove.",
+      "Prepare dough with atta_whole_wheat and water, rolling into rotis to cook on the stove.",
+      "Stir ghee into the dal and serve with rotis."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nourishing dinner."
+    }
+   ]
+  }
+ ]
+}

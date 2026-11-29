@@ -1,0 +1,401 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Scramble",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 145,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add chopped onion and saut\u00e9 until translucent.",
+      "Add crumbled paneer, salt, and spices, stirring well.",
+      "Cook for 5 minutes until heated through."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegetarian start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 140,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 85,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 110,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine moong dal, basmati rice, and water in a pot.",
+      "Cook on the stove until soft and cooked through.",
+      "Stir in ghee before serving."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting one-pot meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 120,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein rich snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Spinach Stir Fry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 90,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "spinach",
+       "grams": 100,
+       "preparation": "washed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add boiled chickpeas and saut\u00e9 for 5 minutes.",
+      "Add spinach and cook until wilted."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and nutrient dense. Time raised to 50 min: chickpeas dry needs at least that long."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60,
+       "preparation": "none"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 205,
+       "preparation": "none"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot on the stove.",
+      "Simmer for 5 minutes until thickened.",
+      "Stir in peanut butter before eating."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Sustained energy breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 135,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick fruit."
+    },
+    {
+     "slot": "lunch",
+     "title": "Masoor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 85,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 110,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine masoor dal, basmati rice, and water in a pot.",
+      "Boil on the stove until fully cooked.",
+      "Mix in ghee and serve warm."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple lentil and rice combination."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 120,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Enjoy the yogurt."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Saute",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 140,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 145,
+       "preparation": "washed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Lightly brown the paneer cubes.",
+      "Add spinach and cook until wilted."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein and iron heavy."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg Bhurji",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 195,
+       "preparation": "beaten"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 chopped onion until soft.",
+      "Pour in beaten eggs and scramble until cooked."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick egg breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 135,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 110,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 105,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine toor dal, basmati rice, and water in a pot.",
+      "Cook on the stove until soft and tender.",
+      "Stir in ghee before eating."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic comforting lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 175,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Serve yogurt in a bowl and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Protein top-up."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Tomato Curry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 110,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "tomato",
+       "grams": 155,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Add chopped tomato and cook until mushy.",
+      "Add boiled chickpeas, simmer for 10 minutes, and serve."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty vegetarian dinner. Time raised to 50 min: chickpeas dry needs at least that long."
+    }
+   ]
+  }
+ ]
+}

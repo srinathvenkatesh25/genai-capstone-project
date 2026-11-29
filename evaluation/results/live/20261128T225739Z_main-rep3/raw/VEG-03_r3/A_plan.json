@@ -1,0 +1,1138 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Transfer to a bowl and stir in peanut_butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty vegan breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Almonds",
+     "ingredients": [
+      {
+       "name": "almonds",
+       "grams": 30.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Measure almonds and eat as a snack."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Tofu and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "tofu",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice in a pot with water until tender.",
+      "Heat olive_oil in a pan over medium heat.",
+      "Add cubed tofu and pan-fry until golden.",
+      "Add spinach and cook until wilted.",
+      "Serve tofu and spinach over the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Plant-based protein lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 60.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 2.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Preheat oven.",
+      "Toss boiled chickpeas with olive_oil and cumin_powder.",
+      "Spread on a sheet-pan and roast for 15 minutes."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Crunchy evening snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Red Lentil Dal with Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse masoor_dal and boil in a pot with water until soft.",
+      "Cook basmati_rice in a separate pot.",
+      "Heat olive_oil in a pan, saut\u00e9 chopped onion and tomato.",
+      "Mix the onion-tomato mixture into the cooked dal.",
+      "Serve dal alongside rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Cozy dinner"
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Transfer to a bowl and stir in peanut_butter.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Almonds",
+     "ingredients": [
+      {
+       "name": "almonds",
+       "grams": 30.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Measure almonds and eat as a snack."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Tofu and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "tofu",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice in a pot.",
+      "Heat olive_oil in a pan.",
+      "Pan-fry tofu cubes until golden.",
+      "Add spinach and wilt.",
+      "Serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 60.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 2.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Toss chickpeas with oil and cumin.",
+      "Roast in the oven for 15 minutes."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Red Lentil Dal with Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook dal and rice in pots.",
+      "Saut\u00e9 onion and tomato in oil.",
+      "Combine with dal and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Dinner staple"
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Whole Wheat Toast with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast whole_wheat_bread slices.",
+      "Spread peanut_butter evenly on toast.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Almonds",
+     "ingredients": [
+      {
+       "name": "almonds",
+       "grams": 30.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Snack on raw almonds."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea Salad",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 80.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "lemon",
+       "grams": 20.0,
+       "preparation": "juiced"
+      },
+      {
+       "name": "onion",
+       "grams": 40.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "In a bowl, combine boiled chickpeas, diced onion, and diced tomato.",
+      "Drizzle with olive_oil and fresh lemon juice.",
+      "Toss well and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [],
+     "notes": "Refreshing lunch salad"
+    },
+    {
+     "slot": "evening",
+     "title": "Microwave Sweet Potato",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 200.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Pierce potato with a fork.",
+      "Cook in the microwave for 6 minutes until tender."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Tofu Stir-Fry with Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "tofu",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "soy_sauce",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice in a pot.",
+      "Heat olive_oil in a pan and fry tofu cubes.",
+      "Add spinach and soy_sauce, stir until spinach is wilted.",
+      "Serve stir-fry over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Flavorful dinner"
+    }
+   ]
+  },
+  {
+   "day": "Thursday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Whole Wheat Toast with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast whole_wheat_bread.",
+      "Spread peanut_butter.",
+      "Top with banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Almonds",
+     "ingredients": [
+      {
+       "name": "almonds",
+       "grams": 30.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Eat raw almonds."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea Salad",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 80.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "lemon",
+       "grams": 20.0,
+       "preparation": "juiced"
+      },
+      {
+       "name": "onion",
+       "grams": 40.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Mix boiled chickpeas with onion and tomato.",
+      "Add olive_oil and lemon juice.",
+      "Toss and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [],
+     "notes": "Lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Microwave Sweet Potato",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 200.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Pierce potato and microwave until soft."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Tofu Stir-Fry with Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "tofu",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "soy_sauce",
+       "grams": 15.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Cook rice.",
+      "Fry tofu in olive_oil.",
+      "Add spinach and soy_sauce.",
+      "Serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Dinner"
+    }
+   ]
+  },
+  {
+   "day": "Friday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water, cook rolled_oats.",
+      "Mix in peanut_butter and top with banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Almonds",
+     "ingredients": [
+      {
+       "name": "almonds",
+       "grams": 30.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Eat raw almonds."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Soup with Bread",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 40.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 2.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Boil masoor_dal in water until soft.",
+      "Heat olive_oil in a pan, saut\u00e9 onion with cumin_powder.",
+      "Mix onion into the soup.",
+      "Serve with whole_wheat_bread."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warming lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 60.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 2.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Toss chickpeas with oil and cumin.",
+      "Roast in oven for 15 minutes."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Rice and Tofu Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "tofu",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "soy_sauce",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice.",
+      "Pan-fry tofu in olive_oil with soy_sauce.",
+      "Add spinach until wilted.",
+      "Serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Dinner"
+    }
+   ]
+  },
+  {
+   "day": "Saturday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Whole Wheat Toast with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast bread, add peanut_butter and banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Weekend breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Almonds",
+     "ingredients": [
+      {
+       "name": "almonds",
+       "grams": 30.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Eat raw almonds."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Soup with Bread",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 40.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 2.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Boil lentils.",
+      "Saut\u00e9 onion with cumin in olive_oil.",
+      "Combine and serve with bread."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Microwave Sweet Potato",
+     "ingredients": [
+      {
+       "name": "potato",
+       "grams": 200.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Microwave potato until tender."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea and Spinach Curry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 90.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "spinach",
+       "grams": 80.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 60.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "curry_powder",
+       "grams": 5.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice in a pot.",
+      "Heat olive_oil in a pan, saut\u00e9 onion and tomato.",
+      "Add curry_powder, boiled chickpeas, and spinach.",
+      "Simmer for 10 minutes and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Flavorful Saturday dinner"
+    }
+   ]
+  },
+  {
+   "day": "Sunday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Cook oats in boiling water.",
+      "Top with peanut_butter and banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Sunday breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Almonds",
+     "ingredients": [
+      {
+       "name": "almonds",
+       "grams": 30.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Eat raw almonds."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chickpea and Spinach Curry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 90.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "spinach",
+       "grams": 80.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 60.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "curry_powder",
+       "grams": 5.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice.",
+      "Saut\u00e9 onion and tomato in olive_oil.",
+      "Add curry_powder, chickpeas, and spinach, simmer.",
+      "Serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Leftover or fresh curry lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 60.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 2.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Toss chickpeas with oil and cumin.",
+      "Roast in oven."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Red Lentil Dal with Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor_dal and basmati_rice.",
+      "Saut\u00e9 onion and tomato in olive_oil.",
+      "Mix into dal and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Sunday dinner"
+    }
+   ]
+  }
+ ]
+}

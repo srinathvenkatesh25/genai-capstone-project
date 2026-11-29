@@ -1,0 +1,475 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 145.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Whisk eggs and pour into the pan, scrambling until cooked.",
+      "3. Mix rolled oats and milk in a microwave-safe bowl and microwave for 2 minutes.",
+      "4. Serve scrambled eggs alongside the warm oatmeal."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "Quick protein and fiber start."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 240.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek yogurt into a bowl.",
+      "2. Top with sliced banana and enjoy."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Refreshing mid morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 295.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 55.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Boil water and cook basmati rice on the stove.",
+      "2. Heat olive oil in a pan over medium heat.",
+      "3. Add diced chicken breast and cook until browned and fully done.",
+      "4. Stir in spinach until wilted.",
+      "5. Combine chicken and spinach over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple high protein lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Toast whole wheat bread slices.",
+      "2. Spread peanut butter evenly across both slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Energy boost for the evening."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Vegetable Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 140.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 75.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      }
+     ],
+     "steps": [
+      "1. Melt ghee in a pan over medium heat.",
+      "2. Add sliced onion and saut\u00e9 until translucent.",
+      "3. Add chopped tomato and cook until soft.",
+      "4. Toss in cubed paneer and stir fry for 5 minutes until lightly browned."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Savory dinner rich in protein."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Scramble",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 155.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 145.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Whisk eggs and pour into the pan, scrambling until cooked.",
+      "3. Mix rolled oats and milk in a microwave-safe bowl and microwave for 2 minutes.",
+      "4. Serve scrambled eggs alongside the warm oatmeal."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove",
+      "microwave"
+     ],
+     "notes": "Repeated breakfast for efficiency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 260.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 95.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek yogurt into a bowl.",
+      "2. Top with sliced banana and enjoy."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Healthy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 350.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Boil water and cook basmati rice on the stove.",
+      "2. Heat olive oil in a pan over medium heat.",
+      "3. Add diced chicken breast and cook until browned and fully done.",
+      "4. Stir in spinach until wilted.",
+      "5. Combine chicken and spinach over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Toast whole wheat bread slices.",
+      "2. Spread peanut butter evenly across both slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick afternoon snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 85.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Rinse masoor dal and boil in a pot with water until soft.",
+      "2. Cook basmati rice in a separate pot.",
+      "3. In a small pan, melt ghee and saut\u00e9 chopped onion until golden.",
+      "4. Pour the onion ghee mixture into the cooked dal, mix well, and serve over rice."
+     ],
+     "prep_minutes": 30,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting vegetarian meal."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Egg Bhurji",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 185.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "paneer",
+       "grams": 140.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan over medium heat.",
+      "2. Add chopped onion and saut\u00e9 until translucent.",
+      "3. Crack eggs into the pan and add crumbled paneer.",
+      "4. Stir continuously until eggs and paneer are well combined and cooked through."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein paneer and egg breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Cottage Cheese and Apple",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek yogurt into a bowl.",
+      "2. Consume directly as a quick snack."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Turkey and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 295.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Cook white rice in a pot on the stove with water.",
+      "2. Heat olive oil in a pan and cook ground chicken until browned.",
+      "3. Serve cooked ground chicken over the white rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fast lunch bowl."
+    },
+    {
+     "slot": "evening",
+     "title": "Warm Milk and Almonds",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 290.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Pour milk into a microwave-safe mug.",
+      "2. Heat in the microwave for 90 seconds and drink warm."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple evening warm drink."
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Chicken and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 130.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Place basmati rice and water in a microwave-safe bowl and cook for 12 minutes.",
+      "2. Toss diced chicken breast with olive oil and place in a separate microwave-safe dish.",
+      "3. Microwave chicken for 5 minutes until fully cooked.",
+      "4. Serve chicken over the cooked rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast microwave-only protein dinner."
+    }
+   ]
+  }
+ ]
+}

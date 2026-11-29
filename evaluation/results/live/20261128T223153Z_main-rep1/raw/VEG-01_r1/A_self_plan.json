@@ -1,0 +1,525 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Masala Omelette with Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whisked"
+      },
+      {
+       "name": "onion",
+       "grams": 40.0,
+       "preparation": "finely chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 40.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Saut\u00e9 chopped onion and tomato for 2 minutes.",
+      "Pour whisked eggs over the vegetables and cook until set.",
+      "Toast the whole wheat bread slices on the side.",
+      "Serve hot omelette with toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop greek yogurt into a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick protein and fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Basmati Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "ground"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Combine moong dal, basmati rice, water, and cumin powder in a pot.",
+      "Cook on the stove until soft and porridge-like.",
+      "In a small pan, heat ghee and saut\u00e9 onion until golden.",
+      "Pour the onion tempering over the cooked dal and rice, mix well."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting one-pot meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "boiled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot of water on the stove for 9 minutes.",
+      "Peel eggs and serve alongside peanut butter."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Bhurji with Roti",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 60.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 70.0,
+       "preparation": "kneaded into dough"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove and saut\u00e9 onions and tomatoes.",
+      "Add crumbled paneer, salt, and spices, cooking for 5 minutes.",
+      "Roll atta dough into flatbreads and cook on the stove.",
+      "Serve paneer bhurji with hot rotis."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Milk and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot on the stove.",
+      "Cook for 5 minutes until thick, stirring occasionally.",
+      "Top with sliced banana and swirl in peanut butter."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Energizing breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Portion Greek yogurt into a bowl and consume."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple high protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Masoor Dal and Basmati Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "spinach",
+       "grams": 40.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal and basmati rice together in a pot with water.",
+      "Stir in chopped spinach towards the end of cooking.",
+      "Temper with ghee and fried onions on the stove.",
+      "Serve hot."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Iron-rich lentil and rice combo."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 120.0,
+       "preparation": "boiled"
+      }
+     ],
+     "steps": [
+      "Boil eggs in a pot on the stove for 9 minutes.",
+      "Peel and season with salt and pepper."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Clean protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Curry with Roti",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 140.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 60.0,
+       "preparation": "pureed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 70.0,
+       "preparation": "kneaded into dough"
+      }
+     ],
+     "steps": [
+      "Saut\u00e9 tomato puree and spinach in ghee in a pan on the stove until wilted.",
+      "Add paneer cubes and simmer for 5 minutes.",
+      "Roll atta dough into rotis and cook on the stove.",
+      "Serve paneer spinach curry with rotis."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Palak paneer style dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whisked"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "tomato",
+       "grams": 40.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Melt ghee in a pan on the stove.",
+      "Pour in whisked eggs and diced tomatoes, stirring constantly until soft-scrambled.",
+      "Toast whole wheat bread.",
+      "Serve eggs over toast."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick morning protein."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine Greek yogurt and sliced banana in a bowl."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Refreshing snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Toor Dal and Basmati Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "ground"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil toor dal and basmati rice in a pot on the stove with water and cumin powder until tender.",
+      "In a small pan, fry onion in ghee until golden brown.",
+      "Pour onion tempering over the cooked dal and rice.",
+      "Mix well and serve."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic Indian comfort meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 40.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 60.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast the bread slice.",
+      "Spread peanut butter evenly.",
+      "Top with banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Energy boosting evening bite."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Curry with Roti",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 120.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 60.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "atta_whole_wheat",
+       "grams": 70.0,
+       "preparation": "kneaded into dough"
+      }
+     ],
+     "steps": [
+      "Saut\u00e9 onion and chopped tomatoes in ghee in a pan on the stove until soft.",
+      "Add paneer cubes and a splash of water, simmering for 5 minutes.",
+      "Roll atta into rotis and cook on the stove.",
+      "Serve curry with hot rotis."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Savory paneer dinner."
+    }
+   ]
+  }
+ ]
+}

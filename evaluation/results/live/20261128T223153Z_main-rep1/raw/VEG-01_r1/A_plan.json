@@ -1,0 +1,464 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Bhurji",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "finely chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Add chopped onion and saut\u00e9 until translucent.",
+      "Add chopped tomato and cook until soft.",
+      "Stir in crumbled paneer and cook for 5 minutes.",
+      "Season with salt and spices, then serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick high-protein breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple fresh snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine moong dal, basmati rice, and water in a pot.",
+      "Add cumin powder and ghee.",
+      "Simmer on the stove until soft and cooked through.",
+      "Mix well and serve warm."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting one-pot meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Spiced Milk",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Pour milk into a pot.",
+      "Heat on the stove until warm."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm evening drink."
+    },
+    {
+     "slot": "dinner",
+     "title": "Tofu Paneer Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 100.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 sliced onion until golden.",
+      "Add cubed paneer and cook until lightly browned.",
+      "Toss in spinach and cook until wilted."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light and nutrient-dense dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "none"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Cook on the stove for 5 minutes until thick.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fiber-rich breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Serve yogurt in a bowl."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Masoor Dal with Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine masoor dal, basmati rice, and water in a pot.",
+      "Add cumin powder and ghee.",
+      "Cook on the stove until tender."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple lentil and rice dish."
+    },
+    {
+     "slot": "evening",
+     "title": "Warm Milk",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat milk in a pot on the stove."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Relaxing drink."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 120.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Cook chopped tomato until soft.",
+      "Add spinach and let it wilt.",
+      "Stir in paneer cubes and simmer briefly."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Iron and protein rich dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Bhurji",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "finely chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Saut\u00e9 chopped onion until translucent.",
+      "Add chopped tomato and cook until soft.",
+      "Stir in crumbled paneer and cook for 5 minutes."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated favorite breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Mix yogurt and sliced banana in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Refreshing mid-morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine moong dal, basmati rice, water, ghee, and cumin powder in a pot.",
+      "Simmer on the stove until cooked."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy lunch staple."
+    },
+    {
+     "slot": "evening",
+     "title": "Warm Milk",
+     "ingredients": [
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat milk in a pot on the stove."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Evening relaxation."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 120.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "washed"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Cook chopped tomato until soft.",
+      "Add spinach and wilt.",
+      "Stir in paneer cubes and heat through."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nourishing end to the day."
+    }
+   ]
+  }
+ ]
+}

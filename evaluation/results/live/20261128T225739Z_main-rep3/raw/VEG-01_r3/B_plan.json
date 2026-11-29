@@ -1,0 +1,433 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Bhurji",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 75,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "finely chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Add chopped onion and saut\u00e9 until translucent.",
+      "Add chopped tomato and cook until soft.",
+      "Add crumbled paneer and mix well for 3 minutes."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegetarian breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 75,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and serve."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 60,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 145,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine moong dal, basmati rice, and water in a pot.",
+      "Place pot on the stove and boil until cooked.",
+      "Stir in ghee before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting one-pot meal. Time raised to 20 min: moong dal needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Roast Paneer Cubes",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 55,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Toss paneer cubes with olive oil.",
+      "Pan-sear on the stove until golden brown."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Curry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 110,
+       "preparation": "soaked"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "pureed"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "minced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil soaked chickpeas in a pot until tender.",
+      "Heat ghee in a pan on the stove, saut\u00e9 onion and tomato puree.",
+      "Add cooked chickpeas and simmer for 5 minutes."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty dinner. Time raised to 50 min: chickpeas dry needs at least that long."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 85,
+       "preparation": "none"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 260,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a pot on the stove.",
+      "Simmer for 5 minutes until thickened."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 155,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat fresh."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fresh fruit."
+    },
+    {
+     "slot": "lunch",
+     "title": "Masoor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 90,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 140,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil masoor dal and basmati rice in a pot with water on the stove until soft.",
+      "Top with ghee."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick lunch. Time raised to 20 min: masoor dal needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 90,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Serve in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Spinach Paneer Curry",
+     "ingredients": [
+      {
+       "name": "spinach",
+       "grams": 140,
+       "preparation": "chopped"
+      },
+      {
+       "name": "paneer",
+       "grams": 95,
+       "preparation": "cubed"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove, saut\u00e9 onion.",
+      "Add chopped spinach and cook until wilted.",
+      "Stir in paneer cubes and simmer for 5 minutes."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Paneer Bhurji",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "finely chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 50,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat ghee in a pan on the stove.",
+      "Add onion and tomato, saut\u00e9 until soft.",
+      "Add crumbled paneer and cook for 3 minutes."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated favorite."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 100,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Enjoy fresh."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 70,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 50,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil toor dal and rice in a pot on the stove until fully cooked.",
+      "Mix in ghee before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic comfort food. Time raised to 20 min: toor dal needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 40,
+       "preparation": "none"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 195,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook oats and milk in a pot on the stove for 5 minutes."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Light evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Curry with Rice",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 80,
+       "preparation": "soaked"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "pureed"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil soaked chickpeas in a pot.",
+      "Cook rice in a separate pot.",
+      "Prepare a quick tomato gravy with ghee in a pan on the stove, add chickpeas, and serve with rice."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Filling dinner. Time raised to 50 min: chickpeas dry needs at least that long."
+    }
+   ]
+  }
+ ]
+}

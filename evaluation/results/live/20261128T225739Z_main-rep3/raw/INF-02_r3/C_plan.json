@@ -1,0 +1,169 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 10.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 10.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 10.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add rolled oats and cook for 5 minutes.",
+      "Stir in peanut butter until melted.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and energizing breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Apple Snack",
+     "ingredients": [
+      {
+       "name": "apple",
+       "grams": 10.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Wash the apple thoroughly.",
+      "Eat fresh."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple mid-morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Tofu Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 10.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "tofu",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 720.0,
+       "preparation": "washed"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with water.",
+      "Heat olive oil in a pan on the stove.",
+      "Pan-fry cubed tofu until golden brown.",
+      "Add spinach to wilt for 1 minute.",
+      "Serve tofu and spinach over basmati rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Plant-based protein lunch bowl."
+    },
+    {
+     "slot": "evening",
+     "title": "Microwave Spiced Canned Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 20.0,
+       "preparation": "canned"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 2.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "Mix canned chickpeas with olive oil and cumin powder in a microwave-safe bowl.",
+      "Cover and microwave on high for 3 minutes until warm and tender."
+     ],
+     "prep_minutes": 50,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick evening snack using pre-cooked canned chickpeas. Time raised to 50 min: chickpeas dry needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Soup with Whole Wheat Bread",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "onion",
+       "grams": 10.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "tomato",
+       "grams": 20.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 10.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pot on the stove.",
+      "Saut\u00e9 diced onion and chopped tomato until soft.",
+      "Add dry masoor dal and water, then simmer until tender.",
+      "Serve hot with whole wheat bread."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm and comforting dinner."
+    }
+   ]
+  }
+ ]
+}

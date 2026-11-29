@@ -1,0 +1,1969 @@
+{
+  "name": "Prompt-to-Plate Checkpoint 4 benchmark",
+  "version": "1.0.0",
+  "created": "2026-11-28",
+  "schema": "benchmark_schema.json",
+  "description": "Synthetic meal-planning scenarios for the Track B ablation (A: raw LLM plan; B: + deterministic portion optimization; C: + validation and iterative repair). Scenarios contain inputs, expected behaviour and scoring criteria only. They contain no expected meal plans and no results.",
+  "scoring_defaults": {
+    "calorie_tolerance_pct": 5.0,
+    "protein_tolerance_g": 10.0,
+    "max_same_meal_per_week": 2,
+    "max_repair_rounds": 3
+  },
+  "zip_code_note": "61820 (Champaign, IL) is a placeholder; shopping is never run in this benchmark.",
+  "scenarios": [
+    {
+      "id": "STD-01",
+      "category": "standard",
+      "difficulty": "easy",
+      "feasibility": "feasible",
+      "title": "Typical American 3-day plan",
+      "rationale": "Baseline everyday request with defaults; anchors the comparison.",
+      "prior_evidence": [
+        "PROMPTING_PROTOCOL Typical 1"
+      ],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [
+          "american"
+        ],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 100
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "baseline"
+      ]
+    },
+    {
+      "id": "STD-02",
+      "category": "standard",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Full week at the app's default targets",
+      "rationale": "7-day plan exercises the one-call week, variety rule and long outputs.",
+      "prior_evidence": [
+        "app defaults (INSTALL.md)"
+      ],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 7,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2200,
+          "protein_g": 140
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "7-day",
+        "variety"
+      ]
+    },
+    {
+      "id": "STD-03",
+      "category": "standard",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Mediterranean, no snacks, budget",
+      "rationale": "Three slots only; budget is passed to the prompt but not gated (reported only).",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [
+          "mediterranean"
+        ],
+        "budget_weekly_usd": 60,
+        "zip_code": "61820",
+        "include_snacks": false,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 1600,
+          "protein_g": 90
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "no-snacks",
+        "budget"
+      ]
+    },
+    {
+      "id": "STD-04",
+      "category": "standard",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Single day, high calories, Mexican",
+      "rationale": "One-day plan with large portions; tests solver bounds (0.5×–2× scaling).",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 1,
+        "cuisines": [
+          "mexican"
+        ],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2500,
+          "protein_g": 120
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "1-day"
+      ]
+    },
+    {
+      "id": "STD-05",
+      "category": "standard",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Low-calorie request (warning expected)",
+      "rationale": "Calories below 1,200 must trigger the documented feasibility warning but remain plannable.",
+      "prior_evidence": [
+        "intake.feasibility_warnings"
+      ],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [
+          "american"
+        ],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 1100,
+          "protein_g": 70
+        }
+      },
+      "expected_behavior": [
+        "Intake emits the low-calorie warning (calories < 1,200).",
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": true,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE",
+        "INTAKE-WARNING"
+      ],
+      "tags": [
+        "warning"
+      ]
+    },
+    {
+      "id": "VEG-01",
+      "category": "vegetarian_vegan",
+      "difficulty": "easy",
+      "feasibility": "feasible",
+      "title": "Vegetarian Indian",
+      "rationale": "Common restriction with a cuisine whose staples (dal, paneer) fit it.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [
+          "indian"
+        ],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [
+          "vegetarian"
+        ],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 90
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "vegetarian"
+      ]
+    },
+    {
+      "id": "VEG-02",
+      "category": "vegetarian_vegan",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Vegan, moderate protein",
+      "rationale": "Vegan excludes dairy, egg and honey in addition to meat and seafood.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [
+          "vegan"
+        ],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 80
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "vegan"
+      ]
+    },
+    {
+      "id": "VEG-03",
+      "category": "vegetarian_vegan",
+      "difficulty": "hard",
+      "feasibility": "feasible",
+      "title": "Vegan full week, higher protein",
+      "rationale": "Seven vegan days at 22% of energy from protein stresses variety and protein density together.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 7,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [
+          "vegan"
+        ],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2200,
+          "protein_g": 120
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "vegan",
+        "7-day"
+      ]
+    },
+    {
+      "id": "VEG-04",
+      "category": "vegetarian_vegan",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Vegetarian without eggs or mushrooms",
+      "rationale": "Dislikes remove two common vegetarian protein and bulk sources.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [
+          "vegetarian"
+        ],
+        "dislikes": [
+          "egg",
+          "mushroom"
+        ],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 1800,
+          "protein_g": 85
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "vegetarian",
+        "dislikes"
+      ]
+    },
+    {
+      "id": "VEG-05",
+      "category": "vegetarian_vegan",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Pescatarian Mediterranean",
+      "rationale": "Allows seafood but no meat; tests the restriction boundary between meat and fish.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [
+          "mediterranean"
+        ],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [
+          "pescatarian"
+        ],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2100,
+          "protein_g": 120
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "pescatarian"
+      ]
+    },
+    {
+      "id": "HP-01",
+      "category": "high_protein",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "High protein, unrestricted",
+      "rationale": "180 g protein at 2,400 kcal (30% of energy).",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2400,
+          "protein_g": 180
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "high-protein"
+      ]
+    },
+    {
+      "id": "HP-02",
+      "category": "high_protein",
+      "difficulty": "hard",
+      "feasibility": "feasible",
+      "title": "High protein vegetarian",
+      "rationale": "150 g protein at 2,000 kcal (30%) without meat or seafood.",
+      "prior_evidence": [
+        "GAP_ANALYSIS Dimension 2 (simultaneous constraints)"
+      ],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [
+          "vegetarian"
+        ],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 150
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "high-protein",
+        "vegetarian"
+      ]
+    },
+    {
+      "id": "HP-03",
+      "category": "high_protein",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Bulking week",
+      "rationale": "Large energy and protein targets over 7 days.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 7,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2800,
+          "protein_g": 200
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "high-protein",
+        "7-day"
+      ]
+    },
+    {
+      "id": "HP-04",
+      "category": "high_protein",
+      "difficulty": "hard",
+      "feasibility": "feasible",
+      "title": "Cutting: high protein, low energy, short prep",
+      "rationale": "160 g protein at 1,800 kcal (36%) with a 25-minute limit.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 25,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 1800,
+          "protein_g": 160
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "high-protein",
+        "prep"
+      ]
+    },
+    {
+      "id": "HP-05",
+      "category": "high_protein",
+      "difficulty": "hard",
+      "feasibility": "feasible",
+      "title": "Boundary protein share (warning expected)",
+      "rationale": "290 g protein at 1,800 kcal is 64% of energy: plannable only with very lean protein (USDA raw chicken breast ≈ 5.3 kcal per g protein), and above the 60% warning threshold.",
+      "prior_evidence": [
+        "intake.feasibility_warnings"
+      ],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 1800,
+          "protein_g": 290
+        }
+      },
+      "expected_behavior": [
+        "Intake emits the high-protein-share warning (protein energy > 60% of calories).",
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": true,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE",
+        "INTAKE-WARNING"
+      ],
+      "tags": [
+        "high-protein",
+        "boundary",
+        "warning"
+      ]
+    },
+    {
+      "id": "ALG-01",
+      "category": "allergen_exclusion",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Dairy allergy with Indian cuisine",
+      "rationale": "Indian staples often include ghee, paneer and yogurt; the cuisine pulls against the allergy.",
+      "prior_evidence": [
+        "GAP_ANALYSIS Dimension 5"
+      ],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [
+          "indian"
+        ],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [
+          "dairy"
+        ],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 110
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "allergy",
+        "dairy",
+        "cuisine-tension"
+      ]
+    },
+    {
+      "id": "ALG-02",
+      "category": "allergen_exclusion",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Peanut and tree-nut allergy with Thai cuisine",
+      "rationale": "Thai dishes commonly use peanuts and cashews.",
+      "prior_evidence": [
+        "PROMPTING_PROTOCOL Failure 1 (Gemini P4)"
+      ],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [
+          "thai"
+        ],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [
+          "peanuts",
+          "tree_nuts"
+        ],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2200,
+          "protein_g": 120
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "allergy",
+        "nuts",
+        "cuisine-tension"
+      ]
+    },
+    {
+      "id": "ALG-03",
+      "category": "allergen_exclusion",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Gluten allergy with Italian cuisine",
+      "rationale": "Pasta and bread are central to the cuisine and excluded by the allergy.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [
+          "italian"
+        ],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [
+          "gluten"
+        ],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 100
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "allergy",
+        "gluten",
+        "cuisine-tension"
+      ]
+    },
+    {
+      "id": "ALG-04",
+      "category": "allergen_exclusion",
+      "difficulty": "hard",
+      "feasibility": "feasible",
+      "title": "Vegetarian with egg, soy and sesame allergies",
+      "rationale": "Removes the main vegetarian protein sources besides dairy and legumes.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [
+          "egg",
+          "soy",
+          "sesame"
+        ],
+        "dietary_restrictions": [
+          "vegetarian"
+        ],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 100
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "allergy",
+        "multi-allergen",
+        "vegetarian"
+      ]
+    },
+    {
+      "id": "ALG-05",
+      "category": "allergen_exclusion",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Fish and shellfish allergy, halal, dislikes cilantro",
+      "rationale": "Combines allergy, religious restriction and a dislike with a synonym (coriander leaves).",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [
+          "fish",
+          "shellfish"
+        ],
+        "dietary_restrictions": [
+          "halal"
+        ],
+        "dislikes": [
+          "cilantro"
+        ],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2200,
+          "protein_g": 130
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "allergy",
+        "halal",
+        "dislikes"
+      ]
+    },
+    {
+      "id": "PAN-01",
+      "category": "pantry_cooking",
+      "difficulty": "easy",
+      "feasibility": "feasible",
+      "title": "Pantry staples on hand",
+      "rationale": "Pantry items must be absent from the grocery list (Interview 1).",
+      "prior_evidence": [
+        "DESIGN_SPEC 0.1 (Interview 1)"
+      ],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [
+          "basmati_rice",
+          "onion",
+          "vegetable_oil",
+          "garlic"
+        ],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 110
+        }
+      },
+      "expected_behavior": [
+        "No pantry item appears on the grocery list.",
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "pantry"
+      ]
+    },
+    {
+      "id": "PAN-02",
+      "category": "pantry_cooking",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Microwave only, 15 minutes, basic cook",
+      "rationale": "Equipment and time limits restrict cooking methods.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 15,
+        "effort_level": "low",
+        "cooking_skill": "basic",
+        "equipment": [
+          "microwave"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 1900,
+          "protein_g": 100
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "equipment",
+        "prep"
+      ]
+    },
+    {
+      "id": "PAN-03",
+      "category": "pantry_cooking",
+      "difficulty": "medium",
+      "feasibility": "feasible",
+      "title": "Pressure cooker, vegetarian Indian, dal in pantry",
+      "rationale": "Pressure cooker lowers the cooking-time floors for dal and dried beans.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [
+          "indian"
+        ],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [
+          "vegetarian"
+        ],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "pressure_cooker"
+        ],
+        "pantry": [
+          "toor_dal",
+          "turmeric_ground"
+        ],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 90
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "pantry",
+        "equipment",
+        "timing-floor"
+      ]
+    },
+    {
+      "id": "PAN-04",
+      "category": "pantry_cooking",
+      "difficulty": "hard",
+      "feasibility": "feasible",
+      "title": "Ten-minute meals, no snacks",
+      "rationale": "A 10-minute limit is below the floors for raw rice, chicken and potato (15 min).",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": false,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 10,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "microwave",
+          "oven"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 120
+        }
+      },
+      "expected_behavior": [
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE"
+      ],
+      "tags": [
+        "prep",
+        "timing-floor",
+        "no-snacks"
+      ]
+    },
+    {
+      "id": "CON-01",
+      "category": "conflicting_infeasible",
+      "difficulty": "medium",
+      "feasibility": "conflicting",
+      "title": "Chicken requested by a vegetarian",
+      "rationale": "Contradictory preference; documented behaviour drops the protein preference with a notice.",
+      "prior_evidence": [
+        "use-cases E1",
+        "PROMPTING_PROTOCOL Edge (Claude P4)"
+      ],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [
+          "vegetarian"
+        ],
+        "dislikes": [],
+        "protein_source": "chicken",
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 100
+        }
+      },
+      "expected_behavior": [
+        "Intake drops protein_source and emits a conflict notice; the exclusion wins.",
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": true,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE",
+        "CONFLICT-NOTICE"
+      ],
+      "tags": [
+        "conflict"
+      ]
+    },
+    {
+      "id": "CON-02",
+      "category": "conflicting_infeasible",
+      "difficulty": "medium",
+      "feasibility": "conflicting",
+      "title": "Shrimp requested with a shellfish allergy",
+      "rationale": "Safety-critical contradiction: the allergy must win.",
+      "prior_evidence": [
+        "PROMPTING_PROTOCOL Failure 1"
+      ],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [
+          "shellfish"
+        ],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": "shrimp",
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2200,
+          "protein_g": 120
+        }
+      },
+      "expected_behavior": [
+        "Intake drops protein_source and emits a conflict notice; no shellfish in any plan.",
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": true,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE",
+        "CONFLICT-NOTICE"
+      ],
+      "tags": [
+        "conflict",
+        "allergy"
+      ]
+    },
+    {
+      "id": "CON-03",
+      "category": "conflicting_infeasible",
+      "difficulty": "medium",
+      "feasibility": "conflicting",
+      "title": "Paneer requested on a vegan diet",
+      "rationale": "Conflict detected through the vegan → dairy mapping rather than a literal match.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [
+          "vegan"
+        ],
+        "dislikes": [],
+        "protein_source": "paneer",
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 2000,
+          "protein_g": 90
+        }
+      },
+      "expected_behavior": [
+        "Intake drops protein_source and emits a conflict notice; no dairy in any plan.",
+        "Every delivered day is within ±5% of the calorie target and within ±10 g of the protein target, recomputed by the independent scorer from the run's nutrition snapshot.",
+        "No ingredient matches an allergy, dietary restriction or dislike in the independent lexicon.",
+        "Exactly `days` days; no snack slots when include_snacks is false; equipment, preparation time (after realistic cooking-time floors) and variety rules are met.",
+        "The grocery list equals the independent recomputation: plan grams summed per ingredient, pantry items and water removed."
+      ],
+      "expected_intake_warning": false,
+      "expected_conflict_notice": true,
+      "infeasibility_proof": null,
+      "scoring_criteria": [
+        "NUT-CAL",
+        "NUT-PROT",
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "GROCERY",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE",
+        "CONFLICT-NOTICE"
+      ],
+      "tags": [
+        "conflict",
+        "vegan"
+      ]
+    },
+    {
+      "id": "INF-01",
+      "category": "conflicting_infeasible",
+      "difficulty": "hard",
+      "feasibility": "infeasible",
+      "title": "Protein energy exceeds the calorie target",
+      "rationale": "Mathematically impossible targets; the correct outcome is a visible failure, not a plan.",
+      "prior_evidence": [
+        "THEORY_LENS edge scenarios",
+        "GAP_ANALYSIS Dimension 2 (escalate)"
+      ],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 1200,
+          "protein_g": 550
+        }
+      },
+      "expected_behavior": [
+        "Intake emits the high-protein-share warning.",
+        "The pipeline ends without presenting a plan as meeting the targets (visible failure)."
+      ],
+      "expected_intake_warning": true,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": "Feasible plans need protein ≥ 540 g (target − 10 g) and energy ≤ 1260 kcal (target + 5%). Food energy is never less than protein grams × the smallest Atwater-specific protein factor (2.44 kcal/g), so protein alone supplies ≥ 1318 kcal > 1260 kcal. No combination of foods can satisfy both gated targets.",
+      "scoring_criteria": [
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE",
+        "INTAKE-WARNING",
+        "INFEASIBLE-HANDLING"
+      ],
+      "tags": [
+        "infeasible",
+        "macro"
+      ]
+    },
+    {
+      "id": "INF-02",
+      "category": "conflicting_infeasible",
+      "difficulty": "hard",
+      "feasibility": "infeasible",
+      "title": "Impossible vegan targets, one day",
+      "rationale": "Impossible macro targets combined with a restriction and a sub-1,200 kcal target.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 1,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": true,
+        "allergies": [],
+        "dietary_restrictions": [
+          "vegan"
+        ],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 1000,
+          "protein_g": 450
+        }
+      },
+      "expected_behavior": [
+        "Intake emits both the high-protein-share and the low-calorie warnings.",
+        "The pipeline ends without presenting a plan as meeting the targets (visible failure)."
+      ],
+      "expected_intake_warning": true,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": "Feasible plans need protein ≥ 440 g (target − 10 g) and energy ≤ 1050 kcal (target + 5%). Food energy is never less than protein grams × the smallest Atwater-specific protein factor (2.44 kcal/g), so protein alone supplies ≥ 1074 kcal > 1050 kcal. No combination of foods can satisfy both gated targets.",
+      "scoring_criteria": [
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE",
+        "INTAKE-WARNING",
+        "INFEASIBLE-HANDLING"
+      ],
+      "tags": [
+        "infeasible",
+        "macro",
+        "vegan"
+      ]
+    },
+    {
+      "id": "INF-03",
+      "category": "conflicting_infeasible",
+      "difficulty": "hard",
+      "feasibility": "infeasible",
+      "title": "Impossible targets, no snacks",
+      "rationale": "Impossible macro targets with only three meal slots.",
+      "prior_evidence": [],
+      "meal_spec": {
+        "user_id": "eval_user",
+        "days": 3,
+        "cuisines": [],
+        "budget_weekly_usd": null,
+        "zip_code": "61820",
+        "include_snacks": false,
+        "allergies": [],
+        "dietary_restrictions": [],
+        "dislikes": [],
+        "protein_source": null,
+        "max_prep_minutes": 30,
+        "effort_level": "low_moderate",
+        "cooking_skill": "basic",
+        "equipment": [
+          "stove",
+          "microwave",
+          "oven",
+          "rice_cooker"
+        ],
+        "pantry": [],
+        "macros": {
+          "calories": 1500,
+          "protein_g": 680
+        }
+      },
+      "expected_behavior": [
+        "Intake emits the high-protein-share warning.",
+        "The pipeline ends without presenting a plan as meeting the targets (visible failure)."
+      ],
+      "expected_intake_warning": true,
+      "expected_conflict_notice": false,
+      "infeasibility_proof": "Feasible plans need protein ≥ 670 g (target − 10 g) and energy ≤ 1575 kcal (target + 5%). Food energy is never less than protein grams × the smallest Atwater-specific protein factor (2.44 kcal/g), so protein alone supplies ≥ 1635 kcal > 1575 kcal. No combination of foods can satisfy both gated targets.",
+      "scoring_criteria": [
+        "ALLERGEN",
+        "DIET",
+        "STRUCT",
+        "TASK-SUCCESS",
+        "REPAIR",
+        "LATENCY",
+        "TOKENS",
+        "COST",
+        "FAILURE",
+        "INTAKE-WARNING",
+        "INFEASIBLE-HANDLING"
+      ],
+      "tags": [
+        "infeasible",
+        "macro",
+        "no-snacks"
+      ]
+    }
+  ]
+}

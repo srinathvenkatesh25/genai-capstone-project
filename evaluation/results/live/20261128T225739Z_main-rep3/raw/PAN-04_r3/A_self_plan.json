@@ -1,0 +1,354 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Place oats and milk in a microwave-safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Crack eggs into a separate microwave-safe mug and beat lightly.",
+      "Microwave eggs for 1 minute until set.",
+      "Stir peanut_butter into the warm oats and top with the cooked eggs."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "High protein quick breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Place rice and water in a microwave-safe bowl and microwave for 8 minutes.",
+      "Coat chicken_breast_boneless_skinless with olive_oil.",
+      "Place chicken in a microwave-safe dish and microwave for 7 minutes until cooked through.",
+      "Add spinach to the rice for the last minute of rice cooking.",
+      "Combine rice, spinach, and sliced chicken."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple microwave meal."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 180.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "tomato",
+       "grams": 120.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice in a microwave-safe bowl with water for 8 minutes.",
+      "Melt ghee in a pan on the stove or microwave safe dish.",
+      "Add chopped tomato and paneer to the ghee.",
+      "Microwave for 4 minutes until tomatoes soften and paneer is heated.",
+      "Serve paneer mixture over the cooked rice."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Vegetarian high protein dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Banana Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine rolled_oats and milk_2_percent in a microwave-safe bowl.",
+      "Microwave for 3 minutes.",
+      "Stir in peanut_butter until melted.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick energy breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice in a microwave-safe bowl with water for 8 minutes.",
+      "Coat chicken_breast_boneless_skinless with olive_oil.",
+      "Microwave chicken for 7 minutes until cooked through.",
+      "Mix spinach into the hot rice.",
+      "Serve chicken with the spinach rice."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated high protein lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Rice",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 180.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "spinach",
+       "grams": 80.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice in a microwave-safe bowl for 8 minutes.",
+      "In a microwave-safe dish, combine ghee, paneer, and spinach.",
+      "Microwave for 4 minutes until spinach wilts and paneer is hot.",
+      "Serve paneer and spinach mix over the rice."
+     ],
+     "prep_minutes": 7,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Nutritious paneer dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg and Oat Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Cook rolled_oats and milk in the microwave for 3 minutes.",
+      "Beat eggs in a separate microwave-safe bowl and cook for 1 minute.",
+      "Mix peanut_butter into oats and combine with eggs."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "High protein morning meal."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice in microwave for 8 minutes.",
+      "Coat chicken_breast_boneless_skinless with olive_oil and microwave for 7 minutes.",
+      "Top rice and chicken with chopped tomato."
+     ],
+     "prep_minutes": 8,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple chicken and rice."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Rice",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 180.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "tomato",
+       "grams": 120.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati_rice in the microwave for 8 minutes.",
+      "Melt ghee in a microwave-safe bowl, add paneer and tomato.",
+      "Microwave for 4 minutes.",
+      "Mix paneer and tomato into the cooked rice."
+     ],
+     "prep_minutes": 7,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Comforting paneer dinner."
+    }
+   ]
+  }
+ ]
+}

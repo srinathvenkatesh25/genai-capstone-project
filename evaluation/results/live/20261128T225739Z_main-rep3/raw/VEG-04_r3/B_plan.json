@@ -1,0 +1,457 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 225,
+       "preparation": "cold"
+      },
+      {
+       "name": "banana",
+       "grams": 90,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and simple breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 145,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 55,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 85,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove with water.",
+      "Heat olive oil in a pan on the stove.",
+      "Pan fry paneer cubes until golden.",
+      "Add chopped tomato and cook until soft.",
+      "Mix paneer tomato masala with cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Tasty paneer and rice bowl."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 50,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread in an oven.",
+      "Spread peanut butter evenly over the toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Energy boosting snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Lentil Soup and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 60,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 45,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse masoor dal and basmati rice.",
+      "Cook dal and rice in separate pots on the stove with water until tender.",
+      "Heat ghee in a small pan on the stove and fry chopped onion until golden.",
+      "Pour onion ghee mixture over the cooked dal and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dal chawal."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Banana Oatmeal",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 225,
+       "preparation": "cold"
+      },
+      {
+       "name": "banana",
+       "grams": 90,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine oats and milk in a microwave safe bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick morning oats."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 145,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Healthy protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Tomato Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 60,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 80,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove.",
+      "Heat olive oil in a pan on the stove and cook paneer and tomatoes.",
+      "Mix into the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple paneer lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Bread",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 55,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast bread slices in the oven.",
+      "Spread peanut butter over toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Quick bite."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 65,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 50,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil moong dal and basmati rice on the stove until soft.",
+      "Temper with ghee and chopped onion in a pan on the stove.",
+      "Mix and serve hot."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nourishing dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 40,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 225,
+       "preparation": "cold"
+      },
+      {
+       "name": "banana",
+       "grams": 90,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Mix rolled oats and milk in a microwave safe bowl.",
+      "Microwave for 3 minutes.",
+      "Add banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 145,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Eat yogurt from a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Meal",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 55,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 85,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice on the stove.",
+      "Cook paneer, olive oil, and tomato in a pan on the stove.",
+      "Combine and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Delicious lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 50,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 25,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Toast bread in the oven.",
+      "Spread peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Simple snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Toor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 65,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 45,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "onion",
+       "grams": 50,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil toor dal and basmati rice on the stove until cooked.",
+      "Saut\u00e9 onion in ghee on the stove.",
+      "Mix into the dal and serve with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic dal and rice."
+    }
+   ]
+  }
+ ]
+}

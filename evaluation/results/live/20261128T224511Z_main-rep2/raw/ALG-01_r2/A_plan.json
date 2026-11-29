@@ -1,0 +1,448 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Boil water in a pot.",
+      "2. Stir in oats and cook for 5 minutes.",
+      "3. Top with peanut butter and banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty oat bowl"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Boil water in a pot.",
+      "2. Cook eggs for 10 minutes.",
+      "3. Peel and eat."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein boost"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "washed"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice in a pot with water.",
+      "2. Heat olive oil in a pan and cook chicken cubes until done.",
+      "3. Toss in spinach until wilted.",
+      "4. Serve chicken and spinach over rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple one-pan lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Fruit Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Peel and eat banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Boil toor dal in a pot until soft.",
+      "2. Cook basmati rice in another pot.",
+      "3. Saut\u00e9 onion in olive oil and mix into dal.",
+      "4. Serve dal over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner"
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Boil water in a pot.",
+      "2. Stir in oats and cook for 5 minutes.",
+      "3. Top with peanut butter and banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty oat bowl"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Boil water in a pot.",
+      "2. Cook eggs for 10 minutes.",
+      "3. Peel and eat."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein boost"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "washed"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice in a pot with water.",
+      "2. Heat olive oil in a pan and cook chicken cubes until done.",
+      "3. Toss in spinach until wilted.",
+      "4. Serve chicken and spinach over rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple one-pan lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Fruit Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Peel and eat banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Boil toor dal in a pot until soft.",
+      "2. Cook basmati rice in another pot.",
+      "3. Saut\u00e9 onion in olive oil and mix into dal.",
+      "4. Serve dal over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner"
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Boil water in a pot.",
+      "2. Stir in oats and cook for 5 minutes.",
+      "3. Top with peanut butter and banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty oat bowl"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "1. Boil water in a pot.",
+      "2. Cook eggs for 10 minutes.",
+      "3. Peel and eat."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein boost"
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "washed"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice in a pot with water.",
+      "2. Heat olive oil in a pan and cook chicken cubes until done.",
+      "3. Toss in spinach until wilted.",
+      "4. Serve chicken and spinach over rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple one-pan lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Fruit Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "1. Peel and eat banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Dal and Rice",
+     "ingredients": [
+      {
+       "name": "toor_dal",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Boil toor dal in a pot until soft.",
+      "2. Cook basmati rice in another pot.",
+      "3. Saut\u00e9 onion in olive oil and mix into dal.",
+      "4. Serve dal over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting dinner"
+    }
+   ]
+  }
+ ]
+}

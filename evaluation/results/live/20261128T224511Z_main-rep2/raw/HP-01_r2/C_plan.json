@@ -1,0 +1,469 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Egg Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 160.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pot over the stove.",
+      "Scramble eggs in the pot, then remove and set aside.",
+      "Pour milk and rolled oats into the pot.",
+      "Cook over stove for 5 minutes until thick.",
+      "Top oats with the scrambled eggs."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple high protein oatmeal."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 110.0,
+       "preparation": "peeled"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Peel the banana.",
+      "Dip banana slices into peanut butter."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 275.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker with water.",
+      "Heat olive oil in a pot over the stove.",
+      "Add diced chicken breast and cook until browned.",
+      "Add chopped tomato and cook until soft.",
+      "Serve chicken tomato mix over cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Batch cook extra rice for Tuesday."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 230.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 160.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 155.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pot over the stove.",
+      "Add sliced onion and saut\u00e9 until translucent.",
+      "Add paneer cubes and cook until golden.",
+      "Add spinach and stir until wilted.",
+      "Serve warm."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick iron and protein rich dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats and Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 230.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "Combine milk and oats in a microwave safe bowl.",
+      "Microwave for 3 minutes.",
+      "Stir in peanut butter until melted and smooth."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 125.0,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Eat the banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Energy boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 380.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 120.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker.",
+      "Heat olive oil in a pot over the stove.",
+      "Cook diced chicken until done.",
+      "Toss in spinach until wilted.",
+      "Combine with cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 280.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Put yogurt in a bowl and consume."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Afternoon protein."
+    },
+    {
+     "slot": "dinner",
+     "title": "Egg and Potato Skillet",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 210.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "potato",
+       "grams": 225.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Boil potato cubes in a microwave with water for 5 minutes to soften.",
+      "Heat olive oil in a pot over the stove.",
+      "Add chopped onion and cooked potatoes, saut\u00e9 until crisp.",
+      "Crack eggs directly into the pot, scramble everything together until eggs are cooked."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Comfort dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats with Milk and Eggs",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg",
+       "grams": 105.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Cook rolled oats and milk in a pot over the stove for 5 minutes.",
+      "In a separate small pan or microwave, cook the eggs.",
+      "Mix eggs into the cooked oats."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Power breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 55.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 90.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread.",
+      "Spread peanut butter over the toast.",
+      "Top with banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Easy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 160.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker.",
+      "Heat olive oil in a pot over the stove.",
+      "Brown the paneer cubes, then add chopped tomatoes.",
+      "Mix paneer and tomato masala with the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Vegetarian lunch option."
+    },
+    {
+     "slot": "evening",
+     "title": "Greek Yogurt",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 240.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Serve yogurt in a bowl and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Chicken and Potato Mash",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 290.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "potato",
+       "grams": 180.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "Microwave potato cubes with water for 7 minutes until tender, then mash.",
+      "Heat olive oil in a pot over the stove and cook diced chicken.",
+      "Add spinach to chicken until wilted.",
+      "Serve chicken alongside the mashed potatoes."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave",
+      "stove"
+     ],
+     "notes": "Hearty dinner."
+    }
+   ]
+  }
+ ]
+}

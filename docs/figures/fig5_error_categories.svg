@@ -1,0 +1,50 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 422' width='900' height='422' role='img' aria-label='Figure 5. Error categories before and after repair' font-family='system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>
+<title>Figure 5. Error categories before and after repair</title>
+<rect width='900' height='422' fill='#fcfcfb'/>
+<text x='20.0' y='28.0' font-size='16' fill='#0b0b0b' text-anchor='start' font-weight='700' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>Figure 5. Constraint violations before and after validation + repair</text>
+<text x='20.0' y='47.0' font-size='11' fill='#52514e' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>Counts out of 81 feasible + conflicting runs. Before repair = configuration B, which is identical to C's round-0 plan in all 90 runs.</text>
+<rect x='20' y='60' width='12' height='12' rx='2' fill='#eb6834'/>
+<text x='38.0' y='70.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>Before repair (B)</text>
+<rect x='200' y='60' width='12' height='12' rx='2' fill='#1baf7a'/>
+<text x='218.0' y='70.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>After repair (C)</text>
+<line x1='230.0' y1='88' x2='230.0' y2='392' stroke='#e6e5e0'/>
+<text x='230.0' y='408.0' font-size='11' fill='#8a8984' text-anchor='middle' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>0</text>
+<line x1='375.7' y1='88' x2='375.7' y2='392' stroke='#e6e5e0'/>
+<text x='375.7' y='408.0' font-size='11' fill='#8a8984' text-anchor='middle' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>20</text>
+<line x1='521.4' y1='88' x2='521.4' y2='392' stroke='#e6e5e0'/>
+<text x='521.4' y='408.0' font-size='11' fill='#8a8984' text-anchor='middle' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>40</text>
+<line x1='667.0' y1='88' x2='667.0' y2='392' stroke='#e6e5e0'/>
+<text x='667.0' y='408.0' font-size='11' fill='#8a8984' text-anchor='middle' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>60</text>
+<line x1='812.7' y1='88' x2='812.7' y2='392' stroke='#e6e5e0'/>
+<text x='812.7' y='408.0' font-size='11' fill='#8a8984' text-anchor='middle' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>80</text>
+<text x='20.0' y='112.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>Calories outside ±5%</text>
+<path d='M230.0,92.0 H306.1 Q310.1,92.0 310.1,96.0 V104.0 Q310.1,108.0 306.1,108.0 H230.0 Z' fill='#eb6834'/>
+<text x='316.1' y='105.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>11</text>
+<path d='M230.0,110.0 H247.9 Q251.9,110.0 251.9,114.0 V122.0 Q251.9,126.0 247.9,126.0 H230.0 Z' fill='#1baf7a'/>
+<text x='257.9' y='123.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>3</text>
+<text x='20.0' y='162.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>Protein outside ±10 g</text>
+<path d='M230.0,142.0 H284.3 Q288.3,142.0 288.3,146.0 V154.0 Q288.3,158.0 284.3,158.0 H230.0 Z' fill='#eb6834'/>
+<text x='294.3' y='155.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>8</text>
+<path d='M230.0,160.0 H247.9 Q251.9,160.0 251.9,164.0 V172.0 Q251.9,176.0 247.9,176.0 H230.0 Z' fill='#1baf7a'/>
+<text x='257.9' y='173.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>3</text>
+<text x='20.0' y='212.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>Meal repeated &gt; 2×</text>
+<path d='M230.0,192.0 H604.8 Q608.8,192.0 608.8,196.0 V204.0 Q608.8,208.0 604.8,208.0 H230.0 Z' fill='#eb6834'/>
+<text x='614.8' y='205.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>52</text>
+<path d='M230.0,210.0 H240.6 Q244.6,210.0 244.6,214.0 V222.0 Q244.6,226.0 240.6,226.0 H230.0 Z' fill='#1baf7a'/>
+<text x='250.6' y='223.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>2</text>
+<text x='20.0' y='262.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>Prep time over limit</text>
+<path d='M230.0,242.0 H502.8 Q506.8,242.0 506.8,246.0 V254.0 Q506.8,258.0 502.8,258.0 H230.0 Z' fill='#eb6834'/>
+<text x='512.8' y='255.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>38</text>
+<path d='M230.0,260.0 H262.4 Q266.4,260.0 266.4,264.0 V272.0 Q266.4,276.0 262.4,276.0 H230.0 Z' fill='#1baf7a'/>
+<text x='272.4' y='273.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>5</text>
+<text x='20.0' y='312.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>Unavailable equipment</text>
+<path d='M230.0,292.0 H247.9 Q251.9,292.0 251.9,296.0 V304.0 Q251.9,308.0 247.9,308.0 H230.0 Z' fill='#eb6834'/>
+<text x='257.9' y='305.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>3</text>
+<line x1='230' y1='310' x2='230' y2='326' stroke='#1baf7a' stroke-width='2'/>
+<text x='236.0' y='323.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>0</text>
+<text x='20.0' y='362.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>Diet restriction violated</text>
+<path d='M230.0,342.0 H233.3 Q237.3,342.0 237.3,346.0 V354.0 Q237.3,358.0 233.3,358.0 H230.0 Z' fill='#eb6834'/>
+<text x='243.3' y='355.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>1</text>
+<line x1='230' y1='360' x2='230' y2='376' stroke='#1baf7a' stroke-width='2'/>
+<text x='236.0' y='373.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='400' paint-order='stroke' stroke='#fcfcfb' stroke-width='3' stroke-linejoin='round'>0</text>
+</svg>

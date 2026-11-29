@@ -1,0 +1,370 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Protein Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 300.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg_white",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Heat milk and oats in a pot on the stove for 5 minutes.",
+      "2. Stir in egg whites slowly while cooking for another 3 minutes.",
+      "3. Top with peanut butter and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 350.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Cook rice in a rice cooker with water.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Cook chicken slices until done.",
+      "4. Add spinach to wilt, then serve over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple lunch bowl."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 250.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 300.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "1. Cook rice in the rice cooker.",
+      "2. Heat ghee in a pot on the stove and saute onions and tomatoes.",
+      "3. Add paneer cubes and simmer until a gravy forms.",
+      "4. Serve warm with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Protein Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 300.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg_white",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Heat milk and oats in a pot on the stove for 5 minutes.",
+      "2. Stir in egg whites slowly while cooking for another 3 minutes.",
+      "3. Top with peanut butter and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 350.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Cook rice in a rice cooker with water.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Cook chicken slices until done.",
+      "4. Add spinach to wilt, then serve over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple lunch bowl."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 250.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 300.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "1. Cook rice in the rice cooker.",
+      "2. Heat ghee in a pot on the stove and saute onions and tomatoes.",
+      "3. Add paneer cubes and simmer until a gravy forms.",
+      "4. Serve warm with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Protein Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 300.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg_white",
+       "grams": 200.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 40.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Heat milk and oats in a pot on the stove for 5 minutes.",
+      "2. Stir in egg whites slowly while cooking for another 3 minutes.",
+      "3. Top with peanut butter and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 350.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Cook rice in a rice cooker with water.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Cook chicken slices until done.",
+      "4. Add spinach to wilt, then serve over rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Simple lunch bowl."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Tomato Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 250.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 300.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "white_rice",
+       "grams": 150.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "1. Cook rice in the rice cooker.",
+      "2. Heat ghee in a pot on the stove and saute onions and tomatoes.",
+      "3. Add paneer cubes and simmer until a gravy forms.",
+      "4. Serve warm with rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Vegetarian dinner."
+    }
+   ]
+  }
+ ]
+}

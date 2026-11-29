@@ -1,0 +1,8 @@
+[
+ "Monday evening ('Roasted Chickpeas'): takes 50 min, limit is 30 \u2014 simplify or swap it",
+ "Tuesday evening ('Peanut Butter Toast'): needs toaster, which is not available \u2014 use only ['microwave', 'oven', 'rice_cooker', 'stove']",
+ "Tuesday dinner ('Chickpea and Spinach Curry'): takes 50 min, limit is 30 \u2014 simplify or swap it",
+ "Wednesday evening ('Roasted Chickpeas'): takes 50 min, limit is 30 \u2014 simplify or swap it",
+ "Wednesday breakfast: 'Oatmeal with Peanut Butter and Banana' already appears on Monday, Tuesday \u2014 choose a different meal",
+ "Wednesday mid_morning: 'Almonds' already appears on Monday, Tuesday \u2014 choose a different meal"
+]

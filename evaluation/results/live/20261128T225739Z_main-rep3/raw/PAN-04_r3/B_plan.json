@@ -1,0 +1,305 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Microwave Oatmeal",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 75,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 285,
+       "preparation": ""
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 120,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Combine oats and milk in a microwave-safe bowl.",
+      "2. Microwave on high for 3 minutes.",
+      "3. Stir in peanut butter and top with sliced banana."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "High protein quick breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Sheet Pan Chicken and Potatoes",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200,
+       "preparation": "chopped"
+      },
+      {
+       "name": "potato",
+       "grams": 285,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Place diced potatoes and chopped chicken on a sheet pan.",
+      "2. Drizzle with olive oil and mix well.",
+      "3. Bake in the oven at 200C for 10 minutes until cooked."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Simple sheet-pan meal. Time raised to 15 min: chicken breast boneless skinless needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Paneer Curry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 155,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 200,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 100,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Heat ghee in a pan and saut\u00e9 chopped onion and tomato until soft.",
+      "2. Add paneer cubes and cook for 5 minutes.",
+      "3. Serve warm."
+     ],
+     "prep_minutes": 6,
+     "equipment_used": [],
+     "notes": "High protein vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg and Bread Toast",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 145,
+       "preparation": "beaten"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 85,
+       "preparation": "sliced"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Heat ghee in a pan.",
+      "2. Dip bread in beaten eggs and toast on both sides until golden."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Fast protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice Bowl",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 125,
+       "preparation": "dry"
+      },
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 140,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Cook rice in a microwave-safe bowl with water.",
+      "2. Cook diced chicken with olive oil in a pan for 6 minutes.",
+      "3. Combine rice and chicken in a bowl."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Easy lunch meal. Time raised to 15 min: white rice needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Spinach Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 190,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 145,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan.",
+      "2. Add paneer and spinach and saut\u00e9 for 5 minutes until spinach wilts."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Light dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Banana Peanut Butter Oats",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 315,
+       "preparation": ""
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 130,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Combine oats and milk in a bowl and microwave for 3 minutes.",
+      "2. Top with peanut butter and banana."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Sheet Pan Chicken and Potatoes",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 235,
+       "preparation": "chopped"
+      },
+      {
+       "name": "potato",
+       "grams": 340,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Toss chicken and potatoes with olive oil on a sheet pan.",
+      "2. Bake in the oven at 200C for 10 minutes."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Repeated lunch. Time raised to 15 min: chicken breast boneless skinless needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Egg Bhurji",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 215,
+       "preparation": "beaten"
+      },
+      {
+       "name": "onion",
+       "grams": 100,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 15,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "1. Heat ghee in a pan and saut\u00e9 onion and tomato.",
+      "2. Pour in beaten eggs and scramble until set."
+     ],
+     "prep_minutes": 6,
+     "equipment_used": [],
+     "notes": "Quick egg dinner."
+    }
+   ]
+  }
+ ]
+}

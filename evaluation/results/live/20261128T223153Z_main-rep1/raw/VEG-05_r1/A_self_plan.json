@@ -1,0 +1,442 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt with Honey and Walnuts",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 350.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek yogurt into a bowl.",
+      "2. Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "High protein quick breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Whole Wheat Bread with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "toasted"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Toast the bread.",
+      "2. Spread peanut butter evenly on top."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "toaster"
+     ],
+     "notes": "Energy boost"
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Egg and Tomato Skillet",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan on the stove.",
+      "2. Saut\u00e9 onion and tomato until soft.",
+      "3. Crack eggs into the pan and scramble until set."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple stovetop meal"
+    },
+    {
+     "slot": "evening",
+     "title": "Apples and Almonds",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Slice the banana and serve."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Light snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea Spinach Stew",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 130.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil on the stove and saut\u00e9 onion.",
+      "2. Add chopped tomato and cook until paste forms.",
+      "3. Stir in pre-boiled chickpeas and spinach.",
+      "4. Simmer for 10 minutes and serve."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein vegetarian dinner"
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt Bowl",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 350.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Put greek yogurt in a bowl.",
+      "2. Add banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Consistent high protein start"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Peanut Butter Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "toasted"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Toast bread.",
+      "2. Spread peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "toaster"
+     ],
+     "notes": "Quick snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Tomato Egg Scramble",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Heat oil in pan on stove.",
+      "2. Cook onion and tomato.",
+      "3. Add eggs and scramble."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fast protein meal"
+    },
+    {
+     "slot": "evening",
+     "title": "Banana Snack",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Peel and eat banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Simple fruit"
+    },
+    {
+     "slot": "dinner",
+     "title": "Spinach Chickpea Curry",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 130.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Heat oil on stove, saut\u00e9 onion and tomato.",
+      "2. Mix in chickpeas and spinach.",
+      "3. Cook until spinach wilts."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nourishing dinner"
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Greek Yogurt and Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 350.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Combine yogurt and banana in a bowl."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Healthy morning meal"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Toast with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "toasted"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Toast bread and spread peanut butter."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "toaster"
+     ],
+     "notes": "Mid morning bite"
+    },
+    {
+     "slot": "lunch",
+     "title": "Simple Tomato Egg Skillet",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Heat oil on stove.",
+      "2. Cook onion and tomato, then scramble eggs."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick protein lunch"
+    },
+    {
+     "slot": "evening",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "1. Eat banana."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Easy snack"
+    },
+    {
+     "slot": "dinner",
+     "title": "Chickpea and Spinach Saute",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 130.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Heat oil in pan on stove.",
+      "2. Saut\u00e9 onion, tomato, chickpeas, and spinach together until warm and tender."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty dinner"
+    }
+   ]
+  }
+ ]
+}

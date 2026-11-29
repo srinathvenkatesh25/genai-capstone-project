@@ -1,0 +1,509 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Combine rolled oats and milk in a pot.",
+      "2. Cook on stove over medium heat for 5 minutes until creamy.",
+      "3. Stir in peanut butter until melted.",
+      "4. Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Hearty start with good protein."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Honey",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Scoop greek yogurt into a bowl.",
+      "2. Enjoy immediately."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Quick protein boost."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice using the rice cooker.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Saut\u00e9 paneer cubes until golden brown.",
+      "4. Toss in spinach until wilted.",
+      "5. Serve paneer and spinach over cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Balanced lunch with paneer protein."
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 60.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 2.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "1. Toss boiled chickpeas with olive oil and cumin powder.",
+      "2. Spread on a sheet pan and bake in oven at 200C for 15 minutes until crunchy."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Crunchy snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Tofu and Lentil Curry",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "1. Rinse moong dal and boil in a pot with water until soft.",
+      "2. Heat ghee in a separate pan on the stove.",
+      "3. Saut\u00e9 chopped onion and tomato until soft.",
+      "4. Stir in cumin powder and cooked dal.",
+      "5. Simmer for 5 minutes and serve warm."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm and comforting dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 200.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Combine rolled oats and milk in a pot.",
+      "2. Cook on stove over medium heat for 5 minutes until creamy.",
+      "3. Stir in peanut butter until melted.",
+      "4. Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeat breakfast for efficiency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Portion",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Portion greek yogurt into a bowl.",
+      "2. Eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple dairy snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer and Spinach Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice in the rice cooker.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Saut\u00e9 paneer and spinach until combined.",
+      "4. Mix with cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Similar to Monday lunch with fresh spinach."
+    },
+    {
+     "slot": "evening",
+     "title": "Spiced Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 60.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "chili_powder",
+       "grams": 2.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "1. Toss boiled chickpeas with olive oil and chili powder.",
+      "2. Roast in oven at 200C for 15 minutes."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Spicy snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 3.0,
+       "preparation": "ground"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Cook moong dal and basmati rice together in a pot with water until tender.",
+      "2. Heat ghee in a pan on the stove, saut\u00e9 onion and cumin powder.",
+      "3. Pour seasoning over the cooked dal and rice mixture.",
+      "4. Stir well and serve."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Classic khichdi style dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 90.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 220.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Combine oats and milk in a pot.",
+      "2. Cook on stove for 5 minutes.",
+      "3. Stir in peanut butter and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious morning oats."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "1. Portion greek yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein mid morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 140.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "fresh"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice in rice cooker.",
+      "2. Heat olive oil in a pan on stove.",
+      "3. Saut\u00e9 paneer and spinach.",
+      "4. Combine with rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Consistent meal for routine."
+    },
+    {
+     "slot": "evening",
+     "title": "Baked Chickpeas",
+     "ingredients": [
+      {
+       "name": "chickpeas_dry",
+       "grams": 60.0,
+       "preparation": "soaked and boiled"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 2.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "1. Toss boiled chickpeas with olive oil and cumin.",
+      "2. Bake in oven at 200C for 15 minutes."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Crunchy evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Tomato Dal with Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 80.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "onion",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "solid"
+      },
+      {
+       "name": "turmeric_powder",
+       "grams": 2.0,
+       "preparation": "ground"
+      }
+     ],
+     "steps": [
+      "1. Boil moong dal in a pot with water and turmeric powder until soft.",
+      "2. Heat ghee in a pan on the stove, saut\u00e9 onion and tomato.",
+      "3. Mix cooked tomato and onion into the dal.",
+      "4. Simmer for 5 minutes and serve."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Tangy lentil dinner."
+    }
+   ]
+  }
+ ]
+}

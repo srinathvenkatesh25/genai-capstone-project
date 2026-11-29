@@ -1,0 +1,351 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Protein Bowl",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 85.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 295.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "egg_white",
+       "grams": 70.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "banana",
+       "grams": 130.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a microwave-safe bowl.",
+      "Heat in microwave for 3 minutes.",
+      "Stir in egg whites immediately until fully blended.",
+      "Microwave for another 2 minutes until thick.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "High protein microwave oats."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Paneer Wrap",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "paneer",
+       "grams": 80.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Coat paneer cubes and olive oil in a microwave bowl.",
+      "Microwave covered for 2 minutes until hot.",
+      "Place paneer and spinach inside the whole wheat bread.",
+      "Fold and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast microwave paneer meal."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Stir",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 220.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 150.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "tomato",
+       "grams": 105.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place ghee and chopped tomatoes in a microwave-safe dish.",
+      "Microwave for 2 minutes until soft.",
+      "Add paneer cubes and chopped spinach.",
+      "Microwave for 4 minutes, stirring halfway through.",
+      "Serve warm."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick paneer dinner."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Egg Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 225.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "egg",
+       "grams": 225.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Whisk eggs in a bowl.",
+      "Coat an oven-safe dish with olive oil.",
+      "Pour eggs and toast bread in the oven.",
+      "Assemble eggs on toast."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [
+      "oven"
+     ],
+     "notes": "Simple egg breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Egg Omelet Wrap",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 200.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 95.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Whisk eggs with chopped spinach in a microwave bowl.",
+      "Add olive oil and mix.",
+      "Microwave for 3 minutes until set.",
+      "Serve inside whole wheat bread."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast microwave egg lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Microwave Egg Bowl",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 190.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 80.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Combine chopped onion, chopped tomato, and ghee in a microwave bowl.",
+      "Microwave for 2 minutes until soft.",
+      "Crack eggs directly into the bowl and scramble slightly.",
+      "Microwave for 2 minutes until eggs are set.",
+      "Serve hot."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast egg and vegetable microwave meal."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Banana Peanut Butter Oats",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 280.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 85.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Mix rolled oats and milk in a bowl.",
+      "Microwave for 3 minutes.",
+      "Stir in peanut butter until melted.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Peanut butter oatmeal."
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Paneer Wrap",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "paneer",
+       "grams": 95.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "raw"
+      }
+     ],
+     "steps": [
+      "Coat paneer cubes and olive oil in a microwave bowl.",
+      "Microwave covered for 2 minutes until hot.",
+      "Place paneer and spinach inside the whole wheat bread.",
+      "Fold and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast microwave paneer meal."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Spinach Stir",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 240.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 160.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "tomato",
+       "grams": 105.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place ghee and chopped tomatoes in a microwave-safe dish.",
+      "Microwave for 2 minutes until soft.",
+      "Add paneer cubes and chopped spinach.",
+      "Microwave for 4 minutes, stirring halfway through.",
+      "Serve warm."
+     ],
+     "prep_minutes": 4,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Repeated favorite dinner."
+    }
+   ]
+  }
+ ]
+}

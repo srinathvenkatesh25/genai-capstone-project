@@ -1,0 +1,463 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 245.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Cook on the stove over medium heat for 5 minutes until thickened.",
+      "Transfer to a bowl and top with peanut butter and sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and protein-boosted breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 145.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and serve."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 95.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a rice cooker with water.",
+      "Heat ghee in a pan on the stove and lightly fry paneer cubes.",
+      "Add spinach and cook until wilted.",
+      "Mix paneer and spinach into the cooked rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Nutritious vegetarian lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 95.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove.",
+      "Boil for 10 minutes, peel and serve."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple protein boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Moong Dal and Rice",
+     "ingredients": [
+      {
+       "name": "moong_dal",
+       "grams": 65.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 50.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse moong dal and basmati rice together.",
+      "Add to a pot with water and boil on the stove until soft.",
+      "Heat ghee in a small pan, fry onion until golden, and stir into the dal and rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Comforting one-pot meal."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 55.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 230.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 105.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Cook on the stove over medium heat for 5 minutes until thickened.",
+      "Transfer to a bowl and top with peanut butter and sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 110.0,
+       "preparation": "plain"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl and serve."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Paneer and Spinach Wrap",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "slices"
+      },
+      {
+       "name": "paneer",
+       "grams": 75.0,
+       "preparation": "crumbled"
+      },
+      {
+       "name": "spinach",
+       "grams": 40.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan on the stove.",
+      "Saut\u00e9 crumbled paneer and spinach until combined.",
+      "Place filling between whole wheat bread slices and toast briefly."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Easy sandwich style lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 85.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a pot of water on the stove.",
+      "Boil for 10 minutes, peel and serve."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Paneer Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 95.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 70.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice using the rice cooker.",
+      "Combine chopped tomato, cubed paneer, and ghee in a microwave-safe bowl.",
+      "Microwave on high for 3 minutes until tomatoes are soft.",
+      "Mix the hot paneer mixture into the cooked rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "rice_cooker",
+      "microwave"
+     ],
+     "notes": "Fast paneer dinner using quick microwave cooking."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs on Toast",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 150.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 60.0,
+       "preparation": "slices"
+      },
+      {
+       "name": "butter",
+       "grams": 10.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Whisk eggs in a bowl.",
+      "Heat butter in a pan on the stove and scramble eggs until set.",
+      "Serve warm on whole wheat bread slices."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein-rich breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Cottage Cheese and Fruit",
+     "ingredients": [
+      {
+       "name": "plain_yogurt",
+       "grams": 145.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 70.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop plain yogurt into a bowl.",
+      "Top with sliced banana and mix."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Mid morning snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Masoor Dal and Rice",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 75.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 40.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Rinse masoor dal and rice.",
+      "Boil together in a pot with water on the stove until soft.",
+      "Temper with ghee and fried onions before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nourishing lentils."
+    },
+    {
+     "slot": "evening",
+     "title": "Roasted Peanuts Snack",
+     "ingredients": [
+      {
+       "name": "peanut_butter",
+       "grams": 25.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 40.0,
+       "preparation": "slices"
+      }
+     ],
+     "steps": [
+      "Spread peanut butter on whole wheat bread slices.",
+      "Cut into smaller pieces and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Simple evening snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Tomato Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 40.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "paneer",
+       "grams": 125.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "melted"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice using the rice cooker.",
+      "Melt ghee in a pan on the stove, saut\u00e9 chopped tomatoes until soft.",
+      "Add paneer cubes and cook for 3 minutes, then fold into the cooked rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "rice_cooker",
+      "stove"
+     ],
+     "notes": "Savory paneer dish."
+    }
+   ]
+  }
+ ]
+}

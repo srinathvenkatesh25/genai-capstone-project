@@ -1,0 +1,190 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs with Black Beans",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 250.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "chickpeas_dry",
+       "grams": 120.0,
+       "preparation": "cooked canned"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "minced"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a pan over medium heat.",
+      "Add minced onion and diced tomato, cook for 3 minutes.",
+      "Pour in beaten eggs and scramble until set.",
+      "Stir in the cooked beans and warm through for 2 minutes."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein Mexican breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt with Banana",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 300.0,
+       "preparation": "plain"
+      },
+      {
+       "name": "banana",
+       "grams": 120.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Mexican Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 250.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 130.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 15.0,
+       "preparation": "none"
+      },
+      {
+       "name": "chili_powder",
+       "grams": 5.0,
+       "preparation": "powder"
+      },
+      {
+       "name": "tomato",
+       "grams": 150.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "Cook white rice using stove or rice cooker.",
+      "Heat olive oil in a pan over medium-high heat.",
+      "Add diced chicken breast and chili powder, cook for 8 minutes.",
+      "Add diced tomato and cook until chicken is fully done.",
+      "Serve chicken and tomato over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove",
+      "rice_cooker"
+     ],
+     "notes": "Hearty Mexican lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 80.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 35.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Toast the whole wheat bread slices.",
+      "Spread peanut butter evenly over the toast.",
+      "Top with banana slices."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [],
+     "notes": "Energy boosting snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Ground Chicken Mexican Skillet",
+     "ingredients": [
+      {
+       "name": "ground_chicken",
+       "grams": 280.0,
+       "preparation": "raw"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "onion",
+       "grams": 80.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "tomato",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "cumin_powder",
+       "grams": 5.0,
+       "preparation": "powder"
+      }
+     ],
+     "steps": [
+      "Heat olive oil in a skillet over medium heat.",
+      "Add chopped onion and cook until translucent.",
+      "Add ground chicken and cumin powder, breaking up the meat with a spoon.",
+      "Cook until chicken is browned thoroughly.",
+      "Stir in diced tomatoes and simmer for 5 minutes."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple savory dinner."
+    }
+   ]
+  }
+ ]
+}

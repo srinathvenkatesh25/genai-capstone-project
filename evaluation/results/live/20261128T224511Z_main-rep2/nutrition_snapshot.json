@@ -1,0 +1,466 @@
+{
+ "almond_milk": {
+  "calories": 19.3,
+  "carbs_g": 0.671,
+  "description": "Almond milk, unsweetened, plain, refrigerated",
+  "fat_g": 1.56,
+  "fdc_id": 2257045,
+  "protein_g": 0.656
+ },
+ "apple": {
+  "calories": 64.7,
+  "carbs_g": 15.7,
+  "description": "Apples, fuji, with skin, raw",
+  "fat_g": 0.162,
+  "fdc_id": 1750340,
+  "protein_g": 0.148
+ },
+ "atta_whole_wheat": {
+  "calories": 370.0,
+  "carbs_g": 71.2,
+  "description": "Flour, whole wheat, unenriched",
+  "fat_g": 2.73,
+  "fdc_id": 790085,
+  "protein_g": 15.1
+ },
+ "banana": {
+  "calories": 89.0,
+  "carbs_g": 22.8,
+  "description": "Bananas, raw",
+  "fat_g": 0.33,
+  "fdc_id": 173944,
+  "protein_g": 1.09
+ },
+ "basmati_rice": {
+  "calories": 365.0,
+  "carbs_g": 80.0,
+  "description": "Rice, white, long-grain, regular, raw, enriched",
+  "fat_g": 0.66,
+  "fdc_id": 168877,
+  "protein_g": 7.13
+ },
+ "bell_pepper": {
+  "calories": 22.9,
+  "carbs_g": 4.78,
+  "description": "Peppers, bell, green, raw",
+  "fat_g": 0.106,
+  "fdc_id": 2258588,
+  "protein_g": 0.715
+ },
+ "black_beans": {
+  "calories": 341.0,
+  "carbs_g": 62.4,
+  "description": "Beans, black, mature seeds, raw",
+  "fat_g": 1.42,
+  "fdc_id": 173734,
+  "protein_g": 21.6
+ },
+ "blueberries": {
+  "calories": 63.9,
+  "carbs_g": 14.6,
+  "description": "Blueberries, raw",
+  "fat_g": 0.306,
+  "fdc_id": 2346411,
+  "protein_g": 0.703
+ },
+ "broccoli": {
+  "calories": 31.0,
+  "carbs_g": 6.27,
+  "description": "Broccoli, raw",
+  "fat_g": 0.34,
+  "fdc_id": 747447,
+  "protein_g": 2.57
+ },
+ "brown_rice": {
+  "calories": 366.0,
+  "carbs_g": 76.7,
+  "description": "Rice, brown, long grain, unenriched, raw",
+  "fat_g": 3.31,
+  "fdc_id": 2512380,
+  "protein_g": 7.25
+ },
+ "butter": {
+  "calories": 570.0,
+  "carbs_g": 26.2,
+  "description": "Seeds, sesame butter, tahini, from raw and stone ground kernels",
+  "fat_g": 48.0,
+  "fdc_id": 169410,
+  "protein_g": 17.8
+ },
+ "canola_oil": {
+  "calories": 884.0,
+  "carbs_g": 0.0,
+  "description": "Oil, canola",
+  "fat_g": 100.0,
+  "fdc_id": 172336,
+  "protein_g": 0.0
+ },
+ "chicken_breast_boneless_skinless": {
+  "calories": 120.0,
+  "carbs_g": 0.0,
+  "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+  "fat_g": 2.62,
+  "fdc_id": 171077,
+  "protein_g": 22.5
+ },
+ "chicken_thigh_boneless_skinless": {
+  "calories": 121.0,
+  "carbs_g": 0.0,
+  "description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+  "fat_g": 4.12,
+  "fdc_id": 173627,
+  "protein_g": 19.7
+ },
+ "chickpeas_dry": {
+  "calories": 378.0,
+  "carbs_g": 63.0,
+  "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+  "fat_g": 6.04,
+  "fdc_id": 173756,
+  "protein_g": 20.5
+ },
+ "chili_powder": {
+  "calories": 282.0,
+  "carbs_g": 49.7,
+  "description": "Spices, chili powder",
+  "fat_g": 14.3,
+  "fdc_id": 171319,
+  "protein_g": 13.5
+ },
+ "coriander_powder": {
+  "calories": 298.0,
+  "carbs_g": 55.0,
+  "description": "Spices, coriander seed",
+  "fat_g": 17.8,
+  "fdc_id": 170922,
+  "protein_g": 12.4
+ },
+ "cumin_powder": {
+  "calories": 375.0,
+  "carbs_g": 44.2,
+  "description": "Spices, cumin seed",
+  "fat_g": 22.3,
+  "fdc_id": 170923,
+  "protein_g": 17.8
+ },
+ "curd": {
+  "calories": 78.0,
+  "carbs_g": 5.57,
+  "description": "Yogurt, plain, whole milk",
+  "fat_g": 4.48,
+  "fdc_id": 2259793,
+  "protein_g": 3.82
+ },
+ "curry_powder": {
+  "calories": 325.0,
+  "carbs_g": 55.8,
+  "description": "Spices, curry powder",
+  "fat_g": 14.0,
+  "fdc_id": 170924,
+  "protein_g": 14.3
+ },
+ "edamame_frozen": {
+  "calories": 121.0,
+  "carbs_g": 8.91,
+  "description": "Edamame, frozen, prepared",
+  "fat_g": 5.2,
+  "fdc_id": 168411,
+  "protein_g": 11.9
+ },
+ "egg": {
+  "calories": 143.0,
+  "carbs_g": 0.72,
+  "description": "Egg, whole, raw, fresh",
+  "fat_g": 9.51,
+  "fdc_id": 171287,
+  "protein_g": 12.6
+ },
+ "egg_white": {
+  "calories": 52.0,
+  "carbs_g": 0.73,
+  "description": "Egg, white, raw, fresh",
+  "fat_g": 0.17,
+  "fdc_id": 172183,
+  "protein_g": 10.9
+ },
+ "eggs": {
+  "calories": 143.0,
+  "carbs_g": 0.72,
+  "description": "Egg, whole, raw, fresh",
+  "fat_g": 9.51,
+  "fdc_id": 171287,
+  "protein_g": 12.6
+ },
+ "garam_masala": {
+  "calories": 325.0,
+  "carbs_g": 55.8,
+  "description": "Spices, curry powder",
+  "fat_g": 14.0,
+  "fdc_id": 170924,
+  "protein_g": 14.3
+ },
+ "ghee": {
+  "calories": 876.0,
+  "carbs_g": 0.0,
+  "description": "Butter oil, anhydrous",
+  "fat_g": 99.5,
+  "fdc_id": 173412,
+  "protein_g": 0.28
+ },
+ "greek_yogurt_nonfat": {
+  "calories": 61.0,
+  "carbs_g": 3.64,
+  "description": "Yogurt, Greek, plain, nonfat",
+  "fat_g": 0.37,
+  "fdc_id": 330137,
+  "protein_g": 10.3
+ },
+ "ground_beef": {
+  "calories": 198.0,
+  "carbs_g": 0.0,
+  "description": "Beef, grass-fed, ground, raw",
+  "fat_g": 12.7,
+  "fdc_id": 168608,
+  "protein_g": 19.4
+ },
+ "ground_chicken": {
+  "calories": 143.0,
+  "carbs_g": 0.04,
+  "description": "Chicken, ground, raw",
+  "fat_g": 8.1,
+  "fdc_id": 171116,
+  "protein_g": 17.4
+ },
+ "honey": {
+  "calories": 304.0,
+  "carbs_g": 82.4,
+  "description": "Honey",
+  "fat_g": 0.0,
+  "fdc_id": 169640,
+  "protein_g": 0.3
+ },
+ "jasmine_rice": {
+  "calories": 370.0,
+  "carbs_g": 77.2,
+  "description": "Rice, black, unenriched, raw",
+  "fat_g": 3.44,
+  "fdc_id": 2710825,
+  "protein_g": 7.57
+ },
+ "lemon": {
+  "calories": 29.0,
+  "carbs_g": 9.32,
+  "description": "Lemons, raw, without peel",
+  "fat_g": 0.3,
+  "fdc_id": 167746,
+  "protein_g": 1.1
+ },
+ "masoor_dal": {
+  "calories": 358.0,
+  "carbs_g": 63.1,
+  "description": "Lentils, pink or red, raw",
+  "fat_g": 2.17,
+  "fdc_id": 174284,
+  "protein_g": 23.9
+ },
+ "milk_2_percent": {
+  "calories": 50.0,
+  "carbs_g": 4.8,
+  "description": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+  "fat_g": 1.98,
+  "fdc_id": 171267,
+  "protein_g": 3.3
+ },
+ "moong_dal": {
+  "calories": 347.0,
+  "carbs_g": 62.6,
+  "description": "Mung beans, mature seeds, raw",
+  "fat_g": 1.15,
+  "fdc_id": 174256,
+  "protein_g": 23.9
+ },
+ "olive_oil": {
+  "calories": 884.0,
+  "carbs_g": 0.0,
+  "description": "Oil, olive, salad or cooking",
+  "fat_g": 100.0,
+  "fdc_id": 171413,
+  "protein_g": 0.0
+ },
+ "onion": {
+  "calories": 40.0,
+  "carbs_g": 9.34,
+  "description": "Onions, raw",
+  "fat_g": 0.1,
+  "fdc_id": 170000,
+  "protein_g": 1.1
+ },
+ "paneer": {
+  "calories": 321.0,
+  "carbs_g": 3.57,
+  "description": "Paneer (USDA Branded label, Karoun Dairies)",
+  "fat_g": 25.0,
+  "fdc_id": 2429587,
+  "protein_g": 25.0
+ },
+ "peanut_butter": {
+  "calories": 598.0,
+  "carbs_g": 22.3,
+  "description": "Peanut butter, smooth style, without salt",
+  "fat_g": 51.4,
+  "fdc_id": 172470,
+  "protein_g": 22.2
+ },
+ "peanuts": {
+  "calories": 588.0,
+  "carbs_g": 26.5,
+  "description": "Peanuts, raw",
+  "fat_g": 43.3,
+  "fdc_id": 2515376,
+  "protein_g": 23.2
+ },
+ "plain_yogurt": {
+  "calories": 78.0,
+  "carbs_g": 5.57,
+  "description": "Yogurt, plain, whole milk",
+  "fat_g": 4.48,
+  "fdc_id": 2259793,
+  "protein_g": 3.82
+ },
+ "potato": {
+  "calories": 77.0,
+  "carbs_g": 17.5,
+  "description": "Potatoes, flesh and skin, raw",
+  "fat_g": 0.09,
+  "fdc_id": 170026,
+  "protein_g": 2.05
+ },
+ "quinoa_dry": {
+  "calories": 368.0,
+  "carbs_g": 64.2,
+  "description": "Quinoa, uncooked",
+  "fat_g": 6.07,
+  "fdc_id": 168874,
+  "protein_g": 14.1
+ },
+ "raisins": {
+  "calories": 296.0,
+  "carbs_g": 78.5,
+  "description": "Raisins, seeded",
+  "fat_g": 0.54,
+  "fdc_id": 168166,
+  "protein_g": 2.52
+ },
+ "red_chili_powder": {
+  "calories": 282.0,
+  "carbs_g": 49.7,
+  "description": "Spices, chili powder",
+  "fat_g": 14.3,
+  "fdc_id": 171319,
+  "protein_g": 13.5
+ },
+ "rolled_oats": {
+  "calories": 379.0,
+  "carbs_g": 67.7,
+  "description": "Cereals, oats, regular and quick, not fortified, dry",
+  "fat_g": 6.52,
+  "fdc_id": 173904,
+  "protein_g": 13.2
+ },
+ "salt": {
+  "calories": 748.0,
+  "carbs_g": 0.0,
+  "description": "Pork, cured, salt pork, raw",
+  "fat_g": 80.5,
+  "fdc_id": 168287,
+  "protein_g": 5.05
+ },
+ "spinach": {
+  "calories": 23.0,
+  "carbs_g": 3.63,
+  "description": "Spinach, raw",
+  "fat_g": 0.39,
+  "fdc_id": 168462,
+  "protein_g": 2.86
+ },
+ "tofu": {
+  "calories": 144.0,
+  "carbs_g": 2.78,
+  "description": "Tofu, raw, firm, prepared with calcium sulfate",
+  "fat_g": 8.72,
+  "fdc_id": 172475,
+  "protein_g": 17.3
+ },
+ "tofu_firm": {
+  "calories": 144.0,
+  "carbs_g": 2.78,
+  "description": "Tofu, raw, firm, prepared with calcium sulfate",
+  "fat_g": 8.72,
+  "fdc_id": 172475,
+  "protein_g": 17.3
+ },
+ "tomato": {
+  "calories": 18.0,
+  "carbs_g": 3.89,
+  "description": "Tomatoes, red, ripe, raw, year round average",
+  "fat_g": 0.2,
+  "fdc_id": 170457,
+  "protein_g": 0.88
+ },
+ "toor_dal": {
+  "calories": 343.0,
+  "carbs_g": 62.8,
+  "description": "Pigeon peas (red gram), mature seeds, raw",
+  "fat_g": 1.49,
+  "fdc_id": 172436,
+  "protein_g": 21.7
+ },
+ "turmeric": {
+  "calories": 312.0,
+  "carbs_g": 67.1,
+  "description": "Spices, turmeric, ground",
+  "fat_g": 3.25,
+  "fdc_id": 172231,
+  "protein_g": 9.68
+ },
+ "turmeric_powder": {
+  "calories": 312.0,
+  "carbs_g": 67.1,
+  "description": "Spices, turmeric, ground",
+  "fat_g": 3.25,
+  "fdc_id": 172231,
+  "protein_g": 9.68
+ },
+ "vegetable_oil": {
+  "calories": 884.0,
+  "carbs_g": 0.0,
+  "description": "Oil, vegetable, Natreon canola, high stability, non trans, high oleic (70%)",
+  "fat_g": 100.0,
+  "fdc_id": 171033,
+  "protein_g": 0.0
+ },
+ "white_rice": {
+  "calories": 365.0,
+  "carbs_g": 80.0,
+  "description": "Rice, white, long-grain, regular, raw, enriched",
+  "fat_g": 0.66,
+  "fdc_id": 168877,
+  "protein_g": 7.13
+ },
+ "whole_wheat_bread": {
+  "calories": 252.0,
+  "carbs_g": 42.7,
+  "description": "Bread, whole-wheat, commercially prepared",
+  "fat_g": 3.5,
+  "fdc_id": 172688,
+  "protein_g": 12.4
+ },
+ "whole_wheat_flour": {
+  "calories": 370.0,
+  "carbs_g": 71.2,
+  "description": "Flour, whole wheat, unenriched",
+  "fat_g": 2.73,
+  "fdc_id": 790085,
+  "protein_g": 15.1
+ }
+}

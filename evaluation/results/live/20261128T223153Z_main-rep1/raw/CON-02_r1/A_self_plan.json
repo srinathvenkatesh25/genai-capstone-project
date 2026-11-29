@@ -1,0 +1,468 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Bowl with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": ""
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": ""
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Bring to a simmer on the stove for 5 minutes, stirring occasionally.",
+      "Remove from heat and stir in peanut butter.",
+      "Top with sliced banana and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and protein-rich breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Scoop yogurt into a bowl.",
+      "Enjoy immediately."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast with Basmati Rice and Spinach",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": ""
+      },
+      {
+       "name": "spinach",
+       "grams": 80.0,
+       "preparation": ""
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot with water until tender.",
+      "Heat olive oil in a pan on the stove.",
+      "Add cubed chicken breast and cook until browned and cooked through.",
+      "Toss in spinach until wilted.",
+      "Serve chicken and spinach over basmati rice."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Whole Wheat Bread with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": ""
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Spread peanut butter evenly across whole wheat bread slices."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick afternoon energy boost."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer and Potato Stir Fry",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "potato",
+       "grams": 150.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Boil diced potatoes in a pot until tender, then drain.",
+      "Heat olive oil in a pan on the stove.",
+      "Add paneer cubes and cook until golden brown.",
+      "Add boiled potatoes and spinach to the pan.",
+      "Stir fry for 5 minutes and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Vegetarian dinner with solid protein."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Bowl with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": ""
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": ""
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Combine rolled oats and milk in a pot.",
+      "Simmer for 5 minutes on the stove.",
+      "Stir in peanut butter and top with banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Consistent breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Portion Greek yogurt into a bowl and eat."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple protein."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast with Basmati Rice and Spinach",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": ""
+      },
+      {
+       "name": "spinach",
+       "grams": 80.0,
+       "preparation": ""
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot.",
+      "Saut\u00e9 chicken breast and spinach in olive_oil in a pan on the stove.",
+      "Serve hot over rice."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated lunch for efficiency."
+    },
+    {
+     "slot": "evening",
+     "title": "Whole Wheat Bread with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": ""
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Spread peanut butter onto bread."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Easy snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Egg and Potato Scramble",
+     "ingredients": [
+      {
+       "name": "eggs",
+       "grams": 200.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "potato",
+       "grams": 200.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Boil diced potatoes in a pot until soft, then drain.",
+      "Heat olive oil in a pan on the stove.",
+      "Add potatoes and cook until edges are golden.",
+      "Pour in beaten eggs and add spinach.",
+      "Scramble until eggs are fully cooked and serve."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein dense dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Bowl with Peanut Butter and Milk",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 70.0,
+       "preparation": ""
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 250.0,
+       "preparation": ""
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": ""
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Boil oats with milk on the stove.",
+      "Stir in peanut butter and top with banana."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Energizing breakfast."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 200.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Eat Greek yogurt straight from the bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Mid morning protein."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken Breast with Basmati Rice and Spinach",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 200.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": ""
+      },
+      {
+       "name": "spinach",
+       "grams": 80.0,
+       "preparation": ""
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot.",
+      "Pan-fry chicken breast and spinach in olive oil on the stove.",
+      "Combine and serve."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Nutritious lunch."
+    },
+    {
+     "slot": "evening",
+     "title": "Whole Wheat Bread with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 70.0,
+       "preparation": ""
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 20.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Spread peanut butter on whole wheat bread."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Quick snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Paneer Rice Bowl",
+     "ingredients": [
+      {
+       "name": "paneer",
+       "grams": 150.0,
+       "preparation": "cubed"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 80.0,
+       "preparation": ""
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": ""
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": ""
+      }
+     ],
+     "steps": [
+      "Cook basmati rice in a pot.",
+      "Heat olive oil in a pan on the stove.",
+      "Cook paneer cubes until browned, then add spinach until wilted.",
+      "Serve paneer and spinach mixture over the cooked basmati rice."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Satisfying vegetarian dinner."
+    }
+   ]
+  }
+ ]
+}

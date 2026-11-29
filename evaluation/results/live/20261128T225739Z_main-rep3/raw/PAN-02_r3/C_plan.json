@@ -1,0 +1,454 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "none"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 210.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 110.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Place rolled oats and milk in a microwave bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana and stir."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and easy warm breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 140.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Serve greek yogurt in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 115.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 105.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place basmati rice and double the water in a microwave-safe bowl.",
+      "Microwave covered for 10 minutes until cooked.",
+      "In another bowl, toss diced chicken breast with olive oil and microwave for 4 minutes.",
+      "Stir spinach and cooked chicken into the rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "One-bowl style meal"
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a microwave-safe mug with water.",
+      "Microwave for 4 minutes."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick protein boost"
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Quick Egg Fried Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "egg",
+       "grams": 105.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 40.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Combine rice and water in a microwave bowl and microwave for 10 minutes.",
+      "Stir in beaten egg, ghee, and spinach.",
+      "Microwave for another 3 minutes until egg is set, stirring halfway."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick dinner under 15 minutes"
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oats Porridge",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "none"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 210.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 110.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Place rolled oats and milk in a microwave bowl.",
+      "Microwave on high for 3 minutes.",
+      "Top with sliced banana and stir."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick and easy warm breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Greek Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "greek_yogurt_nonfat",
+       "grams": 140.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Serve greek yogurt in a bowl."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "High protein snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Rice",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 115.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 105.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place basmati rice and double the water in a microwave-safe bowl.",
+      "Microwave covered for 10 minutes until cooked.",
+      "In another bowl, toss diced chicken breast with olive oil and microwave for 4 minutes.",
+      "Stir spinach and cooked chicken into the rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Leftover reuse style"
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Place eggs in a microwave-safe mug with water.",
+      "Microwave for 4 minutes."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick protein boost"
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Quick Egg Fried Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "egg",
+       "grams": 105.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 40.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Combine rice and water in a microwave bowl and microwave for 10 minutes.",
+      "Stir in beaten egg, ghee, and spinach.",
+      "Microwave for another 3 minutes until egg is set, stirring halfway."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Quick dinner under 15 minutes"
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Microwave Scrambled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 155.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 30.0,
+       "preparation": "none"
+      },
+      {
+       "name": "ghee",
+       "grams": 5.0,
+       "preparation": "none"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65.0,
+       "preparation": "toasted"
+      }
+     ],
+     "steps": [
+      "Whisk eggs, milk, and ghee in a microwave-safe bowl.",
+      "Microwave for 1 minute, stir, then microwave for another 45 seconds.",
+      "Serve with whole wheat toast."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Fast protein breakfast"
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Plain Yogurt Snack",
+     "ingredients": [
+      {
+       "name": "plain_yogurt",
+       "grams": 155.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Pour yogurt into a bowl and serve."
+     ],
+     "prep_minutes": 2,
+     "equipment_used": [],
+     "notes": "Simple snack"
+    },
+    {
+     "slot": "lunch",
+     "title": "Microwave Chicken Potato Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 115.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "potato",
+       "grams": 125.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "spinach",
+       "grams": 40.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Place diced potato and olive oil in a microwave bowl, cover, and microwave for 6 minutes.",
+      "Add diced chicken breast and spinach to the bowl.",
+      "Microwave for another 5 minutes until chicken is fully cooked."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Easy potato and chicken meal Time raised to 15 min: chicken breast boneless skinless needs at least that long."
+    },
+    {
+     "slot": "evening",
+     "title": "Peanut Butter Banana Toast",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65.0,
+       "preparation": "none"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "none"
+      },
+      {
+       "name": "banana",
+       "grams": 60.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "Spread peanut butter on whole wheat bread slices.",
+      "Top with sliced banana."
+     ],
+     "prep_minutes": 3,
+     "equipment_used": [],
+     "notes": "Energy booster"
+    },
+    {
+     "slot": "dinner",
+     "title": "Microwave Quick Tuna Rice",
+     "ingredients": [
+      {
+       "name": "basmati_rice",
+       "grams": 100.0,
+       "preparation": "rinsed"
+      },
+      {
+       "name": "egg",
+       "grams": 100.0,
+       "preparation": "beaten"
+      },
+      {
+       "name": "ghee",
+       "grams": 10.0,
+       "preparation": "none"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "Cook basmati rice with water in a microwave bowl for 10 minutes.",
+      "Stir in chopped tomato, beaten egg, and ghee.",
+      "Microwave for 3 minutes until eggs are fully cooked and fluffy."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Simple egg and rice bowl"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter and Banana",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 60.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 205.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      },
+      {
+       "name": "banana",
+       "grams": 100.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Combine oats and milk in a pot.",
+      "2. Cook on stove over medium heat for 5 minutes.",
+      "3. Stir in peanut butter.",
+      "4. Top with banana slices and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick and energizing."
+    },
+    {
+     "slot": "lunch",
+     "title": "Mediterranean Chicken and Rice Bowl",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 180.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 70.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice in a pot with water.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Cook chicken breast until done.",
+      "4. Mix chicken and tomatoes with the cooked rice."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple Mediterranean lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Lentil Soup",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 85.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "onion",
+       "grams": 50.0,
+       "preparation": "chopped"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "chopped"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pot on the stove.",
+      "2. Saut\u00e9 onion and tomato.",
+      "3. Add lentils and water, bring to a boil.",
+      "4. Simmer until lentils are tender."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm and comforting."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Scrambled Eggs with Bread",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 130.0,
+       "preparation": "whole"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 75.0,
+       "preparation": "sliced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      }
+     ],
+     "steps": [
+      "1. Crack eggs into a bowl and whisk.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Scramble eggs until set.",
+      "4. Serve alongside whole wheat bread."
+     ],
+     "prep_minutes": 10,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "High protein breakfast."
+    },
+    {
+     "slot": "lunch",
+     "title": "Chicken and Rice Leftovers",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 105.0,
+       "preparation": "cooked"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 115.0,
+       "preparation": "cooked"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 5.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "tomato",
+       "grams": 50.0,
+       "preparation": "diced"
+      }
+     ],
+     "steps": [
+      "1. Reheat rice and chicken in a pan or microwave.",
+      "2. Toss with fresh tomatoes and olive oil."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Easy leftover lunch."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Spinach and Tomato Pasta",
+     "ingredients": [
+      {
+       "name": "whole_wheat_bread",
+       "grams": 95.0,
+       "preparation": "toasted"
+      },
+      {
+       "name": "spinach",
+       "grams": 60.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "tomato",
+       "grams": 100.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "paneer",
+       "grams": 70.0,
+       "preparation": "cubed"
+      }
+     ],
+     "steps": [
+      "1. Heat olive oil in a pan on the stove.",
+      "2. Add diced tomatoes and spinach, cooking until soft.",
+      "3. Toss in cubed paneer and warm through.",
+      "4. Serve alongside toasted whole wheat bread."
+     ],
+     "prep_minutes": 15,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fast vegetarian dinner."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Oatmeal with Peanut Butter",
+     "ingredients": [
+      {
+       "name": "rolled_oats",
+       "grams": 75.0,
+       "preparation": "dry"
+      },
+      {
+       "name": "milk_2_percent",
+       "grams": 210.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "peanut_butter",
+       "grams": 30.0,
+       "preparation": "smooth"
+      }
+     ],
+     "steps": [
+      "1. Combine oats and milk in a pot.",
+      "2. Cook on stove for 5 minutes.",
+      "3. Stir in peanut butter and serve."
+     ],
+     "prep_minutes": 5,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Quick morning fuel."
+    },
+    {
+     "slot": "lunch",
+     "title": "Lentil Soup Leftovers",
+     "ingredients": [
+      {
+       "name": "masoor_dal",
+       "grams": 95.0,
+       "preparation": "cooked"
+      },
+      {
+       "name": "whole_wheat_bread",
+       "grams": 65.0,
+       "preparation": "sliced"
+      }
+     ],
+     "steps": [
+      "1. Reheat lentil soup in a pot or microwave.",
+      "2. Serve with whole wheat bread."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "microwave"
+     ],
+     "notes": "Reheated goodness. Time raised to 20 min: masoor dal needs at least that long."
+    },
+    {
+     "slot": "dinner",
+     "title": "Quick Chicken and Spinach Stir-Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 125.0,
+       "preparation": "diced"
+      },
+      {
+       "name": "spinach",
+       "grams": 100.0,
+       "preparation": "fresh"
+      },
+      {
+       "name": "olive_oil",
+       "grams": 10.0,
+       "preparation": "liquid"
+      },
+      {
+       "name": "basmati_rice",
+       "grams": 75.0,
+       "preparation": "dry"
+      }
+     ],
+     "steps": [
+      "1. Cook basmati rice in a pot.",
+      "2. Heat olive oil in a pan on the stove.",
+      "3. Cook chicken until browned.",
+      "4. Add spinach and stir until wilted, serve over rice."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Balanced evening meal."
+    }
+   ]
+  }
+ ]
+}

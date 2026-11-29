@@ -1,0 +1,421 @@
+{
+ "days": [
+  {
+   "day": "Monday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Jasmine Rice Porridge with Egg",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 105,
+       "preparation": "whole"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add white rice and cook until soft and porridge-like.",
+      "Crack the egg into the porridge and stir gently.",
+      "Drizzle with vegetable_oil before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Simple comforting morning rice soup."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 125,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Thai Chicken Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 170,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 115,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a pot on the stove.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Add sliced chicken_breast_boneless_skinless and stir fry until cooked through.",
+      "Serve chicken over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Fast lunch meal."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 105,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add eggs and cook for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Chicken and Rice Soup",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 145,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat vegetable_oil in a pot on the stove.",
+      "Add diced chicken_breast_boneless_skinless and sear.",
+      "Add water and white_rice, bringing to a boil.",
+      "Simmer until rice and chicken are fully cooked."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm dinner soup."
+    }
+   ]
+  },
+  {
+   "day": "Tuesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Jasmine Rice Porridge with Egg",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 105,
+       "preparation": "whole"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add white rice and cook until soft and porridge-like.",
+      "Crack the egg into the porridge and stir gently.",
+      "Drizzle with vegetable_oil before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 125,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Thai Chicken Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 170,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 115,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a pot on the stove.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Add sliced chicken_breast_boneless_skinless and stir fry until cooked through.",
+      "Serve chicken over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 105,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add eggs and cook for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Chicken and Rice Soup",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 145,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat vegetable_oil in a pot on the stove.",
+      "Add diced chicken_breast_boneless_skinless and sear.",
+      "Add water and white_rice, bringing to a boil.",
+      "Simmer until rice and chicken are fully cooked."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm dinner soup."
+    }
+   ]
+  },
+  {
+   "day": "Wednesday",
+   "meals": [
+    {
+     "slot": "breakfast",
+     "title": "Thai Jasmine Rice Porridge with Egg",
+     "ingredients": [
+      {
+       "name": "white_rice",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "egg",
+       "grams": 105,
+       "preparation": "whole"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add white rice and cook until soft and porridge-like.",
+      "Crack the egg into the porridge and stir gently.",
+      "Drizzle with vegetable_oil before serving."
+     ],
+     "prep_minutes": 20,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "mid_morning",
+     "title": "Fresh Banana",
+     "ingredients": [
+      {
+       "name": "banana",
+       "grams": 125,
+       "preparation": "peeled"
+      }
+     ],
+     "steps": [
+      "Peel and eat."
+     ],
+     "prep_minutes": 1,
+     "equipment_used": [],
+     "notes": "Quick fruit snack."
+    },
+    {
+     "slot": "lunch",
+     "title": "Quick Thai Chicken Stir Fry",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 170,
+       "preparation": "sliced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 115,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 15,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Cook white_rice in a pot on the stove.",
+      "Heat vegetable_oil in a pan on the stove.",
+      "Add sliced chicken_breast_boneless_skinless and stir fry until cooked through.",
+      "Serve chicken over the cooked rice."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Repeated for efficiency."
+    },
+    {
+     "slot": "evening",
+     "title": "Boiled Eggs",
+     "ingredients": [
+      {
+       "name": "egg",
+       "grams": 105,
+       "preparation": "whole"
+      }
+     ],
+     "steps": [
+      "Boil water in a pot on the stove.",
+      "Add eggs and cook for 10 minutes.",
+      "Cool, peel, and eat."
+     ],
+     "prep_minutes": 12,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Protein snack."
+    },
+    {
+     "slot": "dinner",
+     "title": "Simple Chicken and Rice Soup",
+     "ingredients": [
+      {
+       "name": "chicken_breast_boneless_skinless",
+       "grams": 145,
+       "preparation": "diced"
+      },
+      {
+       "name": "white_rice",
+       "grams": 90,
+       "preparation": "dry"
+      },
+      {
+       "name": "vegetable_oil",
+       "grams": 10.0,
+       "preparation": "none"
+      }
+     ],
+     "steps": [
+      "Heat vegetable_oil in a pot on the stove.",
+      "Add diced chicken_breast_boneless_skinless and sear.",
+      "Add water and white_rice, bringing to a boil.",
+      "Simmer until rice and chicken are fully cooked."
+     ],
+     "prep_minutes": 25,
+     "equipment_used": [
+      "stove"
+     ],
+     "notes": "Warm dinner soup."
+    }
+   ]
+  }
+ ]
+}
