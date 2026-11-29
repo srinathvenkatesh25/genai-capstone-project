@@ -1040,6 +1040,11 @@ input[type="checkbox"] {
   font-weight: 600;
 }
 
+/* A question whose prompt is a list, one item per line (the Kroger batch approval). */
+.prompt-lines {
+  white-space: pre-line;
+}
+
 .callout {
   margin-bottom: 16px;
   padding: 12px 14px;

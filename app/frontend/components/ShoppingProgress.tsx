@@ -1,13 +1,19 @@
 "use client";
 
+import { RETAILER_NAMES, type Retailer } from "@/lib/types";
 import type { ProgressLine } from "@/lib/useRun";
 
 // Read from the shopper's own progress messages (backend/app/shopping/shopper.py).
-const ADDED = /^(Added|Already in cart)(?: at ([^:]+))?: (.+?) \(/;
+// Kroger items are "Selected" first and sent together after you approve them.
+const ADDED = /^(Added|Already in cart|Selected)(?: at ([^:]+))?: (.+?) \(/;
 const STORE = /(?:^Shopping at |Looking at )(.+?)\.?$/;
 
 /** While MealCart fills the cart: which store, how many items so far, and what it just added. */
-export default function ShoppingProgress({ lines, total }: { lines: ProgressLine[]; total: number }) {
+export default function ShoppingProgress({ lines, total, retailer = "instacart" }: {
+  lines: ProgressLine[]; total: number; retailer?: Retailer;
+}) {
+  const shopName = RETAILER_NAMES[retailer];
+  const kroger = retailer === "kroger";
   const shop = lines.filter((l) => l.node === "shop").map((l) => l.message);
   const added = shop.flatMap((m) => { const x = ADDED.exec(m); return x ? [x[3]] : []; });
   // Stores in the order they were opened, each with how many items went into its cart so far.
@@ -24,12 +30,12 @@ export default function ShoppingProgress({ lines, total }: { lines: ProgressLine
 
   return (
     <section className="progress-card" aria-live="polite" aria-labelledby="progress-title">
-      <p className="eyebrow">Filling your Instacart cart</p>
-      <h2 id="progress-title">{current ? `Shopping at ${current}` : shop.length ? "Choosing a store…" : "Opening Instacart…"}</h2>
+      <p className="eyebrow">Filling your {shopName} cart</p>
+      <h2 id="progress-title">{current ? `Shopping at ${current}` : shop.length ? "Choosing a store…" : `Opening ${shopName}…`}</h2>
       <div className="bar" role="progressbar" aria-valuemin={0} aria-valuemax={total} aria-valuenow={done}
         aria-label="Items added to your cart"><span style={{ width: `${pct}%` }} /></div>
       <p>
-        <b>Added {done} of {total}</b> items
+        <b>{kroger ? "Selected" : "Added"} {done} of {total}</b> items
         {added.length > 0 && <> · last: {added[added.length - 1]}</>}
       </p>
       {stores.length > 1 && (
@@ -41,7 +47,11 @@ export default function ShoppingProgress({ lines, total }: { lines: ProgressLine
           ))}
         </div>
       )}
-      <p className="fine">Chrome runs hidden. Every step, including which AI model answered, is in Activity. MealCart never opens checkout.</p>
+      <p className="fine">
+        {kroger
+          ? "MealCart searches Kroger directly. Nothing goes into your Kroger cart until you approve the list. MealCart never checks out."
+          : "Chrome runs hidden. Every step, including which AI model answered, is in Activity. MealCart never opens checkout."}
+      </p>
     </section>
   );
 }

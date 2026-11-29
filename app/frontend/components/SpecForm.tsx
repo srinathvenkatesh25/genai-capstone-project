@@ -1,9 +1,19 @@
 "use client";
 
 import { useState } from "react";
-import type { CookingSkill, EffortLevel, MealSpec } from "@/lib/types";
+import type { CookingSkill, EffortLevel, MealSpec, Retailer } from "@/lib/types";
+import KrogerConnect from "./KrogerConnect";
 
 const SPEC_KEY = "mealcart.lastSpec";
+const RETAILER_KEY = "mealcart.retailer";
+
+function loadRetailer(): Retailer {
+  try {
+    return localStorage.getItem(RETAILER_KEY) === "kroger" ? "kroger" : "instacart";
+  } catch {
+    return "instacart";
+  }
+}
 
 export const DEFAULT_SPEC: MealSpec = {
   days: 7,
@@ -45,13 +55,14 @@ function loadSpec(): MealSpec {
 interface Props {
   busy: boolean;
   error: string | null;
-  onSubmit: (body: MealSpec | { text: string }) => void;
+  onSubmit: (body: MealSpec | { text: string }, retailer: Retailer) => void;
 }
 
 export default function SpecForm({ busy, error, onSubmit }: Props) {
   // Rendered only in the browser (see app/page.tsx), so saved preferences can seed the state.
   const [spec, setSpec] = useState<MealSpec>(loadSpec);
   const [mode, setMode] = useState<"form" | "words">("form");
+  const [retailer, setRetailer] = useState<Retailer>(loadRetailer);
   const [words, setWords] = useState("");
   // Text fields are kept as typed and split into lists on submit.
   const [text, setText] = useState(() => ({
@@ -65,7 +76,12 @@ export default function SpecForm({ busy, error, onSubmit }: Props) {
 
   function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (mode === "words") return onSubmit({ text: words });
+    try {
+      localStorage.setItem(RETAILER_KEY, retailer);
+    } catch {
+      // not remembered next time; fine
+    }
+    if (mode === "words") return onSubmit({ text: words }, retailer);
     const full: MealSpec = {
       ...spec,
       cuisines: toList(text.cuisines), dislikes: toList(text.dislikes),
@@ -76,7 +92,7 @@ export default function SpecForm({ busy, error, onSubmit }: Props) {
     } catch {
       // not remembered next time; fine
     }
-    onSubmit(full);
+    onSubmit(full, retailer);
   }
 
   return (
@@ -132,7 +148,7 @@ export default function SpecForm({ busy, error, onSubmit }: Props) {
               <input inputMode="numeric" pattern="[0-9]{5}" maxLength={5} required value={spec.zip_code}
                 placeholder="5 digits" autoComplete="postal-code" title="A 5-digit US ZIP code"
                 onChange={(e) => set("zip_code", e.target.value.replace(/\D/g, ""))} />
-              <small>We check Instacart delivers here.</small>
+              <small>{retailer === "kroger" ? "We use the nearest Kroger store that sells online." : "We check Instacart delivers here."}</small>
             </label>
             <label className="field">
               <span>Weekly budget</span>
@@ -223,6 +239,24 @@ export default function SpecForm({ busy, error, onSubmit }: Props) {
           </fieldset>
         </>
       )}
+
+      <fieldset className="grid">
+        <legend>Where to shop</legend>
+        <label className="field">
+          <span>Store</span>
+          <select value={retailer} onChange={(e) => setRetailer(e.target.value as Retailer)}>
+            <option value="instacart">Instacart</option>
+            <option value="kroger">Kroger</option>
+          </select>
+          <small>{retailer === "kroger" ? "Pickup or delivery from one Kroger store." : "Chrome fills your Instacart cart."}</small>
+        </label>
+        {retailer === "kroger" && (
+          <div className="field field-wide">
+            <span>Kroger account</span>
+            <KrogerConnect />
+          </div>
+        )}
+      </fieldset>
 
       {error && <p className="form-error" role="alert">{error}</p>}
       <button className="btn btn-primary btn-large" type="submit" disabled={busy}>

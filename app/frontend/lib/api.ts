@@ -1,4 +1,4 @@
-import type { MealSpec, RunRow } from "./types";
+import type { KrogerStatus, MealSpec, Retailer, RunRow } from "./types";
 
 export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
 
@@ -20,13 +20,13 @@ async function asJson<T>(resp: Response): Promise<T> {
   throw new ApiError(detail);
 }
 
-export async function startRun(body: MealSpec | { text: string }): Promise<{ run_id: string }> {
+export async function startRun(body: MealSpec | { text: string }, retailer: Retailer = "instacart"): Promise<{ run_id: string }> {
   let resp: Response;
   try {
     resp = await fetch(`${API_URL}/api/runs`, {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify(body),
+      body: JSON.stringify({ ...body, retailer }),
     });
   } catch {
     throw new ApiError(`Can't reach the MealCart server at ${API_URL}. Start it with: uvicorn app.main:app --app-dir backend`);
@@ -42,4 +42,19 @@ export async function getRun(runId: string): Promise<RunRow | null> {
 
 export function eventsUrl(runId: string, since: number): string {
   return `${API_URL.replace(/^http/, "ws")}/api/runs/${runId}/events?since=${since}`;
+}
+
+/** Opens Kroger's sign-in in a new tab. The server keeps the tokens; this page never sees them. */
+export const krogerLoginUrl = `${API_URL}/kroger/login`;
+
+export async function getKrogerStatus(): Promise<KrogerStatus | null> {
+  try {
+    return await asJson<KrogerStatus>(await fetch(`${API_URL}/api/kroger/status`));
+  } catch {
+    return null;
+  }
+}
+
+export async function disconnectKroger(): Promise<void> {
+  await fetch(`${API_URL}/api/kroger/disconnect`, { method: "POST" });
 }

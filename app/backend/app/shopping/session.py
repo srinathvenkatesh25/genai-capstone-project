@@ -116,11 +116,37 @@ async def _login_button_visible(page: Page) -> bool:
     return await button.count() > 0 and await button.first.is_visible()
 
 
-async def ensure_logged_in(page: Page, url: str = HOME_URL) -> bool:
-    """True if the saved profile is still signed in (the homepage offers no 'Log in')."""
+HEADER_READY_MS = 10_000   # the header renders client-side; on a slow load that took more than 2.5 s
+HEADER_SETTLE_MS = 1_000   # after "Log in" shows, give a signed-in header a moment to replace it
+
+
+def _signed_in_marker(page: Page):
+    """Something only a signed-in header shows: an account control. (Signed out, the live header shows
+    "Open main menu", "Search", "Log in" and "Sign up" only.)"""
+    by_name = page.get_by_role("button", name=re.compile(r"\baccount\b", re.I))
+    by_attr = page.locator("header [data-testid*='account' i], header [aria-label*='account' i], "
+                           "[data-testid*='user-menu' i]")
+    return by_name.or_(by_attr)
+
+
+async def ensure_logged_in(page: Page, url: str = HOME_URL, ready_ms: int = HEADER_READY_MS) -> bool:
+    """True only if the page shows a signed-in marker.
+
+    Waits up to ready_ms for the header to show either the signed-in marker or the "Log in" button,
+    instead of a fixed pause: with a fixed 2.5 s, a header that hadn't rendered yet (no "Log in" visible)
+    was mistaken for a signed-in session. If neither appears in time, this says "not signed in", so the
+    caller signs in rather than shopping logged out.
+    """
     await page.goto(url, wait_until="domcontentloaded")
-    await page.wait_for_timeout(2500)  # header renders client-side
-    return not await _login_button_visible(page)
+    signed_in = _signed_in_marker(page)
+    log_in = page.get_by_role("button", name="Log in", exact=True)
+    try:
+        await signed_in.or_(log_in).first.wait_for(state="visible", timeout=ready_ms)
+    except PlaywrightTimeoutError:
+        return False
+    if not await _visible(signed_in):
+        await page.wait_for_timeout(HEADER_SETTLE_MS)
+    return await _visible(signed_in) and not await _login_button_visible(page)
 
 
 async def _visible(locator) -> bool:

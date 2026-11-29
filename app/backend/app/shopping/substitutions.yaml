@@ -1,9 +1,12 @@
 # Acceptable swaps when a store lacks an item. Names only: macros for any swap
 # come from USDA, the same source the validator uses, and the swap is
 # re-validated before it goes in the cart.
-toor_dal: [masoor_dal, yellow_split_peas, moong_dal]
-masoor_dal: [toor_dal, moong_dal, yellow_split_peas]
-moong_dal: [masoor_dal, toor_dal]
+# These are different foods. Other names for the SAME food (dahi = plain yogurt) are search aliases in
+# shopper.py instead. The shopper tries the first two of each list, so a widely stocked option comes second.
+toor_dal: [masoor_dal, split_peas, yellow_split_peas, moong_dal, lentils]
+masoor_dal: [toor_dal, lentils, moong_dal, yellow_split_peas]
+moong_dal: [masoor_dal, lentils, toor_dal, split_peas]
+red_chili_powder: [cayenne_pepper, chili_powder]   # chili powder is a blend (cumin, garlic): not identical
 chickpeas_dry: [chickpeas_canned]
 atta_whole_wheat: [whole_wheat_flour]
 whole_wheat_flour: [atta_whole_wheat]

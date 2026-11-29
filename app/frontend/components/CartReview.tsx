@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import type { CartReport, CoverageRow, LlmUsage } from "@/lib/types";
+import { RETAILER_NAMES, type CartReport, type CoverageRow, type LlmUsage } from "@/lib/types";
 import UsageLine from "./UsageLine";
 
 const name = (s: string) => s.replace(/_/g, " ");
@@ -17,6 +17,10 @@ export default function CartReview({ report, complete, budget, usage }: {
     heading.current?.focus({ preventScroll: true });
   }, []);
   const missing = report.coverage.filter((c) => !c.covered);
+  const retailer = report.retailer ?? "instacart";
+  const shop = RETAILER_NAMES[retailer];
+  // Kroger's API can add to a cart but not read it: the lines are what Kroger accepted, not the cart itself.
+  const unverified = report.cart_verified === false;
   const lineFor = (item: string) => report.lines.find((l) => l.grocery_item === item);
   const stores = report.stores?.length ? report.stores : [report.store];
   const multi = stores.length > 1;
@@ -49,7 +53,8 @@ export default function CartReview({ report, complete, budget, usage }: {
   return (
     <section className="cart" aria-labelledby="cart-heading">
       <div className="section-head">
-        <h2 id="cart-heading" ref={heading} tabIndex={-1}>{complete ? "Your cart is ready" : "Your cart needs a look"}</h2>
+        <h2 id="cart-heading" ref={heading} tabIndex={-1}>{unverified ? (complete ? `Your list was sent to ${shop}` : `Your ${shop} cart needs a look`)
+          : complete ? "Your cart is ready" : "Your cart needs a look"}</h2>
         <p>
           At <b>{stores.join(" and ")}</b> · subtotal <span className="mono">{usd(report.subtotal_usd)}</span>
           {budget !== null && (report.over_budget_by_usd
@@ -60,7 +65,7 @@ export default function CartReview({ report, complete, budget, usage }: {
 
       <div className="cart-sum">
         <div><strong>{usd(report.subtotal_usd)}</strong><small>subtotal before fees</small></div>
-        <div><strong>{report.coverage.length - missing.length}/{report.coverage.length}</strong><small>items covered</small></div>
+        <div><strong>{report.coverage.length - missing.length}/{report.coverage.length}</strong><small>{unverified ? `items sent to ${shop}` : "items covered"}</small></div>
         <div><strong>{stores.length}</strong><small>{stores.length === 1 ? "store" : "stores"}</small></div>
         {budget !== null && (
           <div>
@@ -79,17 +84,25 @@ export default function CartReview({ report, complete, budget, usage }: {
         )}
       </div>
 
+      {unverified && (
+        <p className="callout">
+          <b>Sent, not verified.</b> {shop} accepted the items below, but its API can&apos;t show your cart, so MealCart
+          couldn&apos;t check it. Open your {shop} cart to confirm the items and quantities before you check out, and
+          remove anything left over from earlier orders.
+        </p>
+      )}
+
       {!complete && missing.length > 0 && (
         <p className="callout">
           {missing.length} item{missing.length > 1 ? "s aren't" : " isn't"} fully in the cart:{" "}
-          {missing.map((m) => name(m.item)).join(", ")}. Add {missing.length > 1 ? "them" : "it"} yourself in Instacart,
+          {missing.map((m) => name(m.item)).join(", ")}. Add {missing.length > 1 ? "them" : "it"} yourself in {shop},
           or start a new plan.
         </p>
       )}
 
       <table className="receipt">
         <thead>
-          <tr><th scope="col">For</th><th scope="col">In your cart</th><th scope="col" className="num">Need / have</th>
+          <tr><th scope="col">For</th><th scope="col">{unverified ? `Sent to ${shop}` : "In your cart"}</th><th scope="col" className="num">Need / have</th>
             <th scope="col" className="num">Price</th></tr>
         </thead>
         {groups.map((g) => (
@@ -117,13 +130,21 @@ export default function CartReview({ report, complete, budget, usage }: {
 
       <div className="checkout">
         <p>
-          {multi
-            ? `Your list is in ${stores.length} separate Instacart carts, one per store. Check out each one in the Instacart app or your usual browser; MealCart never checks out.`
-            : "MealCart never checks out. Review the cart and pay in the Instacart app or your usual browser."}
+          {retailer === "kroger"
+            ? "MealCart never checks out. Review your cart and pay on kroger.com or in the Kroger app."
+            : multi
+              ? `Your list is in ${stores.length} separate Instacart carts, one per store. Check out each one in the Instacart app or your usual browser; MealCart never checks out.`
+              : "MealCart never checks out. Review the cart and pay in the Instacart app or your usual browser."}
         </p>
-        <a className="btn btn-primary" href="https://www.instacart.com/store/" target="_blank" rel="noreferrer">
-          Open Instacart
-        </a>
+        {retailer === "kroger" ? (
+          <a className="btn btn-primary" href="https://www.kroger.com/cart" target="_blank" rel="noreferrer">
+            Open Kroger cart
+          </a>
+        ) : (
+          <a className="btn btn-primary" href="https://www.instacart.com/store/" target="_blank" rel="noreferrer">
+            Open Instacart
+          </a>
+        )}
       </div>
     </section>
   );

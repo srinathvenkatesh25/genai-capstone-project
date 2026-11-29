@@ -16,7 +16,11 @@ HitlKind = Literal[
     "captcha",
     "substitution_approval",
     "cart_clear_approval",
+    "kroger_connect",          # sign in to Kroger in another tab, then answer "done"
+    "kroger_cart_approval",    # the exact items about to be sent to the Kroger cart: yes/no
 ]
+
+Retailer = Literal["instacart", "kroger"]
 
 
 class MacroTargets(BaseModel):
@@ -115,6 +119,10 @@ class CartReport(BaseModel):
     currency: str = "USD"
     over_budget_by_usd: float | None = None
     notes: list[str] = []
+    retailer: str = "instacart"
+    # True: lines were read back from the cart itself (Instacart). False: lines are only what MealCart
+    # sent and the retailer accepted (Kroger's API can add to a cart but can't read or empty it).
+    cart_verified: bool = True
 
 
 class ValidationResult(BaseModel):

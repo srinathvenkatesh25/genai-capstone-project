@@ -20,6 +20,11 @@ from app.planner.llm import LLMOutputError, LLMQuotaError, LLMTooLargeError
 from app.shopping import consolidator, shopper
 
 MAX_REPAIR_ATTEMPTS = 3
+RETAILER_NAMES = {"instacart": "Instacart", "kroger": "Kroger"}
+
+
+class UnknownRetailerError(Exception):
+    """A run asked for a retailer this server has no adapter for. Never falls back to another retailer."""
 
 
 def _deps(config: RunnableConfig):
@@ -118,7 +123,8 @@ async def approve(state: RunState, config: RunnableConfig) -> RunState:
     est = f" (est. ${gl.est_total_usd:.2f})" if gl.est_total_usd is not None else ""
     answer = interrupt({
         "kind": "plan_approval",
-        "prompt": f"Grocery list ready: {len(gl.items)} items{est}. Approve to start filling your Instacart cart, "
+        "prompt": f"Grocery list ready: {len(gl.items)} items{est}. Approve to start filling your "
+                  f"{RETAILER_NAMES.get(state.get('retailer') or 'instacart', 'Instacart')} cart, "
                   "or swap a meal you don't like?",
     })
     if answer == "approved":
@@ -193,8 +199,16 @@ async def shop(state: RunState, config: RunnableConfig) -> RunState:
     c = config["configurable"]
     spec, run_id, gl = state["spec"], state["run_id"], state["grocery_list"]
     await db.update_run(run_id, grocery_list_json=gl.model_dump())  # in case it was edited
-    await emit(events.progress(run_id, "shop", "Opening Instacart…"))
-    async with c["open_site"](spec.user_id, c["ask"]) as site:
+    retailer = state.get("retailer") or "instacart"
+    if retailer == "instacart":
+        opened = c["open_site"](spec.user_id, c["ask"])
+    else:
+        opener = (c.get("open_retailers") or {}).get(retailer)
+        if opener is None:
+            raise UnknownRetailerError(f"this server can't shop at {retailer!r}")
+        opened = opener(spec, c["ask"], run_id)
+    await emit(events.progress(run_id, "shop", f"Opening {RETAILER_NAMES.get(retailer, retailer)}…"))
+    async with opened as site:
         report, complete = await shopper.fill_cart(spec, state["meal_plan"], gl, site=site, llm=llm,
                                                    lookup=lookup, ask=c["ask"], emit=emit, run_id=run_id)
     await db.update_run(run_id, cart_report_json=report.model_dump(),

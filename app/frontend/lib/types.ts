@@ -10,7 +10,11 @@ export type HitlKind =
   | "email_code"
   | "captcha"
   | "substitution_approval"
-  | "cart_clear_approval";
+  | "cart_clear_approval"
+  | "kroger_connect"
+  | "kroger_cart_approval";
+export type Retailer = "instacart" | "kroger";
+export const RETAILER_NAMES: Record<Retailer, string> = { instacart: "Instacart", kroger: "Kroger" };
 export type RunStatus = "running" | "awaiting_hitl" | "cart_ready" | "needs_attention" | "failed";
 
 export interface MealSpec {
@@ -131,6 +135,16 @@ export interface CartReport {
   currency: string;
   over_budget_by_usd: number | null;
   notes: string[];
+  retailer?: Retailer;
+  /** false: the lines are what the retailer accepted, not read back from the cart (Kroger can't read carts) */
+  cart_verified?: boolean;
+}
+
+export interface KrogerStatus {
+  configured: boolean;
+  connected: boolean;
+  location_id: string | null;
+  modality: string;
 }
 
 export interface Question {
@@ -180,6 +194,7 @@ export interface RunRow {
   cart_report_json: CartReport | null;
   nutrition_json: Nutrition | null;
   error: string | null;
+  retailer?: Retailer;
   open_hitl_event: { id: string; kind: HitlKind; payload: { prompt: string } } | null;
   last_seq: number;
   llm_usage: LlmUsage;

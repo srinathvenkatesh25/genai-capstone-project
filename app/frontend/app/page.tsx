@@ -12,7 +12,7 @@ import ShoppingProgress from "@/components/ShoppingProgress";
 import StepTabs, { type Step } from "@/components/StepTabs";
 import UsageLine from "@/components/UsageLine";
 import { ApiError } from "@/lib/api";
-import type { MealSpec, Slot, SwapRequest } from "@/lib/types";
+import { RETAILER_NAMES, type MealSpec, type Retailer, type Slot, type SwapRequest } from "@/lib/types";
 import { useRun } from "@/lib/useRun";
 
 // Client-only: the form starts from preferences saved in this browser.
@@ -35,6 +35,12 @@ const FAILURES: Record<string, string> = {
   LLMQuotaError: "Every AI model in your list is out of free quota, busy, or not answering right now. Try again in a few minutes.",
   APITimeoutError: "An AI model stopped answering. Start a new plan; MealCart now moves to the next model when this happens.",
   APIConnectionError: "MealCart couldn't reach the AI service. Check your internet connection and start a new plan.",
+  KrogerAuthRequired: "Kroger isn't connected, so nothing was added to a Kroger cart. Connect Kroger and start a new plan.",
+  KrogerStoreNotFound: "No Kroger store that sells online was found near your ZIP code.",
+  KrogerRateLimited: "Kroger's daily limit for this kind of request is used up. Try again tomorrow.",
+  KrogerNotConfigured: "Kroger isn't set up on this server. Add the KROGER_ settings to app/.env and restart it.",
+  KrogerError: "Kroger's API didn't answer as expected. Nothing unconfirmed was added; start a new plan to try again.",
+  UnknownRetailerError: "This server can't shop at that store.",
 };
 
 export default function Home() {
@@ -68,10 +74,10 @@ export default function Home() {
     if ((state.approved && !seen.approved) || (state.report && !seen.report)) setStep("cart");
   }
 
-  async function submit(body: MealSpec | { text: string }) {
+  async function submit(body: MealSpec | { text: string }, retailer: Retailer) {
     setFormError(null);
     try {
-      await start(body);
+      await start(body, retailer);
     } catch (err) {
       setFormError(err instanceof ApiError ? err.message : "Couldn't start the plan.");
     }
@@ -98,7 +104,8 @@ export default function Home() {
 
   const shopping = state.approved && !state.report && !state.failure;
   const total = approvedCount ?? kept.length;
-  const addedSoFar = state.progress.filter((l) => /^(Added|Already in cart)\b/.test(l.message)).length;
+  const addedSoFar = state.progress.filter((l) => /^(Added|Already in cart|Selected)\b/.test(l.message)).length;
+  const shopName = RETAILER_NAMES[state.retailer];
   const targets = state.spec?.macros;
   const openDay = open ? state.plan?.days.find((d) => d.day === open.day) ?? null : null;
 
@@ -117,8 +124,8 @@ export default function Home() {
               <h1>A week of meals that hits your numbers.</h1>
               <p>
                 Set your daily calories and protein. MealCart plans the meals, checks every day against USDA
-                nutrition data, and fills your Instacart cart. You approve the list first, and you always check
-                out yourself.
+                nutrition data, and fills your Instacart or Kroger cart. You approve the list first, and you always
+                check out yourself.
               </p>
             </section>
             <SpecForm busy={false} error={formError} onSubmit={submit} />
@@ -130,7 +137,7 @@ export default function Home() {
               <ol>
                 <li><b>Meals.</b> An AI picks meals; software sizes every portion to your targets and checks it against USDA data.</li>
                 <li><b>Grocery list.</b> Swap meals you don&apos;t like, untick what you have, and confirm the list.</li>
-                <li><b>Instacart cart.</b> Chrome fills your cart and checks it against the list. You check out.</li>
+                <li><b>Your cart.</b> Chrome fills your Instacart cart and checks it against the list, or MealCart sends the list to Kroger once you approve it. You check out.</li>
               </ol>
             </section>
           </aside>
@@ -197,7 +204,7 @@ export default function Home() {
             note: state.approved ? `✓ ${total} items confirmed` : list ? `${kept.length} items to buy` : "After the meals",
           },
           {
-            id: "cart", label: "Instacart cart", disabled: !state.approved && !state.report,
+            id: "cart", label: `${shopName} cart`, disabled: !state.approved && !state.report,
             note: state.report ? (state.status === "cart_ready" ? "✓ ready to check out" : "Needs a look")
               : shopping ? `Filling… ${Math.min(addedSoFar, total)}/${total}` : "After you confirm the list",
           },
@@ -258,7 +265,7 @@ export default function Home() {
                   <div className="row">
                     <button type="button" className="btn btn-quiet" onClick={() => setStep("meals")}>← Back to meals</button>
                     <button type="button" className="btn btn-primary" onClick={confirmList}>
-                      Confirm list and fill my Instacart cart
+                      Confirm list and fill my {shopName} cart
                     </button>
                   </div>
                 </div>
@@ -269,7 +276,7 @@ export default function Home() {
           {step === "cart" && (state.report ? (
             <CartReview report={state.report} complete={state.status === "cart_ready"} budget={budget} usage={state.usage} />
           ) : shopping ? (
-            <ShoppingProgress lines={state.progress} total={total} />
+            <ShoppingProgress lines={state.progress} total={total} retailer={state.retailer} />
           ) : null)}
         </div>
       </main>

@@ -55,6 +55,21 @@ class Settings(BaseSettings):
     # opens when you need to sign in (a CAPTCHA can only be solved in a visible window).
     browser_mode: str = "auto"
     web_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
+    # Kroger Public API (https://developer.kroger.com): REST, no browser. Product search uses an app token;
+    # adding to a cart needs the customer's own sign-in (OAuth with PKCE) at /kroger/login.
+    kroger_client_id: str = ""
+    kroger_client_secret: str = ""
+    kroger_redirect_uri: str = "http://localhost:8000/kroger/callback"  # must match the app's registration
+    kroger_api_base: str = "https://api.kroger.com/v1"
+    # Optional fixed store (8 characters). Empty: the nearest store to the plan's ZIP that sells online.
+    kroger_location_id: str = ""
+    kroger_modality: str = "PICKUP"            # PICKUP or DELIVERY, sent with each cart item
+    kroger_search_radius_mi: int = 50          # how far from the ZIP to look for a store
+    kroger_timeout_s: float = 20
+
+    @property
+    def kroger_configured(self) -> bool:
+        return bool(self.kroger_client_id and self.kroger_client_secret and self.kroger_redirect_uri)
 
 
 @lru_cache

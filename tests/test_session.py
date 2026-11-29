@@ -120,3 +120,43 @@ async def test_human_check_during_a_search_is_not_reported_as_nothing_found(tmp_
             content_type="text/html", body="<h1>Verify you are a human</h1><p>Press and hold</p>"))
         with pytest.raises(HumanCheckError, match="BROWSER_MODE=visible"):
             await InstacartSite(s.page).search("aldi", "onion", "onion")
+
+
+SLOW_HEADER = """<!doctype html><html><body><header id="hdr"></header><script>
+setTimeout(() => { document.getElementById("hdr").innerHTML = %s; }, %d);
+</script></body></html>"""
+
+
+@pytest.fixture
+def slow_site():
+    """Pages whose header renders late, like Instacart on a slow load (the old check waited a fixed 2.5 s)."""
+    import threading
+    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+    pages = {
+        "/signed-out": SLOW_HEADER % ("'<button>Log in</button><button>Sign up</button>'", 3500),
+        "/signed-in": SLOW_HEADER % ("'<button aria-label=\"Account\">K</button>'", 3500),
+        "/never": SLOW_HEADER % ("''", 60_000),
+    }
+
+    class Handler(BaseHTTPRequestHandler):
+        def log_message(self, *args):
+            pass
+
+        def do_GET(self):
+            body = pages.get(self.path, "").encode()
+            self.send_response(200 if body else 404)
+            self.send_header("Content-Type", "text/html")
+            self.end_headers()
+            self.wfile.write(body)
+
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    yield f"http://127.0.0.1:{server.server_port}"
+    server.shutdown()
+
+
+async def test_slow_header_is_not_mistaken_for_a_signed_in_session(slow_site, tmp_path):
+    async with session(tmp_path) as s:
+        assert not await ensure_logged_in(s.page, f"{slow_site}/signed-out")    # the old check said True here
+        assert await ensure_logged_in(s.page, f"{slow_site}/signed-in")         # positive marker, found late
+        assert not await ensure_logged_in(s.page, f"{slow_site}/never", ready_ms=1500)  # unknown = not signed in

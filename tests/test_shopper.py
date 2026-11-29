@@ -109,8 +109,8 @@ async def test_rerun_does_not_double_add():
     llm.replies["pick"] = [shopper.Picks(picks=[shopper.Pick(item="paneer", index=0)])]
     report, complete, _, events = await run(site, llm, answers)
     assert "Already in cart at Quicklly Indian Grocery: Nanak Paneer (12 oz) × 1 — $8.79" in events
-    pick_prompt = next(u for p, u in llm.calls if p == "pick")
-    assert "item: paneer" not in pick_prompt and "item: chicken_breast" not in pick_prompt
+    # Nothing left to ask about (masoor dal's only product is out of stock), so no pick call at all.
+    assert all("item: paneer" not in u and "item: chicken_breast" not in u for p, u in llm.calls if p == "pick")
     assert complete and {e.name: e.quantity for e in site.cart.values()} == {
         "Halal Chicken Breast": 2, "Nanak Paneer": 1, "Rani Toor Dal": 1}
 
@@ -344,3 +344,79 @@ async def test_picks_survive_a_model_that_echoes_the_whole_header_line():
                                              ("egg", 480, [cand(0, "A", "6 ct", 1.0, 300), cand(1, "B", "12 ct", 1.6, 600)])],
                               "pick", None)
     assert got == {"onion": 0, "egg": 1}
+
+
+class QuerySite(FakeSite):
+    """FakeSite that also records which search query each product was added from."""
+
+    def __init__(self, catalog):
+        super().__init__(catalog)
+        self.searched: list[str] = []
+        self.add_queries: list[tuple[str, str]] = []
+
+    async def search(self, store, query, item, limit=8):
+        self.searched.append(query)
+        return await super().search(store, query, item, limit)
+
+    async def add(self, store, query, product_name, packs):
+        self.add_queries.append((query, product_name))
+        return await super().add(store, query, product_name, packs)
+
+
+def one_store_llm(picks):
+    return ScriptedLLM({"store": [shopper.StoreShortlist(stores=["quicklly-grocery"], reason="")],
+                        "pick": [shopper.Picks(picks=[shopper.Pick(item=i, index=x) for i, x in picks])]})
+
+
+async def fill(site, llm, items):
+    await db.init_db()
+
+    async def ask(kind, prompt, shot):
+        return "yes"
+
+    async def emit(e):
+        pass
+    return await shopper.fill_cart(spec(), MealPlan(days=[rough_day()]), GroceryList(items=items), site=site,
+                                   llm=llm, lookup=fake_lookup, ask=ask, emit=emit)
+
+
+async def test_out_of_stock_products_are_never_offered_to_the_picker():
+    """Regression (live Kroger run): eggs went missing because the first result was out of stock."""
+    site = QuerySite({("quicklly-grocery", "eggs"): [
+        cand(0, "Store Large Eggs 12 ct", "12 ct", 1.49, 600, in_stock=False),
+        cand(1, "Store Large Eggs 18 ct", "18 ct", 2.19, 900)]})
+    llm = one_store_llm([("eggs", 0)])                        # index 0 of what the picker is shown
+    report, complete = await fill(site, llm, [GroceryItem(name="eggs", total_grams=850, purchase_qty="17 eggs")])
+    prompt = next(u for p, u in llm.calls if p == "pick")
+    assert "12 ct" not in prompt and "[0] Store Large Eggs 18 ct" in prompt
+    assert complete and site.adds == [("Store Large Eggs 18 ct", 1)]
+
+
+async def test_alias_finds_an_item_stores_list_under_another_name():
+    site = QuerySite({("quicklly-grocery", "split pigeon peas"): [cand(0, "Store Split Pigeon Peas", "2 lb", 3.0, 907)]})
+    report, complete = await fill(site, one_store_llm([("toor_dal", 0)]),
+                                  [GroceryItem(name="toor_dal", total_grams=70, purchase_qty="≈ 3 oz")])
+    assert site.searched == ["toor dal", "split pigeon peas"]
+    assert complete and site.add_queries == [("split pigeon peas", "Store Split Pigeon Peas")]  # re-found by its own search
+    assert [ln.substituted_for for ln in report.lines] == [None]                                 # same food, not a swap
+
+
+async def test_alias_results_are_merged_with_the_original_search():
+    site = QuerySite({("quicklly-grocery", "milk 2 percent"): [cand(0, "Organic 2% Milk", "1/2 gal", 6.59, 1949)],
+                      ("quicklly-grocery", "2% milk"): [cand(0, "Store 2% Milk", "1/2 gal", 1.59, 1949),
+                                                       cand(1, "Organic 2% Milk", "1/2 gal", 6.59, 1949)]})
+    llm = one_store_llm([("milk_2_percent", 1)])
+    await fill(site, llm, [GroceryItem(name="milk_2_percent", total_grams=280, purchase_qty="≈ 10 fl oz")])
+    prompt = next(u for p, u in llm.calls if p == "pick")
+    assert prompt.count("Organic 2% Milk") == 1 and "[1] Store 2% Milk" in prompt              # merged, deduplicated
+    assert site.add_queries == [("2% milk", "Store 2% Milk")]
+
+
+def test_aliases_are_the_same_food_and_substitutes_are_not():
+    from app.shopping.consolidator import substitution_table
+    table = substitution_table()
+    assert shopper.SEARCH_ALIASES["dahi"] == "plain yogurt" and "dahi" not in table
+    assert table["red_chili_powder"] == ["cayenne_pepper", "chili_powder"]
+    assert "lentils" in table["moong_dal"][:2] and "split_peas" in table["toor_dal"][:2]   # tried (first two)
+    for item, alias in shopper.SEARCH_ALIASES.items():                                     # never both
+        assert alias.replace(" ", "_") not in table.get(item, [])

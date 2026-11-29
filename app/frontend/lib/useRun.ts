@@ -3,8 +3,8 @@
 import { useCallback, useEffect, useReducer, useRef } from "react";
 import { eventsUrl, getRun, startRun } from "./api";
 import type {
-  CartReport, DayTotals, GroceryList, HitlKind, LlmUsage, MealNutrition, MealPlan, MealSpec, Question, RunStatus,
-  ServerEvent,
+  CartReport, DayTotals, GroceryList, HitlKind, LlmUsage, MealNutrition, MealPlan, MealSpec, Question, Retailer,
+  RunStatus, ServerEvent,
 } from "./types";
 
 const RUN_KEY = "mealcart.runId";
@@ -32,17 +32,19 @@ export interface RunView {
   connected: boolean;
   approved: boolean;
   usage: LlmUsage | null;
+  retailer: Retailer;
 }
 
 const initial: RunView = {
   runId: null, status: "idle", spec: null, progress: [], plan: null, perDay: null, perMeal: null, groceryList: null,
   question: null, report: null, failure: null, notice: null, connected: false, approved: false, usage: null,
+  retailer: "instacart",
 };
 
 type Action =
   | { type: "reset" }
-  | { type: "starting"; spec: MealSpec | null }
-  | { type: "started"; runId: string; spec: MealSpec | null }
+  | { type: "starting"; spec: MealSpec | null; retailer: Retailer }
+  | { type: "started"; runId: string; spec: MealSpec | null; retailer: Retailer }
   | { type: "loaded"; row: NonNullable<Awaited<ReturnType<typeof getRun>>> }
   | { type: "event"; event: ServerEvent }
   | { type: "connected"; value: boolean }
@@ -54,9 +56,9 @@ function reduce(state: RunView, action: Action): RunView {
     case "reset":
       return initial;
     case "starting":
-      return { ...initial, status: "starting", spec: action.spec };
+      return { ...initial, status: "starting", spec: action.spec, retailer: action.retailer };
     case "started":
-      return { ...initial, runId: action.runId, status: "running", spec: action.spec };
+      return { ...initial, runId: action.runId, status: "running", spec: action.spec, retailer: action.retailer };
     case "loaded": {
       const r = action.row;
       return {
@@ -72,6 +74,7 @@ function reduce(state: RunView, action: Action): RunView {
         failure: state.failure ?? (r.status === "failed" ? { error: r.error ?? "failed", detail: [] } : null),
         approved: Boolean(r.cart_report_json) || state.approved,
         usage: r.llm_usage ?? state.usage,
+        retailer: r.retailer ?? state.retailer,
       };
     }
     case "connected":
@@ -209,18 +212,18 @@ export function useRun() {
   }, [connect, disconnect]);
 
   const start = useCallback(
-    async (body: MealSpec | { text: string }) => {
+    async (body: MealSpec | { text: string }, retailer: Retailer = "instacart") => {
       disconnect();
       lastSeq.current = 0;
       const spec = "text" in body ? null : body;
-      dispatch({ type: "starting", spec });
+      dispatch({ type: "starting", spec, retailer });
       if ("Notification" in window && Notification.permission === "default") {
         Notification.requestPermission().catch(() => undefined);
       }
       try {
-        const { run_id } = await startRun(body);
+        const { run_id } = await startRun(body, retailer);
         storeRun(run_id);
-        dispatch({ type: "started", runId: run_id, spec });
+        dispatch({ type: "started", runId: run_id, spec, retailer });
         connect(run_id);
         if (!spec) getRun(run_id).then((row) => row && dispatch({ type: "loaded", row }));
       } catch (err) {

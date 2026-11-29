@@ -6,7 +6,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from langgraph.checkpoint.sqlite.aio import AsyncSqliteSaver
 
-from app.api import runs, ws
+from app.api import kroger, runs, ws
 from app.config import get_settings
 from app.db import init_db, recover_runs_after_restart
 from app.graph.graph import build_graph, checkpoint_serde
@@ -41,6 +41,7 @@ def create_app(deps: Deps | None = None) -> FastAPI:
                        allow_methods=["GET", "POST"], allow_headers=["content-type"])
     app.include_router(runs.router)
     app.include_router(ws.router)
+    app.include_router(kroger.router)
 
     @app.get("/health")
     async def health() -> dict[str, str]:

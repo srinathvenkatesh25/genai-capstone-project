@@ -14,7 +14,7 @@ deterministic.
 import asyncio
 import re
 from collections.abc import Awaitable, Callable
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import Protocol
 
 from pydantic import BaseModel, Field
@@ -45,6 +45,10 @@ class Site(Protocol):
     async def cart_lines(self, store: str) -> list[CartEntry]: ...
     async def clear_cart(self, store: str) -> None: ...
     delivery_zip: str | None
+    # Optional, for sites that work differently from Instacart (see kroger.py):
+    #   stages_adds = True   add() only records the choice; submit(ask, emit, run_id) -> notes sends it all at once
+    #   cart_readable = False cart_lines() returns what the retailer accepted, not the cart itself
+    #   retailer = "kroger"  recorded on the report
 
 
 @dataclass
@@ -96,8 +100,43 @@ For each item choose the candidate that IS that food in a plain, ordinary form:
 Copy each `item` value exactly as given. Do not compute quantities; software does that."""
 
 
+# Other names for the SAME food that stores list it under. Searched in addition to the plan's own name, and
+# the results are merged; the grocery item, its nutrition and its checks don't change. Foods that are only
+# similar (lentils for moong dal, cayenne for red chili powder) are substitutes, in substitutions.yaml,
+# where they are re-validated before use.
+SEARCH_ALIASES = {
+    "dahi": "plain yogurt",
+    "milk_2_percent": "2% milk",
+    "moong_dal": "split mung beans",
+    "toor_dal": "split pigeon peas",
+    "red_chili_powder": "ground red chili",
+}
+
+Found = tuple[list[Candidate], dict[str, str]]  # in-stock candidates, and the search that found each one
+
+
 def search_query(item: str) -> str:
     return item.replace("_", " ")
+
+
+def _in_stock(cands: list[Candidate]) -> list[Candidate]:
+    """Only products the store can sell now, renumbered from 0 so the picker's index points at one of them.
+    An out-of-stock product shown to the picker could be chosen and then refused, leaving the item missing
+    even when an in-stock alternative was in the same results."""
+    return [replace(c, index=i) for i, c in enumerate(c for c in cands if c.in_stock)]
+
+
+async def _add_alias(site: "Site", store: str, item: str, query: str, cands: list[Candidate]) -> Found:
+    """Merge in the results for the item's alias, if it has one, and keep only what's in stock."""
+    query_for = {c.name: query for c in cands}
+    merged = list(cands)
+    alias = SEARCH_ALIASES.get(item)
+    if alias and alias != query:
+        for c in await site.search(store, alias, item):
+            if c.name not in query_for:
+                query_for[c.name] = alias
+                merged.append(c)
+    return _in_stock(merged), query_for
 
 
 def _render_candidates(rows: list[tuple[str, float, list[Candidate]]]) -> str:
@@ -117,6 +156,8 @@ async def choose_stores(spec: MealSpec, grocery_list: GroceryList, site: Site, l
     """
     stores = await site.list_stores()
     names = dict(stores)
+    if len(stores) == 1:  # nothing to choose (e.g. Kroger, one cart per account): skip the LLM call
+        return [Store(stores[0][0], stores[0][1])]
     shortlist = await llm.structured(
         StoreShortlist, STORE_SYSTEM,
         "Stores near the customer (slug: name):\n" + "\n".join(f"{s}: {n}" for s, n in stores)
@@ -153,12 +194,15 @@ async def _open_store(store: Store, first: bool, *, site: Site, spec: MealSpec, 
 Commit = Callable[[list[tuple[GroceryItem, "Assignment"]]], Awaitable[None]]
 
 
-async def _search_many(site: Site, store: str, items: list[GroceryItem]) -> list[list[Candidate]]:
-    """Search a batch: all at once in separate tabs when the site can, else one by one."""
+async def _search_many(site: Site, store: str, items: list[GroceryItem]) -> list[Found]:
+    """Search a batch: all at once in separate tabs when the site can, else one by one. Items with an
+    alias get one more search each, merged into their results."""
     requests = [(search_query(i.name), i.name) for i in items]
     if hasattr(site, "search_batch"):
-        return await site.search_batch(store, requests)
-    return [await site.search(store, query, name) for query, name in requests]
+        results = await site.search_batch(store, requests)
+    else:
+        results = [await site.search(store, query, name) for query, name in requests]
+    return [await _add_alias(site, store, name, query, cands) for (query, name), cands in zip(requests, results)]
 
 
 async def _match_at(store: Store, items: list[GroceryItem], *, site: Site, llm: StructuredLLM,
@@ -174,7 +218,9 @@ async def _match_at(store: Store, items: list[GroceryItem], *, site: Site, llm: 
     missing: list[GroceryItem] = []
     for start in range(0, len(items), size):
         batch = items[start : start + size]
-        found = list(zip(batch, await _search_many(site, store.slug, batch)))
+        searched = await _search_many(site, store.slug, batch)
+        found = [(item, cands) for item, (cands, _) in zip(batch, searched)]
+        query_for = {item.name: q for item, (_, q) in zip(batch, searched)}
         reused = {i.name: next(c.index for c in cands if c.name in store.in_cart)
                   for i, cands in found if any(c.name in store.in_cart for c in cands)}
         asked = await _pick(llm, [(i.name, i.total_grams, c) for i, c in found if c and i.name not in reused],
@@ -184,7 +230,7 @@ async def _match_at(store: Store, items: list[GroceryItem], *, site: Site, llm: 
         for item, cands in found:
             idx = picks.get(item.name)
             if idx is not None and 0 <= idx < len(cands) and cands[idx].in_stock:
-                a = Assignment(store, cands[idx], search_query(item.name))
+                a = Assignment(store, cands[idx], query_for[item.name].get(cands[idx].name, search_query(item.name)))
                 got[item.name] = a
                 batch_got.append((item, a))
             else:
@@ -246,7 +292,8 @@ async def _fill_cart(spec: MealSpec, plan: MealPlan, grocery_list: GroceryList, 
             return
         a.added = True
         price = f" — ${cand.price * qty:.2f}" if cand.price else ""
-        verb = "Already in cart" if cand.name in a.store.in_cart else "Added"
+        verb = ("Selected" if getattr(site, "stages_adds", False)
+                else "Already in cart" if cand.name in a.store.in_cart else "Added")
         await emit(events.progress(rid, "shop", f"{verb} at {a.store.name}: {cand.name} ({cand.size}) × {qty:g}{price}"))
         if cand.price and cand.pack_grams:
             await db.record_price(spec.user_id, canonical_key(item.name), cand.name, cand.pack_grams, cand.price)
@@ -282,14 +329,16 @@ async def _fill_cart(spec: MealSpec, plan: MealPlan, grocery_list: GroceryList, 
     for item in remaining:
         for sub in item.substitutes[:MAX_SUBSTITUTES_TRIED]:
             for store in opened:
-                cands = await site.search(store.slug, search_query(sub), sub)
+                query = search_query(sub)
+                cands, query_for = await _add_alias(site, store.slug, sub, query,
+                                                    await site.search(store.slug, query, sub))
                 if cands:
-                    sub_rows.append((item, sub, store, cands))
+                    sub_rows.append((item, sub, store, cands, query_for))
     if sub_rows:
         # The LLM judges each candidate against the substitute food, e.g. "masoor_dal".
         sub_picks = await _pick(llm, [(f"{i.name} -> {s} @ {st.slug}", i.total_grams, c)
-                                      for i, s, st, c in sub_rows], "substitute", run_id)
-        for item, sub, store, cands in sub_rows:
+                                      for i, s, st, c, _ in sub_rows], "substitute", run_id)
+        for item, sub, store, cands, query_for in sub_rows:
             idx = sub_picks.get(f"{item.name} -> {sub} @ {store.slug}")
             if item.name in assigned or idx is None or not (0 <= idx < len(cands)) or not cands[idx].in_stock:
                 continue
@@ -300,7 +349,8 @@ async def _fill_cart(spec: MealSpec, plan: MealPlan, grocery_list: GroceryList, 
                                    f"instead? It breaks the plan's checks: {why}. (yes/no)", None)
                 if not answer.strip().lower().startswith("y"):
                     continue
-            assigned[item.name] = Assignment(store, cands[idx], search_query(sub), item.name)
+            assigned[item.name] = Assignment(store, cands[idx], query_for.get(cands[idx].name, search_query(sub)),
+                                             item.name)
             notes.append(f"Substituted {sub} for {item.name}: {cands[idx].name} ({store.name})")
     searched = ", ".join(s.name for s in opened)
     for item in grocery_list.items:
@@ -318,11 +368,22 @@ async def _fill_cart(spec: MealSpec, plan: MealPlan, grocery_list: GroceryList, 
         if a is not None and not a.added:
             await add_one(items_by_name[item.name], a)
 
-    # 4. Verify against the grocery list, from each cart as Instacart shows it.
+    # 3b. A site that holds additions (Kroger) sends them now, once, after the customer approves the list.
+    submit = getattr(site, "submit", None) if getattr(site, "stages_adds", False) else None
+    if submit is not None:
+        notes.extend(await submit(ask, emit, rid))
+
+    # 4. Verify against the grocery list, from each cart as Instacart shows it (or, for a site that can't
+    # read its cart, from what the retailer accepted; the report then says it is unverified).
     carts = {s.name: await site.cart_lines(s.slug) for s in (used or opened[:1])}
     picked = {name: (a.store.name, a.cand.name, a.cand.pack_grams or 0.0, a.substituted_for)
               for name, a in assigned.items()}
-    return build_report(grocery_list, carts, picked, spec.budget_weekly_usd, notes)
+    report, complete = build_report(grocery_list, carts, picked, spec.budget_weekly_usd, notes)
+    retailer = getattr(site, "retailer", "instacart")
+    verified = getattr(site, "cart_readable", True)
+    if retailer != report.retailer or verified != report.cart_verified:
+        report = report.model_copy(update={"retailer": retailer, "cart_verified": verified})
+    return report, complete
 
 
 def _resolve(label: str, keys: list[str]) -> str | None:

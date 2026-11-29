@@ -12,7 +12,7 @@ import asyncio
 import logging
 from collections.abc import Callable
 from contextlib import AbstractAsyncContextManager
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any
 
 from langgraph.types import Command
@@ -29,20 +29,25 @@ from app.shopping.shopper import Site
 log = logging.getLogger(__name__)
 
 OpenSite = Callable[[str, Ask], AbstractAsyncContextManager[Site]]
+# Retailers other than Instacart open from the spec (Kroger needs the ZIP) and record what they send per run.
+OpenRetailer = Callable[[MealSpec, Ask, str], AbstractAsyncContextManager[Site]]
 
 
 @dataclass
 class Deps:
     make_llm: Callable[[], StructuredLLM]  # one per run: it remembers which fallback model works
     lookup: MacroLookup
-    open_site: OpenSite
+    open_site: OpenSite                    # Instacart
+    open_retailers: dict[str, OpenRetailer] = field(default_factory=dict)  # e.g. {"kroger": open_kroger}
 
 
 def default_deps() -> Deps:
     from app.nutrition.usda import USDAClient
     from app.planner.llm import LLM
     from app.shopping.instacart import open_instacart
-    return Deps(make_llm=LLM, lookup=USDAClient().get_macros_per_100g, open_site=open_instacart)
+    from app.shopping.kroger import open_kroger
+    return Deps(make_llm=LLM, lookup=USDAClient().get_macros_per_100g, open_site=open_instacart,
+                open_retailers={"kroger": open_kroger})
 
 
 class Runner:
@@ -67,12 +72,13 @@ class Runner:
                 "emit": self.registry.get(run_id).bus.publish,
                 "ask": self.registry.asker(run_id),
                 "open_site": self.deps.open_site,
+                "open_retailers": self.deps.open_retailers,
             },
             "recursion_limit": 50,
         }
 
-    def start(self, run_id: str, spec: MealSpec) -> asyncio.Task:
-        return self._launch(run_id, {"run_id": run_id, "spec": spec})
+    def start(self, run_id: str, spec: MealSpec, retailer: str = "instacart") -> asyncio.Task:
+        return self._launch(run_id, {"run_id": run_id, "spec": spec, "retailer": retailer})
 
     def resume(self, run_id: str, answer: Any) -> asyncio.Task:
         """Continue a run paused at plan_approval whose task no longer exists (server restarted)."""

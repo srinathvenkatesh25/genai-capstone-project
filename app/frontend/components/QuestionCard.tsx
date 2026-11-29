@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { HitlKind, Question } from "@/lib/types";
+import KrogerConnect from "./KrogerConnect";
 
 const TITLES: Record<HitlKind, string> = {
   plan_approval: "Approve the grocery list",
@@ -11,6 +12,8 @@ const TITLES: Record<HitlKind, string> = {
   captcha: "Instacart wants to check you're human",
   substitution_approval: "Approve a substitute",
   cart_clear_approval: "Your cart already has items",
+  kroger_connect: "Connect your Kroger account",
+  kroger_cart_approval: "Send this list to your Kroger cart?",
 };
 
 function TextAnswer({ q, onAnswer }: { q: Question; onAnswer: (v: string) => void }) {
@@ -67,6 +70,30 @@ export default function QuestionCard({ question, onAnswer }: {
             <button className="btn btn-primary" onClick={() => answer("yes")}>Use the substitute</button>
             <button className="btn btn-quiet" onClick={() => answer("no")}>Skip this item</button>
           </div>
+        </>
+      );
+      break;
+    case "kroger_connect":
+      body = (
+        <>
+          <p>{q.prompt.replace(/\s*\(done\/cancel\)\s*$/i, "")}</p>
+          <KrogerConnect />
+          <div className="row">
+            <button className="btn btn-primary" onClick={() => answer("done")}>I&apos;ve connected</button>
+            <button className="btn btn-quiet" onClick={() => answer("cancel")}>Don&apos;t use Kroger</button>
+          </div>
+        </>
+      );
+      break;
+    case "kroger_cart_approval":
+      body = (
+        <>
+          <p className="prompt-lines">{q.prompt.replace(/\s*\(yes\/no\)\s*$/i, "")}</p>
+          <div className="row">
+            <button className="btn btn-primary" onClick={() => answer("yes")}>Send to my Kroger cart</button>
+            <button className="btn btn-quiet" onClick={() => answer("no")}>Don&apos;t send</button>
+          </div>
+          <p className="fine">Sent once, as one request. MealCart can&apos;t check out or empty your Kroger cart.</p>
         </>
       );
       break;

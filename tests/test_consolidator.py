@@ -59,7 +59,7 @@ def test_substitutes_attached_and_filtered_by_exclusions():
     plan = MealPlan(days=[DayPlan(day="Monday", meals=[meal("lunch", [("paneer", 200), ("toor_dal", 80)])])])
     items = by_name(build(plan, spec(allergies=["soy"])))
     assert items["paneer"].substitutes == ["halloumi"]           # tofu dropped: soy
-    assert items["toor_dal"].substitutes == ["masoor_dal", "yellow_split_peas", "moong_dal"]
+    assert items["toor_dal"].substitutes == ["masoor_dal", "split_peas", "yellow_split_peas", "moong_dal", "lentils"]
 
 
 def test_excluded_ingredient_is_a_hard_error():

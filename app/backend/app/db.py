@@ -30,6 +30,7 @@ CREATE TABLE IF NOT EXISTS runs (
   nutrition_json TEXT,               -- per-day and per-meal calories/macros, for display
   error TEXT,
   llm_cost_usd REAL NOT NULL DEFAULT 0,
+  retailer TEXT NOT NULL DEFAULT 'instacart',  -- instacart | kroger
   created_at TEXT NOT NULL,
   updated_at TEXT NOT NULL
 );
@@ -73,6 +74,23 @@ CREATE TABLE IF NOT EXISTS price_history (
   seen_at TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_price_history_item ON price_history(user_id, item);
+
+-- What MealCart sent to a Kroger cart. Kroger's public API can't read a cart back, so this ledger is the
+-- only record, and it is what stops one run from sending the same product twice. No tokens here.
+CREATE TABLE IF NOT EXISTS kroger_cart_submissions (
+  run_id TEXT NOT NULL,
+  user_id TEXT NOT NULL,
+  upc TEXT NOT NULL,
+  product_name TEXT NOT NULL,
+  quantity INTEGER NOT NULL,
+  modality TEXT NOT NULL,
+  location_id TEXT NOT NULL,
+  status TEXT NOT NULL,   -- pending | submitted | unknown | rejected | not_sent | declined
+  detail TEXT,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
+  PRIMARY KEY (run_id, upc)
+);
 """
 
 RUN_JSON_FIELDS = ("meal_spec_json", "meal_plan_json", "grocery_list_json", "cart_report_json", "nutrition_json")
@@ -94,6 +112,8 @@ async def init_db() -> None:
             have = {row[1] for row in await cur.fetchall()}
         if "nutrition_json" not in have:
             await db.execute("ALTER TABLE runs ADD COLUMN nutrition_json TEXT")
+        if "retailer" not in have:
+            await db.execute("ALTER TABLE runs ADD COLUMN retailer TEXT NOT NULL DEFAULT 'instacart'")
         async with db.execute("PRAGMA table_info(llm_calls)") as cur:
             if "latency_ms" not in {row[1] for row in await cur.fetchall()}:
                 await db.execute("ALTER TABLE llm_calls ADD COLUMN latency_ms INTEGER")
@@ -104,14 +124,14 @@ async def init_db() -> None:
         await db.commit()
 
 
-async def create_run(user_id: str, meal_spec: dict[str, Any]) -> str:
+async def create_run(user_id: str, meal_spec: dict[str, Any], retailer: str = "instacart") -> str:
     run_id = f"run_{uuid.uuid4().hex[:12]}"
     now = _now()
     async with aiosqlite.connect(_db_path()) as db:
         await db.execute(
-            "INSERT INTO runs (id, user_id, status, meal_spec_json, created_at, updated_at) "
-            "VALUES (?, ?, 'running', ?, ?, ?)",
-            (run_id, user_id, json.dumps(meal_spec), now, now),
+            "INSERT INTO runs (id, user_id, status, meal_spec_json, retailer, created_at, updated_at) "
+            "VALUES (?, ?, 'running', ?, ?, ?, ?)",
+            (run_id, user_id, json.dumps(meal_spec), retailer, now, now),
         )
         await db.commit()
     return run_id
@@ -286,3 +306,70 @@ async def log_llm_call(
                 (cost_usd, _now(), run_id),
             )
         await db.commit()
+
+
+# --- Kroger cart ledger -------------------------------------------------------------------------------------
+
+# A product in one of these states may already be in the cart, so the same run never sends it again.
+KROGER_BLOCKING = ("pending", "submitted", "unknown")
+
+
+async def kroger_submissions(run_id: str) -> dict[str, dict[str, Any]]:
+    """upc → row, for one run."""
+    async with aiosqlite.connect(_db_path()) as db:
+        db.row_factory = aiosqlite.Row
+        async with db.execute("SELECT * FROM kroger_cart_submissions WHERE run_id = ?", (run_id,)) as cur:
+            return {r["upc"]: dict(r) for r in await cur.fetchall()}
+
+
+async def kroger_claim(run_id: str, user_id: str, rows: list[dict[str, Any]], location_id: str,
+                       modality: str) -> list[str]:
+    """Mark products as pending before they are sent, in one transaction. Returns the UPCs claimed.
+
+    A UPC already pending, submitted or unknown for this run is not claimed again: it may be in the cart.
+    One that was declined, rejected or never sent can be claimed for a new attempt.
+    """
+    now = _now()
+    claimed: list[str] = []
+    async with aiosqlite.connect(_db_path()) as db:
+        await db.execute("BEGIN IMMEDIATE")
+        for r in rows:
+            async with db.execute("SELECT status FROM kroger_cart_submissions WHERE run_id = ? AND upc = ?",
+                                  (run_id, r["upc"])) as cur:
+                have = await cur.fetchone()
+            if have and have[0] in KROGER_BLOCKING:
+                continue
+            await db.execute(
+                "INSERT INTO kroger_cart_submissions (run_id, user_id, upc, product_name, quantity, modality, "
+                "location_id, status, detail, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, 'pending', NULL, ?, ?) "
+                "ON CONFLICT (run_id, upc) DO UPDATE SET status = 'pending', detail = NULL, quantity = excluded.quantity, "
+                "product_name = excluded.product_name, updated_at = excluded.updated_at",
+                (run_id, user_id, r["upc"], r["product_name"], r["quantity"], modality, location_id, now, now))
+            claimed.append(r["upc"])
+        await db.commit()
+    return claimed
+
+
+async def kroger_record(run_id: str, user_id: str, rows: list[dict[str, Any]], status: str, detail: str | None,
+                        location_id: str, modality: str) -> None:
+    """Set the outcome for these products (inserting rows that were never claimed, e.g. declined)."""
+    now = _now()
+    async with aiosqlite.connect(_db_path()) as db:
+        for r in rows:
+            await db.execute(
+                "INSERT INTO kroger_cart_submissions (run_id, user_id, upc, product_name, quantity, modality, "
+                "location_id, status, detail, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) "
+                "ON CONFLICT (run_id, upc) DO UPDATE SET status = excluded.status, detail = excluded.detail, "
+                "updated_at = excluded.updated_at",
+                (run_id, user_id, r["upc"], r["product_name"], r["quantity"], modality, location_id, status, detail,
+                 now, now))
+        await db.commit()
+
+
+async def kroger_recent_elsewhere(user_id: str, run_id: str, since_iso: str) -> int:
+    """How many products other runs sent (or may have sent) to this user's Kroger cart since a time."""
+    async with aiosqlite.connect(_db_path()) as db:
+        async with db.execute(
+            "SELECT COUNT(*) FROM kroger_cart_submissions WHERE user_id = ? AND run_id != ? AND updated_at >= ? "
+            "AND status IN ('submitted', 'unknown', 'pending')", (user_id, run_id, since_iso)) as cur:
+            return (await cur.fetchone())[0]
