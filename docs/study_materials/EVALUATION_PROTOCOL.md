@@ -53,8 +53,8 @@ motivate decomposition into specialised steps.
   from user targets compared with the raw LLM plan? (B vs A; and B vs A_self when the control is run.)
 - **RQ2 (validation and repair).** Does validation with iterative repair increase task success and hard-constraint
   compliance over optimisation alone, and how much latency and how many tokens does it add? (C vs B.)
-- **RQ3 (infeasible and conflicting requests).** Does the full pipeline end in a visible failure for provably
-  infeasible requests, and resolve conflicting preferences in favour of the user's exclusions, where the
+- **RQ3 (infeasible and conflicting requests).** Does the full pipeline end in a visible failure for infeasible-by-design
+  requests, and resolve conflicting preferences in favour of the user's exclusions, where the
   baselines deliver a plan regardless? (Conflicting and infeasible scenarios, all configurations.)
 - **RQ4 (verification reliability).** How often does the production validator agree with an independent scorer
   that uses its own arithmetic and its own allergen and diet lexicon? (All configurations' output plans.)
@@ -218,14 +218,18 @@ progress event aborts the run. No Instacart session, browser or cart is involved
 | high_protein | 5 | feasible (one boundary case with a warning) |
 | allergen_exclusion | 5 | feasible, with cuisine/allergen tension (dairy+Indian, nuts+Thai, gluten+Italian) |
 | pantry_cooking | 4 | feasible |
-| conflicting_infeasible | 6 | 3 conflicting (protein preference vs own exclusion), 3 provably infeasible |
+| conflicting_infeasible | 6 | 3 conflicting (protein preference vs own exclusion), 3 infeasible by design |
 
 Difficulty: 3 easy, 18 medium, 9 hard. Plan length: 25 three-day, 3 seven-day and 2 one-day scenarios
 (98 planned days in total).
 
-**Infeasibility is proven, not asserted.** Each infeasible scenario requires protein ≥ P−10 g within ≤ 1.05·C kcal.
+~~**Infeasibility is proven, not asserted.** Each infeasible scenario requires protein ≥ P−10 g within ≤ 1.05·C kcal.
 Food energy is at least 2.44 kcal per gram of protein (the smallest Atwater-specific protein factor), and
-2.44·(P−10) > 1.05·C for all three. The harness re-checks this inequality on load.
+2.44·(P−10) > 1.05·C for all three.~~ The harness re-checks this inequality on load.
+
+> **Correction (2026-11-29, after data collection; no data, labels or results changed).** 2.44 kcal/g is the FAO (2003, Table 3.1; from Merrill & Watt, 1973) protein factor for "other vegetables", not the minimum (wholemeal sorghum: 0.91 kcal/g), so the scenarios are infeasible by design, not proven infeasible. Labels and results are unchanged; see `docs/FINAL_REPORT.md` §5.3. At the
+> general Atwater factor of 4 kcal/g, protein alone still exceeds each calorie ceiling, and no plan for these
+> scenarios passed the independent checks in the main study.
 
 **No expected plans or results are invented.** Expected behaviour is stated as checkable properties (tolerances,
 exclusions, warnings, visible failure). `expected_intake_warning` and `expected_conflict_notice` are derived from

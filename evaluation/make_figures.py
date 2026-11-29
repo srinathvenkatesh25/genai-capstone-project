@@ -201,7 +201,7 @@ def fig1(d):
                f"{d['configs'][c]['impossible_refused']['k']}/{d['configs'][c]['impossible_refused']['n']} refused", None) for c in CFGS]
     p2, h2 = bar_panel(20, h1 + 26, W - 40, "b. Impossible requests ended in a visible failure (SAFE_FAILURE)", b_rows,
                        100, [0, 25, 50, 75, 100], lambda t: f"{t}%",
-                       note="n = 9 runs per configuration (3 provably infeasible scenarios × 3 repetitions)")
+                       note="n = 9 runs per configuration (3 infeasible-by-design scenarios × 3 repetitions)")
     head = text(20, 28, "Figure 1. Task success by configuration", 16, INK, weight=700)
     return svg(W, h2 + 10, head + p1 + p2, "Figure 1. Task success by configuration")
 
@@ -322,7 +322,7 @@ def fig5(d):
 
 def fig6(d):
     W = 900
-    body = [text(20, 28, "Figure 6. Handling of provably impossible requests", 16, INK, weight=700),
+    body = [text(20, 28, "Figure 6. Handling of infeasible-by-design requests", 16, INK, weight=700),
             text(20, 47, "Each square = one run (3 infeasible scenarios × 3 repetitions). Filled = plan withheld "
                  "(SAFE_FAILURE); hollow = a plan was delivered anyway.", 11, INK2)]
     top, cell, gap = 72, 26, 6

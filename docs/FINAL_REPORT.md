@@ -159,8 +159,7 @@ the approval interrupt, and the browser and question hooks raise if called, so *
   2003, Table 3.1) but not the smallest: the same table lists 0.91 kcal/g for wholemeal sorghum. The scenarios are
   therefore **infeasible by design, not provably infeasible for every conceivable food**. Empirically, none of the
   36 plans produced for them in any configuration passed the independent checks, and the closest still missed
-  protein by a mean of 281 g a day. Labels and results are unchanged; annotations in Figures 1 and 6 retain the
-  original wording "provably infeasible".
+  protein by a mean of 281 g a day. Labels and results are unchanged.
 
 ### 5.4 Model selection and controls
 

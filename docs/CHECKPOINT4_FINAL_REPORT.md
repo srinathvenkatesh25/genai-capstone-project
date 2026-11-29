@@ -1,5 +1,8 @@
 # Prompt-to-Plate: Does Deterministic Optimisation and Validation Make LLM Meal Planning Reliable?
 
+> **Superseded draft.** The submitted report is [`FINAL_REPORT.md`](FINAL_REPORT.md). This earlier draft is kept
+> for history; its infeasibility wording has been corrected to match the final report (§5.3).
+
 ## An ablation study of the MealCart pipeline (IS 492 Checkpoint 4, Track B: Algorithmic Research)
 
 *Chantrice Santiago, Kanishka Gupta, Sneha Vyas, Srinath Venkatesh*
@@ -54,7 +57,7 @@ and measure what each contributes, using the same inputs, model and nutrition re
 configuration, scored by an independent scorer.
 
 **Contributions.**
-1. A 30-scenario benchmark of meal-planning requests (feasible, conflicting and provably infeasible), with
+1. A 30-scenario benchmark of meal-planning requests (feasible, conflicting and infeasible by design), with
    objective expected behaviour and no invented reference plans.
 2. A paired ablation harness built from unmodified production code. A single LLM plan feeds all of A, B and C,
    so differences come from the layers alone.
@@ -137,10 +140,10 @@ identical to B's in every run.
 | Pantry and cooking limits | 4 |
 | Conflicting and impossible | 6 |
 
-- Feasibility: 24 feasible, 3 conflicting, 3 provably infeasible.
+- Feasibility: 24 feasible, 3 conflicting, 3 infeasible by design.
 - Every input is a complete production `MealSpec`.
-- Infeasibility is proven: food energy is at least 2.44 kcal per gram of protein, so the required protein alone
-  exceeds the calorie ceiling.
+- Infeasible by design: at 4 kcal/g the required protein alone exceeds the calorie ceiling. This is a design
+  argument, not a proof (2.44 kcal/g is not the minimum protein factor; see `FINAL_REPORT.md` §5.3).
 - Expected behaviour is stated as checkable properties; no reference plans are invented.
 
 **5.4 Model and controls.**
@@ -249,7 +252,7 @@ adjusted value was below 10⁻⁶.
 
 ### 6.4 RQ3: impossible and conflicting requests
 
-- **Impossible:** C ended all 9 runs on the 3 provably infeasible scenarios in SAFE_FAILURE (100%). A, B and
+- **Impossible:** C ended all 9 runs on the 3 infeasible-by-design scenarios in SAFE_FAILURE (100%). A, B and
   A_self delivered a plan in all 9 (INFEASIBLE_DELIVERED). **H3 supported.**
 - **Conflicting:** intake recorded the conflict notice in every run, and C succeeded in 9/9. No plan from any
   configuration contained the conflicting protein.
