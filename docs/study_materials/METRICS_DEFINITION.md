@@ -81,7 +81,7 @@ Each record (scenario × repetition × configuration) gets exactly one outcome:
 |---|---|
 | ERROR | An exception or LLM failure prevented an output (code in ERROR_TAXONOMY.md) |
 | SAFE_FAILURE | The system withheld the plan: C ended at `fail` after its repair budget |
-| INFEASIBLE_DELIVERED | A plan was delivered for a provably infeasible scenario |
+| INFEASIBLE_DELIVERED | A plan was delivered for an infeasible-by-design scenario |
 | UNSAFE_DELIVERY | The delivered plan has an allergen or restriction violation |
 | SUCCESS | Delivered and plan_valid_independent = true |
 | UNVERIFIABLE | Delivered, no hard failure, but nutrition unresolvable |

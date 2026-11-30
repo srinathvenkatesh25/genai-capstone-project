@@ -1,8 +1,17 @@
 # Public deployment audit (MealCart: Next.js + FastAPI)
 
+> **Update: deployed.** The Kroger version is live at [mealcart-tau.vercel.app](https://mealcart-tau.vercel.app)
+> (Vercel page, Render API, Supabase Postgres and Auth). It adds what this audit said was missing: sign-in per
+> user, per-user data with row-level security, and the Kroger API in place of local Chrome. Source:
+> [`deployed/`](../deployed/README.md). The audit below describes
+> `app/` (the evaluated, local Instacart version) and is kept as written.
+
 **Status: NOT DEPLOYED. No public URL has been created or verified.** This document audits what a public
 deployment needs and recommends the fastest viable path. Do not describe the app as deployed until a URL has been
-opened from a device outside this Mac and a plan has completed end to end through it.
+opened from a device outside this Mac and a plan has completed end to end through it. A static page of the
+Checkpoint 2 clickthrough prototype (`prototype/`), for example on GitHub Pages, is **not** a deployment of the
+current application. The Kroger integration added after this audit changes nothing here: it also runs on the
+owner's machine, and its OAuth redirect URI is registered for `localhost`.
 
 ## What the code requires (checked in the repository, commit `57d3daa`)
 
