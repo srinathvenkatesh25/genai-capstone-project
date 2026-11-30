@@ -280,6 +280,59 @@ app/.venv/bin/python -m evaluation.merge_runs --label main-study <rep1-dir> <rep
 
 ---
 
+# Checkpoint 4 — Deployed Version (Live)
+
+**Live app: [mealcart-tau.vercel.app](https://mealcart-tau.vercel.app)**
+
+The deployed version of Prompt-to-Plate runs for anyone who signs in:
+1. Sign in with Google.
+2. Connect a Kroger account on Kroger's own sign-in page.
+3. Pick the Kroger store the account uses, and set targets and a cuisine.
+4. MealCart checks the cuisine's staples at that store, plans the week, sizes portions against USDA data,
+   and picks the exact Kroger products with prices.
+5. After approval, it adds them to the user's Kroger cart.
+
+**It never checks out.** The user reviews the cart and pays on Kroger.
+
+The free server sleeps when idle, so the first visit can take about a minute ("Waking up the server…").
+
+| Layer | Service | What it does |
+|---|---|---|
+| Page | Vercel (Next.js) | Sign-in, form, meal calendar, grocery list, cart review, live progress |
+| Agent | Render (FastAPI + LangGraph, one free web service) | Planning graph, nutrition checks, Kroger search and cart add, live events over WebSocket |
+| Data and sign-in | Supabase (Postgres + Auth) | Runs, paused-run checkpoints, encrypted Kroger tokens, users; row-level security on every table |
+| Retailer | Kroger public API | OAuth2 sign-in, store and product search, add-to-cart (add-only, no checkout endpoint) |
+| Models and data | Gemini, then Groq; USDA FoodData Central | Meal and product choices; all nutrition arithmetic stays in code |
+
+**How it differs from `app/`** (the version the Checkpoint 4 evaluation measured, unchanged here):
+- **Kroger's public API instead of Instacart browser automation.** Instacart's terms don't authorise
+  automated systems on a user's account.
+- **Store-aware planning.** The cuisine's staples are checked at the user's store before planning. When
+  core staples are missing, the user chooses substitutes, buying them elsewhere, or a cuisine mix.
+- **Products picked before approval,** so the approved list is exactly what reaches the cart.
+- **Multiple users,** each with their own runs, cart records and encrypted Kroger tokens, and checkpoints
+  in Postgres.
+
+**What a live run on a real account fixed:**
+- products sold by weight are counted per piece
+- availability means available for pickup
+- prices now come from the account's pickup store, which the user confirms
+
+**Known limits:**
+- Kroger-family stores only.
+- Kroger's cart API can add items but can't read or remove them, so the user checks the cart on kroger.com.
+- Free-tier AI quotas are shared by all users, with no per-user caps yet.
+- Kroger's per-app daily API limits.
+
+| Deliverable | Where |
+|---|---|
+| Source of the deployed version (snapshot, no secrets) | [`deployed/`](deployed/README.md), from [srinathvenkatesh25/mealcart-kroger](https://github.com/srinathvenkatesh25/mealcart-kroger) at commit `3607a87` |
+| Hosting guide (Vercel, Render, Supabase, Kroger) | [`deployed/DEPLOY.md`](deployed/DEPLOY.md) |
+| Local setup | [`deployed/RUNNING.md`](deployed/RUNNING.md) |
+| Tests (offline: fake AI, mocked Kroger and Supabase) | `cd deployed && pip install -r requirements.txt && pytest -q` (272 pass) |
+
+---
+
 ## Milestones Roadmap
 
 | Checkpoint | Deliverable | Status |
@@ -345,6 +398,10 @@ app/.venv/bin/python -m evaluation.merge_runs --label main-study <rep1-dir> <rep
 │   ├── PRESENTATION_OUTLINE.md, DEPLOYMENT_AUDIT.md
 │   ├── figures/                     (7 SVG figures + figure data)
 │   └── study_materials/             (protocol, metrics, taxonomy, dataset, pilot, log, manual review)
+│
+├── deployed/                        (Checkpoint 4 live version: Vercel + Render + Supabase + Kroger API)
+│   ├── backend/, frontend/, tests/, prompts/
+│   └── DEPLOY.md, RUNNING.md, render.yaml
 │
 ├── evaluation/                      (Checkpoint 4 harness, scorer, merge, figures, verification, tests)
 │   ├── results/live/                (pilot, main-study batches, merged analysis)
