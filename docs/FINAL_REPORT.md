@@ -416,7 +416,12 @@ boundary escalation and a stronger allergen lexicon are the next steps.
   reproducibility manifest; wrote this report. After the study: integrated Kroger (OAuth with PKCE, approved
   batch cart submission), fixed Instacart sign-in detection, improved product matching, and ran live end-to-end
   tests. This work was done with an AI coding assistant (Claude Code), directed and reviewed by Kanishka.
-- **Chantrice Santiago, Sneha Vyas, Srinath Venkatesh:** to be completed by each team member.
+- **Srinath Venkatesh:** set up the repository; built MealCart, the Checkpoint 3 application evaluated here
+  (LangGraph flow, USDA validation, portion solver, Instacart shopping, approval page); built the Kroger version
+  with store-aware planning; hosted it for multiple users (Vercel, Render, Supabase sign-in, encrypted Kroger
+  tokens) at mealcart-tau.vercel.app, and fixed cart totals and pickup availability after live runs. This work was
+  done with Claude Code, directed and reviewed by Srinath.
+- **Chantrice Santiago, Sneha Vyas:** to be completed by each team member.
 
 ## Appendix A: Data and materials
 

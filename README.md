@@ -10,6 +10,8 @@ approves the list before any store is touched, and MealCart **never checks out**
 Checkpoint 4 asks whether those deterministic layers actually make LLM meal planning reliable, and answers with
 a 360-observation ablation study. **Final report: [`docs/FINAL_REPORT.md`](docs/FINAL_REPORT.md).**
 
+**Live app: [mealcart-tau.vercel.app](https://mealcart-tau.vercel.app)** (sign in with Google, connect Kroger; see §15).
+
 ## 1. Team members
 
 | Member | Checkpoints 1–2 (summary) | Checkpoint 4 |
@@ -17,7 +19,7 @@ a 360-observation ablation study. **Final report: [`docs/FINAL_REPORT.md`](docs/
 | Chantrice Santiago | Multi-agent planning research; proposal; prompting study; theory discussion | To be added |
 | Kanishka Gupta | Coaching and substitution research; technical feasibility; theory claim; feature prioritisation | Evaluation design, harness, benchmark, statistics, report, reproducibility; Kroger integration, sign-in and matching fixes, live testing (report §13) |
 | Sneha Vyas | Meal-planning research; slides; speed-dating interviews; gap analysis | To be added |
-| Srinath Venkatesh | Shopping-agent research; repository setup; prototype; design specification | To be added |
+| Srinath Venkatesh | Shopping-agent research; repository setup; prototype; design specification | Built MealCart (Checkpoint 3 app); Kroger version with store-aware planning; multi-user hosting and live deployment (`deployed/`, report §13) |
 
 Individual reflections: [`reflections/`](reflections/) and [`validation/reflections/`](validation/reflections/).
 
@@ -185,7 +187,7 @@ re-runs spend free-tier quota; see [`evaluation/README.md`](evaluation/README.md
 
 ## 13. Repository structure and documentation
 
-`app/` (MealCart backend, frontend, prompts, scripts) · `tests/` · `evaluation/` (harness, results,
+`app/` (MealCart backend, frontend, prompts, scripts) · `deployed/` (the hosted Kroger version) · `tests/` · `evaluation/` (harness, results,
 reproducibility) · `docs/` (report, figures, study materials) · `literature/`, `proposal/`, `validation/`,
 `prototype/`, `storyboard/`, `reflections/` (Checkpoints 1–2).
 
@@ -199,6 +201,8 @@ reproducibility) · `docs/` (report, figures, study materials) · `literature/`,
 | Installation guide | [`app/INSTALL.md`](app/INSTALL.md) |
 | Safety and privacy | [`docs/safety_privacy.md`](docs/safety_privacy.md) |
 | Presentation outline | [`docs/PRESENTATION_OUTLINE.md`](docs/PRESENTATION_OUTLINE.md) |
+| Live app | [mealcart-tau.vercel.app](https://mealcart-tau.vercel.app) |
+| Deployed version (source, setup) | [`deployed/README.md`](deployed/README.md) |
 | Deployment audit | [`docs/DEPLOYMENT_AUDIT.md`](docs/DEPLOYMENT_AUDIT.md) |
 | Prompts and model settings | [`app/prompts/README.md`](app/prompts/README.md) |
 
@@ -212,15 +216,31 @@ reproducibility) · `docs/` (report, figures, study materials) · `literature/`,
 | 4. Evaluation and report | Ablation study and report; Kroger and fixes | [`docs/FINAL_REPORT.md`](docs/FINAL_REPORT.md) |
 
 **Checkpoint 4 status:**
-- **Complete:** evaluation, analysis and report.
+- **Complete:** evaluation, analysis and report; public deployment.
 - **Pending (team):** the other members' contributions (report §13), second-reviewer confirmation and the
   presentation.
 
 ## 15. Deployment status and future work
 
-**Not publicly deployed.** MealCart runs locally for one user; the static Checkpoint 2 prototype is not the
-current application. Public hosting would first need authentication, a planning-only mode and per-user limits
-([`docs/DEPLOYMENT_AUDIT.md`](docs/DEPLOYMENT_AUDIT.md)), so demonstrate locally or with a recording.
+**Deployed: [mealcart-tau.vercel.app](https://mealcart-tau.vercel.app).** The hosted version lives in
+[`deployed/`](deployed/README.md) (snapshot of
+[srinathvenkatesh25/mealcart-kroger](https://github.com/srinathvenkatesh25/mealcart-kroger) at `3607a87`). It is
+the `app/` pipeline adapted for many users and Kroger only:
+
+| Layer | Service |
+|---|---|
+| Page | Vercel (Next.js) |
+| Agent | Render free web service (FastAPI + LangGraph, one instance) |
+| Data and sign-in | Supabase (Postgres, Auth with Google); row-level security on every table, Kroger tokens encrypted |
+| Retailer | Kroger Public API (OAuth per user, add-to-cart only, no checkout) |
+
+Differences from `app/`, which the evaluation measured and which is unchanged: Kroger only (Instacart's terms
+don't allow automating a user's account); the cuisine's staples are checked at the user's store before planning;
+exact products and prices are picked before approval, so the approved list is what reaches the cart; each user has
+their own runs, cart record and Kroger connection. Limits: Kroger-family stores only; Kroger's cart API can't read
+or remove items, so the user checks the cart on kroger.com; the free server sleeps when idle (first visit takes
+about a minute); AI quotas are shared, with no per-user caps yet. Local setup:
+[`deployed/RUNNING.md`](deployed/RUNNING.md); offline tests: `cd deployed && pytest -q`.
 
 **Future work:** time-aware repair hints, escalating boundary requests to the user, a stronger allergen lexicon,
 replication with a stronger model, an adherence user study and sandboxed shopping evaluation.
