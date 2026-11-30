@@ -14,7 +14,6 @@ check out yourself.**
 | | |
 |---|---|
 | Run it locally | [RUNNING.md](RUNNING.md) |
-| Host it (free tiers) | [DEPLOY.md](DEPLOY.md) |
 | Clickable design prototype | [srinathvenkatesh25.github.io/mealcart-design/prototype](https://srinathvenkatesh25.github.io/mealcart-design/prototype/) |
 | How I compared AI models | [docs/AI_EVALS.md](docs/AI_EVALS.md) |
 | Architecture diagram | [docs/architecture.html](docs/architecture.html) (download and open in a browser) |
