@@ -18,7 +18,7 @@ a 360-observation ablation study. **Final report: [`docs/FINAL_REPORT.md`](docs/
 |---|---|---|
 | Chantrice Santiago | Multi-agent planning research; proposal; prompting study; theory discussion | To be added |
 | Kanishka Gupta | Coaching and substitution research; technical feasibility; theory claim; feature prioritisation | Evaluation design, harness, benchmark, statistics, report, reproducibility; Kroger integration, sign-in and matching fixes, live testing (report §13) |
-| Sneha Vyas | Meal-planning research; slides; speed-dating interviews; gap analysis | To be added |
+| Sneha Vyas | Meal-planning research; slides; speed-dating interviews; gap analysis | Final presentation (8 slides, speaker notes); Checkpoint 3 feedback in future work; second-reviewer confirmation of the manual review (report §13) |
 | Srinath Venkatesh | Shopping-agent research; repository setup; prototype; design specification | Built MealCart (Checkpoint 3 app); Kroger version with store-aware planning; multi-user hosting and live deployment (`deployed/`, report §13) |
 
 Individual reflections: [`reflections/`](reflections/) and [`validation/reflections/`](validation/reflections/).
@@ -196,7 +196,7 @@ reproducibility) · `docs/` (report, figures, study materials) · `literature/`,
 | Final report (Checkpoint 4) | [`docs/FINAL_REPORT.md`](docs/FINAL_REPORT.md) |
 | Figures and statistics | [`docs/figures/`](docs/figures/) |
 | Study materials | [`docs/study_materials/`](docs/study_materials/EVALUATION_PROTOCOL.md) |
-| Manual review (pending second reviewer) | [`docs/study_materials/MANUAL_REVIEW.md`](docs/study_materials/MANUAL_REVIEW.md) |
+| Manual review (confirmed by a second reviewer) | [`docs/study_materials/MANUAL_REVIEW.md`](docs/study_materials/MANUAL_REVIEW.md) |
 | Evaluation harness | [`evaluation/README.md`](evaluation/README.md) |
 | Installation guide | [`app/INSTALL.md`](app/INSTALL.md) |
 | Safety and privacy | [`docs/safety_privacy.md`](docs/safety_privacy.md) |
@@ -216,9 +216,8 @@ reproducibility) · `docs/` (report, figures, study materials) · `literature/`,
 | 4. Evaluation and report | Ablation study and report; Kroger and fixes | [`docs/FINAL_REPORT.md`](docs/FINAL_REPORT.md) |
 
 **Checkpoint 4 status:**
-- **Complete:** evaluation, analysis and report; public deployment.
-- **Pending (team):** the other members' contributions (report §13), second-reviewer confirmation and the
-  presentation.
+- **Complete:** evaluation, analysis and report; public deployment; second-reviewer confirmation; presentation.
+- **Pending (team):** Chantrice's contribution (report §13).
 
 ## 15. Deployment status and future work
 
