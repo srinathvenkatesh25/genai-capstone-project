@@ -5,7 +5,7 @@
 *Chantrice Santiago, Kanishka Gupta, Sneha Vyas, Srinath Venkatesh*. University of Illinois Urbana-Champaign, 2026.
 
 > All numbers come from saved results in `evaluation/results/live/` (§12) and are machine-checked by
-> `evaluation/verify_report.py`. Second-reviewer confirmation is pending (Appendix B).
+> `evaluation/verify_report.py`. Second-reviewer confirmation is complete (Appendix B).
 
 ## Abstract
 
@@ -389,6 +389,9 @@ those names, so its risk is **unmeasured, not disproven**.
   three repair rounds that cannot succeed.
 - **Allergen lexicon** extended and re-measured against product-level allergen data.
 - **Replication** with a stronger model, a **user study** for adherence, and a sandboxed **shopping evaluation**.
+- - **Checkpoint 3 feedback:** meal swapping with re-validation partly addresses interactive plan adjustment, and
+  Kroger now joins Instacart for shopping; family meal planning, a chat interface and a Chrome extension remain
+  future work.
 
 ## 11. Conclusion
 
@@ -421,7 +424,11 @@ boundary escalation and a stronger allergen lexicon are the next steps.
   with store-aware planning; hosted it for multiple users (Vercel, Render, Supabase sign-in, encrypted Kroger
   tokens) at mealcart-tau.vercel.app, and fixed cart totals and pickup availability after live runs. This work was
   done with Claude Code, directed and reviewed by Srinath.
-- **Chantrice Santiago, Sneha Vyas:** to be completed by each team member.
+- **Sneha Vyas** (commits `cacf8f6`, `7ee5524`): built the final eight-slide presentation from the report's
+  verified results, following the course slide guide, with charts and speaker notes; added the Checkpoint 3
+  feedback to future work (§10); completed the second-reviewer confirmation of the four manual-review records
+  (Appendix B). This work was done with an AI assistant (Claude), directed and reviewed by Sneha.
+- **Chantrice Santiago:** to be completed.
 
 ## Appendix A: Data and materials
 
@@ -431,8 +438,8 @@ taxonomy, pilot and study log: `docs/study_materials/`.
 
 ## Appendix B: Reviewer confirmation
 
-**Pending.** Four records await second-reviewer confirmation in `docs/study_materials/MANUAL_REVIEW.md`: the
-three unsafe deliveries and the single verdict disagreement.
+**Confirmed.** Sneha Vyas, who did not prepare `docs/study_materials/MANUAL_REVIEW.md`, checked its four records
+(the three unsafe deliveries and the single verdict disagreement) on 2026-12-03 and agreed with each.
 
 ## References
 
