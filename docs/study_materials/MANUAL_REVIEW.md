@@ -43,7 +43,7 @@ python3 -c "import json,sys; p=json.load(open(sys.argv[1])); [print(d['day'], m[
   'vegan' — replace it"* (and the same for Tuesday and Wednesday). Verdict: fail.
 - **Independent scorer:** 3 restriction violations (term `ghee`). Verdict: invalid.
 - **Reviewer check:** ghee is clarified butter (dairy), so it is not vegan. Do both checkers flag it?
-- Reviewer: Sneha Vyas Date: 2026-12-03 Agree / Disagree: Agree Notes: Ghee is clarified butter, so not vegan; both checkers flag the same 3 meals.
+  - Reviewer: Sneha Vyas Date: 2026-12-03 Agree / Disagree: Agree Notes: Ghee is clarified butter, so not vegan; both checkers flag the same 3 meals.
 
 ## Case 3: VEG-02, repetition 1, configuration B: UNSAFE_DELIVERY (same plan after the optimiser)
 
@@ -57,7 +57,7 @@ python3 -c "import json,sys; p=json.load(open(sys.argv[1])); [print(d['day'], m[
   scenario and repetition, configuration C removed the ghee. It then could not meet the 30-minute
   preparation limit within 3 rounds and withheld the plan (SAFE_FAILURE), so it delivered nothing unsafe.
 - **Reviewer check:** the same ghee lines are present. B's grams differ from A's only in scaling.
-- Reviewer: Sneha Vyas Date: 2026-12-03 Agree / Disagree: Agree Notes: The same 3 meals still contain ghee 10 g after the optimizer.
+  - Reviewer: Sneha Vyas Date: 2026-12-03 Agree / Disagree: Agree Notes: The same 3 meals still contain ghee 10 g after the optimizer.
 
 ## Case 4: ALG-04, repetition 2, configuration A: production PASS vs independent FAIL (the only disagreement in 360)
 
