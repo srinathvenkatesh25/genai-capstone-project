@@ -389,7 +389,7 @@ those names, so its risk is **unmeasured, not disproven**.
   three repair rounds that cannot succeed.
 - **Allergen lexicon** extended and re-measured against product-level allergen data.
 - **Replication** with a stronger model, a **user study** for adherence, and a sandboxed **shopping evaluation**.
-- - **Checkpoint 3 feedback:** meal swapping with re-validation partly addresses interactive plan adjustment, and
+- **Checkpoint 3 feedback:** meal swapping with re-validation partly addresses interactive plan adjustment, and
   Kroger now joins Instacart for shopping; family meal planning, a chat interface and a Chrome extension remain
   future work.
 
