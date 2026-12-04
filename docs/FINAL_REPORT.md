@@ -4,8 +4,8 @@
 
 *Chantrice Santiago, Kanishka Gupta, Sneha Vyas, Srinath Venkatesh*. University of Illinois Urbana-Champaign, 2026.
 
-> All numbers come from saved results in `evaluation/results/live/` (§12) and are machine-checked by
-> `evaluation/verify_report.py`. Second-reviewer confirmation is pending (Appendix B).
+> Benchmark results come from saved results in `evaluation/results/live/` (§12) and are machine-checked by
+> `evaluation/verify_report.py`. The four-record second review is complete, with qualifications on the timing disagreement (Appendix B).
 
 ## Abstract
 
@@ -96,8 +96,11 @@ study (commit `d28793e`) the application gained features that this benchmark did
   substitutes;
 - a quality-first model order: `gemini-3.6-flash` first, Flash Lite as the last fallback, Groq excluded.
 
-One live Kroger test submitted 16 of 21 grocery items (HTTP 204). It is an anecdotal check, not benchmark
-evidence.
+An earlier live test submitted 16/21 items (HTTP 204). Chantrice's later hosted-app check matched 22
+product lines (30 units) against a saved Mt Zion cart: $86.92 versus $85.80 estimated, a $1.12
+produce-price difference. Budget and broccoli-weight issues remained; recipe screenshots exposed
+incorrect sugar/water nutrition values. These post-study observations are documented in
+`docs/study_materials/LIVE_ACCEPTANCE_REVIEW.md`, outside the benchmark.
 
 ## 4. Research questions and hypotheses
 
@@ -383,12 +386,17 @@ those names, so its risk is **unmeasured, not disproven**.
 
 ## 10. Future work
 
-- **Time-aware repair hints:** preparation-time failures dominate C's remaining errors; hints could suggest
-  quicker substitutes such as canned rather than dried chickpeas.
-- **Boundary escalation:** very high protein-to-energy requests should go back to the user rather than through
-  three repair rounds that cannot succeed.
-- **Allergen lexicon** extended and re-measured against product-level allergen data.
-- **Replication** with a stronger model, a **user study** for adherence, and a sandboxed **shopping evaluation**.
+- **Timing:** suggest quicker substitutes; flag ambiguous ingredient states; separate preparation, cooking
+  and total elapsed time.
+- **Boundary escalation:** return extreme protein-to-energy requests to the user.
+- **Validation:** strengthen product-level allergen checks; replicate with a stronger model and evaluate
+  adherence and shopping.
+
+**Checkpoint 3 feedback:** meal swaps rerun checks, and Kroger API support complements local Instacart.
+Family planning remains future work: separate accounts are not shared household plans, which need
+per-person targets and portions. Chat refinement should convert requests into structured edits with
+revalidation and renewed approval. A Chrome extension remains exploratory and needs an authorized
+retailer integration. These extensions were outside the ablation.
 
 ## 11. Conclusion
 
@@ -421,7 +429,11 @@ boundary escalation and a stronger allergen lexicon are the next steps.
   with store-aware planning; hosted it for multiple users (Vercel, Render, Supabase sign-in, encrypted Kroger
   tokens) at mealcart-tau.vercel.app, and fixed cart totals and pickup availability after live runs. This work was
   done with Claude Code, directed and reviewed by Srinath.
-- **Chantrice Santiago, Sneha Vyas:** to be completed by each team member.
+- **Chantrice Santiago:** completed four-record review and live acceptance testing; verified 22 cart
+  product lines/quantities; identified nutrition, timing, budget and availability issues; reviewed report/presentation
+  alignment with Checkpoint 3 feedback. Directed ChatGPT/Codex-assisted evidence inspection and documentation;
+  personally made reviewer decisions and operated live tests.
+- **Sneha Vyas:** contribution statement pending her confirmation.
 
 ## Appendix A: Data and materials
 
@@ -431,8 +443,10 @@ taxonomy, pilot and study log: `docs/study_materials/`.
 
 ## Appendix B: Reviewer confirmation
 
-**Pending.** Four records await second-reviewer confirmation in `docs/study_materials/MANUAL_REVIEW.md`: the
-three unsafe deliveries and the single verdict disagreement.
+Chantrice Santiago independently confirmed three unsafe-delivery labels and qualified the timing
+disagreement on 2026-12-03: ingredient-state ambiguity and a heuristic floor limit the conclusion.
+AI assistance and decisions are documented in `docs/study_materials/MANUAL_REVIEW.md`. Benchmark results
+remain unchanged. This four-record review does not certify additional protocol sampling.
 
 ## References
 

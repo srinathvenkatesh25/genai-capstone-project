@@ -48,7 +48,9 @@ Targeted repair hints fixed those: 87% of runs that needed repair were rescued.
 ghee in a vegan plan), all from configurations without validation; **C delivered none**. Checker agreement 359/360.
 **Speaker notes:** Telling the model to "do the maths carefully" made things worse: it chose bigger portions of
 dense dry foods. So "the LLM never does arithmetic" is now an evidence-based rule. Our independent checker
-agreed with the production validator on 359 of 360 records; the one difference is definitional.
+agreed with the production validator on 359 of 360 records. The second reviewer confirmed the disagreement's
+code path but qualified its interpretation: ingredient-state ambiguity and a heuristic cooking-time floor
+do not establish the recipe's actual duration (report Appendix B).
 
 ### Slide 7: Limitations, honestly (5:30–6:35)
 **On slide:**
@@ -66,9 +68,17 @@ describe what the software layers add for this model, not for every model.
 **On slide:** LLM proposes · software verifies · human approves, now measured. Next: time-aware repair hints,
 escalating boundary requests to the user, a stronger allergen lexicon, replication with the production model, a
 user study. Links: report, repo, reproduce command.
+**Checkpoint 3 feedback, concise on-slide addition:** Household planning; conversational edits with
+revalidation; explore an authorized browser extension. All remain future work.
 **Speaker notes:** Neither generation nor optimisation alone was reliable; validation with repair made failures
 visible and most plans correct, for about 6 seconds more. Everything is reproducible from the saved results with
 one command, and every number in the report is machine-checked against the data.
+**Feedback speaking cue (report §10):** Separate accounts do not yet support family plans; those need
+per-person targets and shared portions. Meal swaps are supported, but chat refinement remains future work
+and must rerun checks and approval. Kroger's API currently reduces browser setup; an extension would still
+need an authorized retailer integration. These features were outside the ablation. Keep this within the
+existing slide and speaking time. The supplied working PPTX's slide 8 and notes were checked for alignment;
+Sneha owns the final deck, including the qualified-review wording update for slide 5's notes.
 
 ---
 **Demo plan:** live local run or a recording (see `docs/DEPLOYMENT_AUDIT.md`). If live: plan a 3-day vegetarian
