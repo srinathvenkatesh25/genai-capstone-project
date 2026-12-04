@@ -392,11 +392,9 @@ those names, so its risk is **unmeasured, not disproven**.
 - **Validation:** strengthen product-level allergen checks; replicate with a stronger model and evaluate
   adherence and shopping.
 
-**Checkpoint 3 feedback:** meal swaps rerun checks, and Kroger API support complements local Instacart.
-Family planning remains future work: separate accounts are not shared household plans, which need
-per-person targets and portions. Chat refinement should convert requests into structured edits with
-revalidation and renewed approval. A Chrome extension remains exploratory and needs an authorized
-retailer integration. These extensions were outside the ablation.
+**Checkpoint 3 feedback:** swaps with revalidation and Kroger support partly address interaction/integration.
+Next: household targets and shared portions; chat edits with renewed validation/approval; an exploratory
+Chrome extension using authorized retailer access. These were outside the ablation.
 
 ## 11. Conclusion
 
@@ -433,7 +431,9 @@ boundary escalation and a stronger allergen lexicon are the next steps.
   product lines/quantities; identified nutrition, timing, budget and availability issues; reviewed report/presentation
   alignment with Checkpoint 3 feedback. Directed ChatGPT/Codex-assisted evidence inspection and documentation;
   personally made reviewer decisions and operated live tests.
-- **Sneha Vyas:** contribution statement pending her confirmation.
+- **Sneha Vyas** (commits `cacf8f6`, `7ee5524`): created the eight-slide presentation, charts and speaker
+  notes; added Checkpoint 3 feedback and confirmed four review records. Used Claude, directed and reviewed
+  by Sneha.
 
 ## Appendix A: Data and materials
 
@@ -443,10 +443,10 @@ taxonomy, pilot and study log: `docs/study_materials/`.
 
 ## Appendix B: Reviewer confirmation
 
-Chantrice Santiago independently confirmed three unsafe-delivery labels and qualified the timing
-disagreement on 2026-12-03: ingredient-state ambiguity and a heuristic floor limit the conclusion.
-AI assistance and decisions are documented in `docs/study_materials/MANUAL_REVIEW.md`. Benchmark results
-remain unchanged. This four-record review does not certify additional protocol sampling.
+Sneha Vyas confirmed four records on 2026-12-03; Chantrice Santiago additionally confirmed three
+unsafe-delivery labels but qualified the timing interpretation. Ingredient-state ambiguity and a heuristic
+floor limit that conclusion. Decisions and AI assistance: `docs/study_materials/MANUAL_REVIEW.md`.
+Benchmark results remain unchanged; additional protocol sampling is not certified.
 
 ## References
 

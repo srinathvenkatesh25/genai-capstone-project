@@ -18,7 +18,7 @@ a 360-observation ablation study. **Final report: [`docs/FINAL_REPORT.md`](docs/
 |---|---|---|
 | Chantrice Santiago | Multi-agent planning research; proposal; prompting study; theory discussion | Four-record second review; live acceptance testing and verification of 22 cart product lines/quantities; nutrition, timing, budget and availability findings; Checkpoint 3 feedback and report/presentation alignment. Directed ChatGPT/Codex-assisted review and documentation (report §13). |
 | Kanishka Gupta | Coaching and substitution research; technical feasibility; theory claim; feature prioritisation | Evaluation design, harness, benchmark, statistics, report, reproducibility; Kroger integration, sign-in and matching fixes, live testing (report §13) |
-| Sneha Vyas | Meal-planning research; slides; speed-dating interviews; gap analysis | To be added |
+| Sneha Vyas | Meal-planning research; slides; speed-dating interviews; gap analysis | Final presentation (8 slides, speaker notes); Checkpoint 3 feedback in future work; second-reviewer confirmation of the manual review (report §13) |
 | Srinath Venkatesh | Shopping-agent research; repository setup; prototype; design specification | Built MealCart (Checkpoint 3 app); Kroger version with store-aware planning; multi-user hosting and live deployment (`deployed/`, report §13) |
 
 Individual reflections: [`reflections/`](reflections/) and [`validation/reflections/`](validation/reflections/).
@@ -216,11 +216,11 @@ reproducibility) · `docs/` (report, figures, study materials) · `literature/`,
 | 4. Evaluation and report | Ablation study and report; Kroger and fixes | [`docs/FINAL_REPORT.md`](docs/FINAL_REPORT.md) |
 
 **Checkpoint 4 status:**
-- **Complete:** evaluation, analysis and report; public deployment.
-- **Reviewed:** four flagged records, with timing qualifications documented in the manual review.
-- **Cart acceptance:** 22 product lines and quantities compared with the actual Mt Zion cart; price,
-  budget, broccoli-weight and nutrition qualifications remain (`docs/study_materials/LIVE_ACCEPTANCE_REVIEW.md`).
-- **Pending (team):** remaining contributions (report §13), final presentation and submission.
+- **Complete:** evaluation, report, public deployment, team contribution statements and presentation draft.
+- **Reviewed:** Sneha's four-record confirmation and Chantrice's additional review, with timing qualifications recorded.
+- **Cart acceptance:** 22 product lines and quantities matched the Mt Zion cart; price, budget,
+  broccoli-weight and nutrition qualifications remain (`docs/study_materials/LIVE_ACCEPTANCE_REVIEW.md`).
+- **Pending:** final presentation checks and course submission.
 
 ## 15. Deployment status and future work
 
